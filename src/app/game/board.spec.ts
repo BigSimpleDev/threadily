@@ -1,6 +1,7 @@
 import { puzzle } from '../entities/entities';
 import {
-    addHearts, board_state, categoryOf, hint, isWon, lockIn, newBoard, place, shuffle, unplace
+    addHearts, board_state, canShowDef, categoryOf, hint, isWon, lockIn, markSegments, newBoard, place, shuffle,
+    solvedBoard, unplace
 } from './board';
 
 const P: puzzle = {
@@ -198,6 +199,47 @@ describe('board rules', () => {
                 s = lockIn(s, ci).state;
             }
             expect(isWon(s)).toBeTrue();
+        });
+    });
+
+    describe('tile definitions', () => {
+        const defs = { Hearts: { text: 'A card game.' }, Trunk: { text: 'The main stem.' }, Tree: { text: 'A pose.' }, Cobra: { text: 'A pose.' } };
+
+        it('only locked or hint-pinned tiles can show a def, and only when one exists', () => {
+            s = fill(s, 0, P.categories[0].tiles);
+            s = lockIn(s, 0).state;
+            expect(canShowDef(s, 'Hearts', defs)).withContext('locked').toBeTrue();
+            expect(canShowDef(s, 'Spades', defs)).withContext('locked, no def').toBeFalse();
+            expect(canShowDef(s, 'Trunk', defs)).withContext('pool').toBeFalse();
+            s = place(s, 'Trunk', 1);
+            expect(canShowDef(s, 'Trunk', defs)).withContext('unlocked placed').toBeFalse();
+            s = hint(s)!.state; // pins a Yoga poses tile (fewest correct placed)
+            const pinned = s.categories[2].pinned[0];
+            expect(canShowDef(s, pinned, defs)).withContext('pinned').toBe(pinned in defs);
+            expect(canShowDef(s, 'Hearts', undefined)).withContext('puzzle without defs').toBeFalse();
+            expect(canShowDef(s, 'constructor', defs)).toBeFalse();
+        });
+
+        it('a pinned tile with a def shows it before its row is locked', () => {
+            const r = hint(s)!;
+            const tile = r.tile;
+            expect(canShowDef(r.state, tile, { [tile]: { text: 'x' } })).toBeTrue();
+        });
+
+        it('markSegments splits the tile into highlighted runs', () => {
+            expect(markSegments('Shine', [[0, 4]])).toEqual([{ text: 'Shin', hit: true }, { text: 'e', hit: false }]);
+            expect(markSegments('Often', [[2, 5]])).toEqual([{ text: 'Of', hit: false }, { text: 'ten', hit: true }]);
+            expect(markSegments('Pigtail', [[0, 3], [3, 7]])).toEqual([{ text: 'Pig', hit: true }, { text: 'tail', hit: true }]);
+            expect(markSegments('Pancake')).toEqual([{ text: 'Pancake', hit: false }]);
+            expect(markSegments('Ab', [[1, 9]])).toEqual([{ text: 'A', hit: false }, { text: 'b', hit: true }]);
+        });
+
+        it('solvedBoard is fully locked in authored order', () => {
+            const b = solvedBoard(P, 2);
+            expect(isWon(b)).toBeTrue();
+            expect(b.pool).toEqual([]);
+            expect(b.categories[1].slots).toEqual(P.categories[1].tiles);
+            expect(b.hearts).toBe(2);
         });
     });
 });

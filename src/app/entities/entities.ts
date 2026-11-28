@@ -21,6 +21,15 @@ export interface puzzle {
     // rights-holder shown in the "no affiliation" disclaimer and triggers the
     // header info icon.
     warning?: string;
+    // Per-tile meanings in the sense the category uses (content/defs). Shown
+    // only for locked or hint-pinned tiles, so they never leak answers.
+    defs?: Record<string, tile_def>;
+}
+
+export interface tile_def {
+    text: string;
+    // [start, end) ranges into the tile to highlight (wordplay answers).
+    mark?: [number, number][];
 }
 
 // One pack file under src/assets/puzzles/<n>.json.

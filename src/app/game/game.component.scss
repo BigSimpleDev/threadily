@@ -384,3 +384,53 @@
 .thr-daily-streak { margin: 0 0 12px; font-size: 15px; font-weight: 900; }
 .thr-daily-best { color: var(--ion-color-medium); font-size: 12px; font-weight: 700; }
 .thr-modal-note + .thr-modal-actions { margin-top: 10px; }
+
+// ── Tile meanings ────────────────────────────────────────────
+// A dotted underline tells players a tile can be tapped for its meaning.
+.thr-tile-def {
+  text-decoration: underline dotted;
+  text-decoration-color: var(--thr-tone);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.thr-def-word {
+  margin: 2px 0 4px;
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+// Wordplay answer inside the tile, in its category's yarn tone.
+.thr-def-mark {
+  padding: 0 1px;
+  border-radius: 6px;
+  background: var(--thr-tone-soft);
+  color: var(--thr-tone);
+  box-shadow: inset 0 -3px 0 var(--thr-tone);
+}
+.thr-def-cat {
+  margin: 0 0 10px;
+  font-size: 12px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--thr-tone);
+}
+.thr-def-text { margin: 0 0 16px; font-size: 15px; font-weight: 600; line-height: 1.45; }
+
+// ── Review board ─────────────────────────────────────────────
+// The bar floats over the bottom of the board, so the content gets matching
+// room to scroll its last row clear.
+.thr-board-reviewing {
+  padding-bottom: calc(84px + env(safe-area-inset-bottom));
+}
+.thr-review-bar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: var(--dly-card-surface);
+  box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.14);
+  animation: thr-fade 0.2s ease-out;
+  .thr-btn { flex: 1; max-width: 180px; padding: 0 10px; font-size: 15px; }
+}

@@ -202,3 +202,52 @@ export function hint(s: board_state): { state: board_state; tile: string; catego
     };
     return { state, tile, category: ci };
 }
+
+// A fully solved board in authored order, for reviewing a daily that was won
+// on an earlier visit (its board is gone; the answers are not a secret now).
+export function solvedBoard(p: puzzle, hearts: number): board_state {
+    return {
+        puzzleId: p.id,
+        categories: p.categories.map(c => ({
+            name: c.name,
+            answer: [...c.tiles],
+            slots: [...c.tiles],
+            locked: true,
+            pinned: []
+        })),
+        pool: [],
+        hearts,
+        tried: []
+    };
+}
+
+// Defs open only for tiles whose category is already known to the player —
+// a locked row, or a tile a hint pinned — so they never give an answer away.
+export function canShowDef(s: board_state, tile: string, defs: puzzle['defs']): boolean {
+    if (!defs || !Object.prototype.hasOwnProperty.call(defs, tile)) return false;
+    const ci = categoryOf(s, tile);
+    if (ci < 0) return false;
+    const c = s.categories[ci];
+    return c.locked || c.pinned.includes(tile);
+}
+
+export interface def_segment {
+    text: string;
+    hit: boolean;
+}
+
+// Split a tile into plain and highlighted runs from its [start, end) marks.
+// Out-of-range or overlapping marks are clamped rather than trusted.
+export function markSegments(tile: string, mark?: [number, number][]): def_segment[] {
+    const out: def_segment[] = [];
+    let at = 0;
+    for (const [s0, e0] of [...(mark ?? [])].sort((a, b) => a[0] - b[0])) {
+        const s = Math.max(at, Math.min(s0, tile.length));
+        const e = Math.max(s, Math.min(e0, tile.length));
+        if (s > at) out.push({ text: tile.slice(at, s), hit: false });
+        if (e > s) out.push({ text: tile.slice(s, e), hit: true });
+        at = e;
+    }
+    if (at < tile.length) out.push({ text: tile.slice(at), hit: false });
+    return out;
+}

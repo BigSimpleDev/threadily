@@ -22,14 +22,20 @@ const PACK: pack_data = {
       categories: [
         { name: 'A', tiles: ['a1', 'a2', 'a3', 'a4'] },
         { name: 'B', tiles: ['b1', 'b2', 'b3', 'b4'] }
-      ]
+      ],
+      // Every tile but a2 has a def.
+      defs: {
+        a1: { text: 'First A.', mark: [[0, 1]] }, a3: { text: 'Third A.' }, a4: { text: 'Fourth A.' },
+        b1: { text: 'First B.' }, b2: { text: 'Second B.' }, b3: { text: 'Third B.' }, b4: { text: 'Fourth B.' }
+      }
     },
     {
       id: 2, rating: 2,
       categories: [
         { name: 'C', tiles: ['c1', 'c2', 'c3', 'c4'] },
         { name: 'D', tiles: ['d1', 'd2', 'd3', 'd4'] }
-      ]
+      ],
+      defs: { c1: { text: 'First C.', mark: [[1, 2]] } }
     }
   ]
 };
@@ -389,6 +395,88 @@ describe('GameComponent', () => {
     flush();
   }));
 
+  describe('tile definitions', () => {
+    it('open only for locked tiles with a def; pool and unlocked tiles behave as before', fakeAsync(() => {
+      boot();
+      const stop = jasmine.createSpy('stopPropagation');
+      const tapEv = { stopPropagation: stop } as unknown as Event;
+      expect(c.canDef('a1')).withContext('pool').toBeFalse();
+      c.tapPoolTile('a1');
+      expect(c.selectedTile()).toBe('a1');
+      expect(c.defCard()).toBeNull();
+      c.tapCategory(0);
+      expect(c.canDef('a1')).withContext('unlocked placed').toBeFalse();
+      c.tapPlacedTile('a1', tapEv);
+      expect(c.board()!.pool).toContain('a1');
+      expect(c.defCard()).toBeNull();
+
+      fillAndLock(0, ['a1', 'a2', 'a3', 'a4']);
+      c.tapPlacedTile('a1', tapEv);
+      expect(stop).toHaveBeenCalled();
+      expect(c.defCard()).toEqual({
+        tile: 'a1', ci: 0, category: 'A', text: 'First A.',
+        segments: [{ text: 'a', hit: true }, { text: '1', hit: false }]
+      });
+      c.closeDef();
+      expect(c.defCard()).toBeNull();
+      expect(c.canDef('a2')).withContext('locked, no def').toBeFalse();
+      c.tapPlacedTile('a2', tapEv);
+      expect(c.defCard()).toBeNull();
+      expect(c.board()!.categories[0].slots).toContain('a2');
+    }));
+
+    it('a hint-pinned tile opens its def before its row is locked', fakeAsync(() => {
+      lstore.addCoins(HINT_COST);
+      boot();
+      c.buyHint();
+      c.useHint();
+      const cat = c.board()!.categories.find(x => x.pinned.length)!;
+      const tile = cat.pinned[0];
+      expect(cat.locked).toBeFalse();
+      expect(c.canDef(tile)).toBeTrue();
+      c.tapPlacedTile(tile, ev);
+      expect(c.defCard()!.tile).toBe(tile);
+      expect(c.board()!.categories.find(x => x.pinned.includes(tile))!.slots).toContain(tile);
+    }));
+
+    it('Review board closes the win card and keeps the solved board; Back leaves without asking', fakeAsync(() => {
+      boot();
+      expect(c.canReview()).toBeFalse();
+      c.reviewBoard();
+      expect(c.reviewing()).toBeFalse();
+      fillAndLock(0, PACK.puzzles[0].categories[0].tiles);
+      fillAndLock(1, PACK.puzzles[0].categories[1].tiles);
+      tick(700);
+      expect(c.canReview()).toBeTrue();
+      const board = c.board();
+      c.reviewBoard();
+      expect(c.reviewing()).toBeTrue();
+      expect(c.won()).toBeTrue();
+      expect(c.board()).toBe(board);
+      expect(c.playable).toBeFalse();
+      expect(c.packLabel()).toBe('Pack 1');
+      c.tapPlacedTile('b3', ev);
+      expect(c.defCard()!.text).toBe('Third B.');
+      c.tapBack();
+      expect(c.confirmLeave()).toBeFalse();
+      expect(routerSpy.navigate).toHaveBeenCalledWith(['/pack', 1], jasmine.anything());
+    }));
+
+    it('Next puzzle from review resets it for the new board', fakeAsync(() => {
+      boot();
+      fillAndLock(0, PACK.puzzles[0].categories[0].tiles);
+      fillAndLock(1, PACK.puzzles[0].categories[1].tiles);
+      tick(700);
+      c.reviewBoard();
+      c.tapPlacedTile('b1', ev);
+      params.next(convertToParamMap({ pack: '1', index: '1' }));
+      tick();
+      expect(c.reviewing()).toBeFalse();
+      expect(c.defCard()).toBeNull();
+      expect(c.board()!.puzzleId).toBe(2);
+    }));
+  });
+
   describe('daily mode', () => {
     let daily: DailyService;
 
@@ -477,6 +565,48 @@ describe('GameComponent', () => {
       expect(c.confirmLeave()).toBeTrue();
       c.leave();
       expect(daily.resultFor(daily.today())!.status).toBe('lost');
+      flush();
+    }));
+
+    it('a won daily can be reviewed now, and again after reopening', fakeAsync(() => {
+      bootDaily();
+      fillAndLock(0, PACK.puzzles[1].categories[0].tiles);
+      fillAndLock(1, PACK.puzzles[1].categories[1].tiles);
+      tick(700);
+      expect(c.canReview()).toBeTrue();
+      c.reviewBoard();
+      expect(c.reviewing()).toBeTrue();
+      c.tapPlacedTile('c1', ev);
+      expect(c.defCard()!.segments).toEqual([{ text: 'c', hit: false }, { text: '1', hit: true }]);
+      fixture.destroy();
+
+      bootDaily(true);
+      expect(c.board()).toBeNull();
+      expect(c.reviewing()).toBeFalse();
+      c.reviewBoard();
+      expect(c.board()!.categories.every(x => x.locked)).toBeTrue();
+      expect(c.board()!.hearts).toBe(STARTING_HEARTS);
+      expect(c.playable).toBeFalse();
+      c.tapPlacedTile('c1', ev);
+      expect(c.defCard()!.tile).toBe('c1');
+      c.tapBack();
+      expect(routerSpy.navigate).toHaveBeenCalledWith(['/'], jasmine.anything());
+    }));
+
+    it('a lost daily offers no review', fakeAsync(() => {
+      bootDaily();
+      for (let i = 0; i < 3; i++) fillAndLock(0, ['c1', 'c2', 'd' + (i + 1), 'd4']);
+      tick(800);
+      c.giveUp();
+      expect(c.dailyResult()!.status).toBe('lost');
+      expect(c.canReview()).toBeFalse();
+      c.reviewBoard();
+      expect(c.reviewing()).toBeFalse();
+      fixture.destroy();
+      bootDaily(true);
+      expect(c.canReview()).toBeFalse();
+      c.reviewBoard();
+      expect(c.board()).toBeNull();
       flush();
     }));
   });

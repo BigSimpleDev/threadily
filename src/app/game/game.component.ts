@@ -21,7 +21,10 @@ import { DailyService, daily_result } from '../services/daily.service';
 import { ShareService, attempt, buildShareText, dailyShareHeader, puzzleShareHeader, share_result } from '../services/share.service';
 import { SAMPLE_PUZZLES } from './samples';
 import { HOW_TO_STEPS } from '../entities/how-to';
-import { addHearts, board_state, hint, isFull, isWon, lockIn, newBoard, place, unplace } from './board';
+import {
+  addHearts, board_state, canShowDef, def_segment, hint, isFull, isWon, lockIn, markSegments, newBoard, place,
+  solvedBoard, unplace
+} from './board';
 
 // How long a wrong guess stays on screen (red row, lost heart) before its
 // tiles return to the pool.
@@ -70,6 +73,8 @@ export class GameComponent implements OnInit {
   wrongFlash = signal<{ ci: number; tiles: string[] } | null>(null);
   private wrongTimer?: ReturnType<typeof setTimeout>;
   celebrateCat = signal(-1);
+  // Tapped tile's meaning (locked or hint-pinned tiles only).
+  defCard = signal<{ tile: string; ci: number; category: string; text: string; segments: def_segment[] } | null>(null);
 
   won = signal(false);
   coinsAwarded = signal(0);
@@ -115,6 +120,13 @@ export class GameComponent implements OnInit {
   dailyBonus = signal(0);
   streakReward = signal(0);
 
+  // Review board: the win / daily-won card is closed and the solved board
+  // stays up with a bottom bar, so every tile can be tapped for its meaning.
+  reviewing = signal(false);
+  // A lost daily never offers it, so its answers stay hidden.
+  canReview = computed(() => this.daily() ? this.dailyResult()?.status === 'won' : this.won());
+  packLabel = computed(() => this.practice() ? 'Home' : this.event()?.name ?? 'Pack ' + this.pack());
+
   hearts = computed(() => {
     const n = this.board()?.hearts ?? 0;
     return Array.from({ length: Math.max(STARTING_HEARTS, n) }, (_, i) => i < n);
@@ -149,6 +161,8 @@ export class GameComponent implements OnInit {
     this.confirmLeave.set(false);
     this.confirmHint.set(false);
     this.eventReward.set(null);
+    this.reviewing.set(false);
+    this.defCard.set(null);
     this.lstoreSvc.setPlayerInfo();
   }
 
@@ -232,7 +246,7 @@ export class GameComponent implements OnInit {
   }
 
   get playable(): boolean {
-    return !!this.board() && !this.won() && !this.outOfHearts();
+    return !!this.board() && !this.won() && !this.outOfHearts() && !this.dailyResult() && !this.reviewing();
   }
 
   // ── Placing ─────────────────────────────────────────────────
@@ -270,8 +284,30 @@ export class GameComponent implements OnInit {
   tapPlacedTile(tile: string, ev: Event) {
     ev.stopPropagation();
     const b = this.board();
-    if (!b || !this.playable) return;
+    if (!b) return;
+    if (this.canDef(tile)) {
+      this.openDef(tile);
+      return;
+    }
+    if (!this.playable) return;
     this.board.set(unplace(b, tile));
+  }
+
+  // ── Definitions ─────────────────────────────────────────────
+  canDef(tile: string): boolean {
+    const b = this.board();
+    return !!b && canShowDef(b, tile, this.puzzle()?.defs);
+  }
+
+  private openDef(tile: string) {
+    const b = this.board()!;
+    const def = this.puzzle()!.defs![tile];
+    const ci = b.categories.findIndex(c => c.slots.includes(tile));
+    this.defCard.set({ tile, ci, category: b.categories[ci].name, text: def.text, segments: markSegments(tile, def.mark) });
+  }
+
+  closeDef() {
+    this.defCard.set(null);
   }
 
   // ── Drag and drop ───────────────────────────────────────────
@@ -420,6 +456,18 @@ export class GameComponent implements OnInit {
         else this.gachaSvc.loadCatalog().subscribe(show);
       });
     }
+  }
+
+  // Close the win / daily-won card and leave the solved board up. A daily
+  // reopened later has no board, so it is rebuilt from the answer key.
+  reviewBoard() {
+    const p = this.puzzle();
+    if (!p || !this.canReview()) return;
+    const b = this.board();
+    if (!b || !isWon(b)) this.board.set(solvedBoard(p, this.dailyResult()?.heartsLeft ?? 0));
+    this.selectedTile.set(null);
+    this.activeCat.set(-1);
+    this.reviewing.set(true);
   }
 
   nextPuzzle() {

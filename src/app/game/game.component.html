@@ -54,7 +54,7 @@
 
 <ion-content [scrollY]="true">
   @if (board(); as b) {
-  <div class="thr-board" cdkDropListGroup>
+  <div class="thr-board" [class.thr-board-reviewing]="reviewing()" cdkDropListGroup>
     <div class="thr-cats">
       @for (c of b.categories; track c.name; let ci = $index) {
       <div class="thr-cat thr-tone-{{ ci }}"
@@ -94,7 +94,9 @@
               <button class="thr-tile thr-tile-placed"
                 [class.thr-tile-long]="t.length > 9"
                 [class.thr-tile-pinned]="c.pinned.includes(t)"
-                [disabled]="c.locked"
+                [class.thr-tile-def]="canDef(t)"
+                [attr.aria-haspopup]="canDef(t) ? 'dialog' : null"
+                [disabled]="c.locked && !canDef(t)"
                 cdkDrag
                 [cdkDragData]="t"
                 [cdkDragDisabled]="c.locked || c.pinned.includes(t) || !playable"
@@ -159,7 +161,7 @@
   }
 
   <!-- Win -->
-  @if (won() && !daily()) {
+  @if (won() && !daily() && !reviewing()) {
   <div class="thr-modal-backdrop">
     <div class="thr-modal thr-win-card" role="dialog" aria-label="Puzzle solved">
       <div class="thr-win-emoji">🧶</div>
@@ -183,10 +185,11 @@
       }
       <div class="thr-modal-actions">
         <button class="thr-btn thr-btn-primary" (click)="nextPuzzle()">Next puzzle</button>
+        <button class="thr-btn thr-btn-ghost" (click)="reviewBoard()">Review board</button>
         @if (!practice()) {
           <button class="thr-btn thr-btn-ghost" (click)="share()">Share</button>
         }
-        <button class="thr-btn thr-btn-ghost" (click)="backToPack()">{{ practice() ? 'Home' : event() ? event()!.name : 'Pack ' + pack() }}</button>
+        <button class="thr-btn thr-btn-ghost" (click)="backToPack()">{{ packLabel() }}</button>
       </div>
     </div>
   </div>
@@ -194,6 +197,7 @@
 
   <!-- Daily result: just finished, or reopened later the same day -->
   @if (dailyResult(); as r) {
+  @if (!reviewing()) {
   <div class="thr-modal-backdrop">
     <div class="thr-modal thr-win-card" role="dialog" [attr.aria-label]="'Daily ' + r.day + ' result'">
       <div class="thr-win-emoji">{{ r.status === 'won' ? '🧶' : '🪡' }}</div>
@@ -215,7 +219,42 @@
       <p class="thr-modal-note">Next daily in {{ dailySvc.countdown() }}</p>
       <div class="thr-modal-actions">
         <button class="thr-btn thr-btn-primary" (click)="share()">Share</button>
+        @if (canReview()) {
+          <button class="thr-btn thr-btn-ghost" (click)="reviewBoard()">Review board</button>
+        }
         <button class="thr-btn thr-btn-ghost" (click)="goHome()">Home</button>
+      </div>
+    </div>
+  </div>
+  }
+  }
+
+  <!-- Review board: the solved board stays up; same actions as the card it replaced -->
+  @if (reviewing()) {
+  <div class="thr-review-bar" slot="fixed" role="toolbar" aria-label="Puzzle actions">
+    @if (daily()) {
+      <button class="thr-btn thr-btn-primary" (click)="share()">Share</button>
+      <button class="thr-btn thr-btn-ghost" (click)="goHome()">Home</button>
+    } @else {
+      <button class="thr-btn thr-btn-primary" (click)="nextPuzzle()">Next puzzle</button>
+      @if (!practice()) {
+        <button class="thr-btn thr-btn-ghost" (click)="share()">Share</button>
+      }
+      <button class="thr-btn thr-btn-ghost" (click)="backToPack()">{{ packLabel() }}</button>
+    }
+  </div>
+  }
+
+  <!-- Tile meaning -->
+  @if (defCard(); as d) {
+  <div class="thr-modal-backdrop" slot="fixed" (click)="closeDef()">
+    <div class="thr-modal thr-def-card thr-tone-{{ d.ci }}" role="dialog" [attr.aria-label]="d.tile + ': ' + d.text"
+      (click)="$event.stopPropagation()">
+      <h2 class="thr-def-word">@for (seg of d.segments; track $index) {@if (seg.hit) {<mark class="thr-def-mark">{{ seg.text }}</mark>} @else {{{ seg.text }}}}</h2>
+      <p class="thr-def-cat">{{ d.category }}</p>
+      <p class="thr-def-text">{{ d.text }}</p>
+      <div class="thr-modal-actions">
+        <button class="thr-btn thr-btn-primary" (click)="closeDef()">OK</button>
       </div>
     </div>
   </div>
