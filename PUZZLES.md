@@ -56,6 +56,57 @@ Every tile has **exactly one** correct category on its board.
 - Tiles ≤ 12 characters, 4 per category, 2–5 categories.
 - Never use the word "Connections" anywhere in content.
 
+## Tile definitions (`content/defs/packNN.txt`)
+
+Every tile gets a short meaning **in the sense its category uses**. Players see
+it by tapping a tile in a locked row, a hint-pinned tile, or any tile on the
+Review board after a win. The puzzle files are never touched; the defs file has
+the same name as its pack under `content/defs/`, one block per puzzle in the same
+order, and the `@` line repeats the puzzle's global id and title as a check.
+
+Illustration (the real, finished example is `content/defs/pack01.txt`):
+
+```text
+# Pack 1 definitions. Blocks follow content/pack01.txt order; the @ line repeats id + title as a check.
+@ 1 | Breakfast or Dessert
+Pancake: A flat, round cake of batter cooked on a griddle.
+
+@ 214 | Hidden in Plain Sight
+Shindig: [Shin]dig | A lively party. Hides SHIN.
+Pigtail: [Pig][tail] | PIG + TAIL. A braid of hair.
+Earth: Anagram of HEART. Also our home planet.
+```
+
+- `Tile: text` is a plain entry. `Tile: <marked> | text` is a marked entry:
+  the tile with `[ ]` around each part to highlight. With the brackets removed
+  it must equal the tile exactly. More than one `[ ]` is fine.
+- `text` is ≤ 110 characters, plain and family-friendly, no emoji, and never
+  starts with the tile word. Proper nouns are identified neutrally; on
+  `warning=` puzzles stick to public facts.
+- Use the category's sense: "Rangers" under *Texas* is the MLB team.
+
+**Wordplay categories.** `WORDPLAY_PATTERNS` in `scripts/defs.mjs` is the one
+list both writers and the validator follow (first match wins). The entry
+explains the trick.
+
+| Category name | Kind | Needs `[ ]` marks | Note must name, in CAPS |
+|---|---|---|---|
+| starts `Hides …` | hides | **yes**, the hidden word (`Hides BAT` → the mark must read BAT) | — |
+| contains ` + `, or ends `+ word` | plus | **yes**, the added-to word | — |
+| `Backward …` (no comma) | backward-inside | **yes**, the reversed part | that part reversed |
+| `Reversed, …` / `Backward, …` | reversed | no | the whole tile reversed |
+| starts `Anagram` | anagram | no | a true anagram of the tile |
+| `Starts with` / `Begins with` / `Ends with` / `Ends in` | edge | mark the part when it's a real substring | — |
+| `Hidden in …`, `Sounds like`, `Letters in`, `Add …`, `Drop the …`, `End letter`, `___` blanks | other | no | — |
+
+**Checks** (`node build-puzzles.mjs NN && node validate-puzzles.mjs`):
+errors for a wrong `@` id or title, blocks out of order, an unknown or
+duplicate tile, a bad `[ ]` spelling, empty or over-long text, a missing mark
+or a failed anagram / reversed check. Warnings for starting with the tile word,
+emoji, and the same word reading differently under the same category name in
+another puzzle. Missing files, blocks, and tiles are warnings until
+`DEFS_REQUIRED` in `scripts/defs.mjs` is flipped to `true`.
+
 ## Per-pack recipe (packs 2–10)
 
 Pack 1 skews easy (18/37/28/13/4 %). To land the 1,000-puzzle mix, packs 2–10

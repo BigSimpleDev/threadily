@@ -90,12 +90,20 @@ event pack. Event content lives in `content/pack101.txt` (Halloween), `102`
       ],
       "herrings": ["Austin"],                // optional: deliberate dual-meaning tiles
       "note": "Austin is also a first name", // optional: author note, never shown
-      "warning": "MLB"                       // optional: rights-holder disclaimer
+      "warning": "MLB",                      // optional: rights-holder disclaimer
+      "defs": {                              // optional: per-tile meaning (content/defs)
+        "Rangers": { "text": "Texas's MLB team, based in Arlington." },
+        "Shindig": { "text": "A lively party. Hides SHIN.", "mark": [[0, 4]] } // [start, end) highlights
+      }
     }
   ]
 }
 ```
-Authored order is the answer key; tiles shuffle at runtime.
+Authored order is the answer key; tiles shuffle at runtime. A tile's def opens
+(tap) only once its category is known: a locked row or a hint-pinned tile. After
+a win (or a won daily) **Review board** closes the card, leaves the solved board
+up with a `thr-review-bar` (same actions as the card), and every tile opens its
+def. A lost daily has no review.
 
 **Authoring**: never hand-edit the JSON. Puzzles are written in `content/packNN.txt`
 (format documented at the top of `build-puzzles.mjs`: an `@ <rating> | title` line,
@@ -103,6 +111,11 @@ one `Category: tile, tile, tile, tile` line per category, optional `~ herrings`)
 then `npm run puzzles` compiles and validates. Ids come from pack + position.
 Every tile must belong to exactly one category of its puzzle — a herring may
 *look* like another category but must never genuinely be a member of it.
+Tile definitions are written in `content/defs/packNN.txt` (one block per puzzle,
+`@ <id> | <title>`, then `Tile: text` or `Tile: [Ma]rked | text`); the build
+merges them as `defs`. Format, wordplay-mark rules and checks: `PUZZLES.md`
+("Tile definitions") and `scripts/defs.mjs` (`WORDPLAY_PATTERNS`,
+`DEFS_REQUIRED`). One pack: `node build-puzzles.mjs NN && node validate-puzzles.mjs`.
 
 **Key services** (`src/app/services/`):
 - `GameService` — fetches + caches pack JSON, exposes the current pack.
