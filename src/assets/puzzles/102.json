@@ -24,7 +24,33 @@
       "Touchdown"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Gravy boat": {
+     "text": "A small pitcher with a spout for pouring gravy at the table."
+    },
+    "Platter": {
+     "text": "A large, flat serving dish for a roast or other main course."
+    },
+    "Napkins": {
+     "text": "Cloth or paper squares used to wipe the hands and mouth while eating."
+    },
+    "Centerpiece": {
+     "text": "A decoration, such as flowers or gourds, placed in the middle of the table."
+    },
+    "Kickoff": {
+     "text": "The play that starts a football game or its second half."
+    },
+    "Halftime": {
+     "text": "The break in the middle of a football game, often with a show."
+    },
+    "Parade": {
+     "text": "A holiday-morning broadcast of floats, balloons, and marching bands."
+    },
+    "Touchdown": {
+     "text": "A six-point score in football, made by carrying the ball into the end zone."
+    }
+   }
   },
   {
    "id": 10102,
@@ -49,7 +75,33 @@
       "Mulching"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Crimson": {
+     "text": "A deep, rich red, a common color of autumn leaves."
+    },
+    "Amber": {
+     "text": "A warm, golden-orange yellow."
+    },
+    "Rust": {
+     "text": "A reddish-brown, like the color of aged iron."
+    },
+    "Gold": {
+     "text": "A bright yellow color, seen in many fall leaves."
+    },
+    "Raking": {
+     "text": "Gathering fallen leaves into piles with a long-handled tool."
+    },
+    "Gutters": {
+     "text": "The channels along a roof edge that need clearing of leaves in fall."
+    },
+    "Leaf blowing": {
+     "text": "Using a machine that blasts air to move leaves into a pile."
+    },
+    "Mulching": {
+     "text": "Spreading a layer of shredded leaves or bark to protect soil."
+    }
+   }
   },
   {
    "id": 10103,
@@ -74,7 +126,33 @@
       "Cobbler"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Stuffing": {
+     "text": "A seasoned bread mixture, served alongside the turkey."
+    },
+    "Green beans": {
+     "text": "A veggie side dish, often baked as a casserole at Thanksgiving."
+    },
+    "Rolls": {
+     "text": "Small, soft bread loaves served warm with butter."
+    },
+    "Yams": {
+     "text": "Sweet orange root vegetables, often baked with marshmallows or brown sugar."
+    },
+    "Pecan pie": {
+     "text": "A sweet pie filled with syrupy pecans."
+    },
+    "Apple crisp": {
+     "text": "A baked dessert of sliced apples under a crumbly oat topping."
+    },
+    "Pumpkin roll": {
+     "text": "A rolled spice cake with a creamy filling inside."
+    },
+    "Cobbler": {
+     "text": "A baked fruit dessert with a biscuit or batter topping."
+    }
+   }
   },
   {
    "id": 10104,
@@ -108,7 +186,45 @@
       "Ladle"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pumpkin": {
+     "text": "A custard pie of spiced squash, a Thanksgiving classic."
+    },
+    "Pecan": {
+     "text": "A pie made with a sweet, gooey nut filling."
+    },
+    "Sweet potato": {
+     "text": "A pie made with mashed orange sweet potatoes, a Southern favorite."
+    },
+    "Mincemeat": {
+     "text": "A pie filled with chopped dried fruit, spices, and sometimes suet."
+    },
+    "Sage": {
+     "text": "A fragrant herb that gives stuffing its savory flavor."
+    },
+    "Celery": {
+     "text": "A crunchy green stalk, chopped into stuffing."
+    },
+    "Sausage": {
+     "text": "Seasoned ground meat that is often mixed into stuffing."
+    },
+    "Chestnut": {
+     "text": "A sweet, roasted nut often added to stuffing."
+    },
+    "Drippings": {
+     "text": "The juices and fat left in the pan after roasting meat, used to make gravy."
+    },
+    "Roux": {
+     "text": "A cooked mixture of flour and fat that thickens gravy."
+    },
+    "Giblet": {
+     "text": "The edible organs of a bird, such as the heart and liver, sometimes used in gravy."
+    },
+    "Ladle": {
+     "text": "A long-handled, deep spoon for serving gravy or soup."
+    }
+   }
   },
   {
    "id": 10105,
@@ -142,7 +258,45 @@
       "Pongal"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Wheat": {
+     "text": "A grain crop ground into flour, harvested in summer."
+    },
+    "Barley": {
+     "text": "A grain crop used for animal feed, food, and brewing."
+    },
+    "Hay": {
+     "text": "Dried grass cut and stored as animal feed."
+    },
+    "Soybeans": {
+     "text": "Protein-rich beans harvested for food, oil, and animal feed."
+    },
+    "Sickle": {
+     "text": "A hand tool with a short curved blade for cutting grain."
+    },
+    "Scythe": {
+     "text": "A long-handled tool with a curved blade for mowing grain or grass."
+    },
+    "Pitchfork": {
+     "text": "A long-handled fork for tossing hay or straw."
+    },
+    "Combine": {
+     "text": "A big machine that cuts, threshes, and cleans grain in one pass."
+    },
+    "Sukkot": {
+     "text": "A Jewish autumn harvest festival with a week of meals in a hut."
+    },
+    "Chuseok": {
+     "text": "A Korean harvest festival, held in autumn, with a family feast."
+    },
+    "Lammas": {
+     "text": "An old English harvest festival that celebrates the first grain, on August 1."
+    },
+    "Pongal": {
+     "text": "A South Indian harvest festival marked by cooking a sweet rice dish."
+    }
+   }
   },
   {
    "id": 10106,
@@ -176,7 +330,45 @@
       "Rest"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Wattle": {
+     "text": "The red flap of skin that hangs from a turkey's throat."
+    },
+    "Snood": {
+     "text": "The fleshy flap that dangles over a turkey's beak."
+    },
+    "Wishbone": {
+     "text": "The forked bone of a bird that two people pull apart to make a wish."
+    },
+    "Drumstick": {
+     "text": "The lower part of a turkey's leg, a popular piece to eat."
+    },
+    "Gobble": {
+     "text": "The loud, warbling call a male turkey makes."
+    },
+    "Cluck": {
+     "text": "A short, clicking call, like a hen's."
+    },
+    "Purr": {
+     "text": "A soft, rolling sound turkeys make when content."
+    },
+    "Yelp": {
+     "text": "A high-pitched call turkeys use to find each other."
+    },
+    "Brine": {
+     "text": "To soak the bird in salt water to keep it juicy, or the salty liquid itself."
+    },
+    "Baste": {
+     "text": "To spoon juices or butter over a roast while it cooks."
+    },
+    "Truss": {
+     "text": "To tie the bird's legs and wings so it cooks evenly."
+    },
+    "Rest": {
+     "text": "To let a cooked turkey sit before carving, so the juices settle."
+    }
+   }
   },
   {
    "id": 10107,
@@ -210,7 +402,45 @@
       "Board game"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Sippy cup": {
+     "text": "A spill-proof cup with a lid and spout for small children."
+    },
+    "Crayons": {
+     "text": "Colored wax sticks that kids draw with, often put out to keep them busy."
+    },
+    "Booster seat": {
+     "text": "A raised seat that lifts a child up to the table."
+    },
+    "Paper hat": {
+     "text": "A folded party hat, often a fun extra at the kids' table."
+    },
+    "Wine glass": {
+     "text": "A stemmed glass for serving wine, set out for the adults."
+    },
+    "Cloth napkin": {
+     "text": "A fabric napkin, a step up from paper at the formal table."
+    },
+    "Candles": {
+     "text": "Wax sticks with wicks, lit for a warm mood at the dinner table."
+    },
+    "Place card": {
+     "text": "A small card showing where each guest should sit."
+    },
+    "Nap": {
+     "text": "A short sleep, a common thing to take after a big meal."
+    },
+    "Leftovers": {
+     "text": "Food that remains after a meal, saved for later."
+    },
+    "Dishes": {
+     "text": "Plates and cutlery that need washing after dinner."
+    },
+    "Board game": {
+     "text": "A game played on a board, a common family activity after a meal."
+    }
+   }
   },
   {
    "id": 10108,
@@ -247,7 +477,45 @@
    ],
    "herrings": [
     "Harvest"
-   ]
+   ],
+   "defs": {
+    "Hold": {
+     "text": "The space below deck of a ship where cargo is kept."
+    },
+    "Deck": {
+     "text": "The floor of a ship, where sailors and passengers walk."
+    },
+    "Mast": {
+     "text": "A tall pole that holds up a ship's sails."
+    },
+    "Rigging": {
+     "text": "The ropes and chains that support and control a ship's sails."
+    },
+    "Plymouth": {
+     "text": "The Massachusetts colony founded by the Mayflower passengers in 1620."
+    },
+    "Settlers": {
+     "text": "People who move to a new place to live and build a community."
+    },
+    "Compact": {
+     "text": "The Mayflower Compact, an agreement signed in 1620 to govern the new colony."
+    },
+    "Harvest": {
+     "text": "The gathering of crops, the occasion the colonists celebrated in 1621."
+    },
+    "Wampanoag": {
+     "text": "A Native nation of southeastern New England, whose people lived near Plymouth."
+    },
+    "Narragansett": {
+     "text": "A Native nation of what is now Rhode Island."
+    },
+    "Pequot": {
+     "text": "A Native nation of what is now southeastern Connecticut."
+    },
+    "Nipmuc": {
+     "text": "A Native nation of central Massachusetts and nearby areas."
+    }
+   }
   },
   {
    "id": 10109,
@@ -281,7 +549,45 @@
       "Fruit basket"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Family": {
+     "text": "Relatives, a common thing to be thankful for."
+    },
+    "Health": {
+     "text": "Being well in body and mind, something people give thanks for."
+    },
+    "Friends": {
+     "text": "People you like and trust, a common thing to be thankful for."
+    },
+    "Home": {
+     "text": "A place to live, something people give thanks for."
+    },
+    "Cheers": {
+     "text": "An informal way of saying thanks, especially in British English."
+    },
+    "Ta": {
+     "text": "A short, casual British way of saying thank you."
+    },
+    "Much obliged": {
+     "text": "An old-fashioned way of saying you are grateful."
+    },
+    "Kudos": {
+     "text": "Praise or credit given for an achievement."
+    },
+    "Flowers": {
+     "text": "A bouquet of blooms, a common thank-you gift."
+    },
+    "Card": {
+     "text": "A folded paper with a written message, sent to say thanks."
+    },
+    "Chocolates": {
+     "text": "Sweet treats, a common thank-you gift."
+    },
+    "Fruit basket": {
+     "text": "A basket of fresh fruit, given as a thank-you gift."
+    }
+   }
   },
   {
    "id": 10110,
@@ -315,7 +621,45 @@
       "Bagger"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Doorbuster": {
+     "text": "A big sale item offered at a very low price to draw shoppers in early."
+    },
+    "Markdown": {
+     "text": "A cut in the price of an item."
+    },
+    "Clearance": {
+     "text": "A sale to sell off remaining stock at a low price."
+    },
+    "Rebate": {
+     "text": "A refund of part of the price, given after you buy something."
+    },
+    "Electronics": {
+     "text": "The store section with gadgets such as TVs and phones."
+    },
+    "Housewares": {
+     "text": "The store section with kitchen and home items."
+    },
+    "Toys": {
+     "text": "The store section with playthings for children."
+    },
+    "Apparel": {
+     "text": "The store section with clothing."
+    },
+    "Receipt": {
+     "text": "A slip of paper listing what you bought and paid."
+    },
+    "Coupon": {
+     "text": "A voucher that gives a discount on a purchase."
+    },
+    "Register": {
+     "text": "The machine at the checkout where purchases are rung up."
+    },
+    "Bagger": {
+     "text": "A store worker who puts groceries into bags."
+    }
+   }
   },
   {
    "id": 10111,
@@ -353,7 +697,45 @@
    "herrings": [
     "Squash",
     "Acorn"
-   ]
+   ],
+   "defs": {
+    "Butternut": {
+     "text": "A tan winter squash with sweet, orange flesh and a long neck."
+    },
+    "Acorn": {
+     "text": "A dark green, ribbed winter squash shaped like its namesake nut."
+    },
+    "Delicata": {
+     "text": "A small, oblong winter squash with cream and green stripes and an edible skin."
+    },
+    "Kabocha": {
+     "text": "A Japanese winter squash with sweet, dense flesh."
+    },
+    "Zucchini": {
+     "text": "A long, dark green summer squash."
+    },
+    "Pattypan": {
+     "text": "A small, round summer squash with scalloped edges."
+    },
+    "Crookneck": {
+     "text": "A yellow summer squash with a curved neck."
+    },
+    "Cousa": {
+     "text": "A pale green, tender summer squash, popular in Middle Eastern cooking."
+    },
+    "Squash": {
+     "text": "A fast indoor racket game played with a small rubber ball against walls."
+    },
+    "Racquetball": {
+     "text": "An indoor racket sport played with a hollow rubber ball against walls."
+    },
+    "Handball": {
+     "text": "A sport in which players hit a ball against a wall with their hands."
+    },
+    "Jai alai": {
+     "text": "A fast ball game from the Basque region, played with a long curved basket against a wall."
+    }
+   }
   },
   {
    "id": 10112,
@@ -390,7 +772,45 @@
    ],
    "herrings": [
     "Silk"
-   ]
+   ],
+   "defs": {
+    "Cornbread": {
+     "text": "A quick bread made with cornmeal."
+    },
+    "Spoonbread": {
+     "text": "A soft, pudding-like Southern dish made with cornmeal."
+    },
+    "Hominy": {
+     "text": "Dried corn kernels soaked to make them swell and soften."
+    },
+    "Polenta": {
+     "text": "An Italian dish of boiled cornmeal."
+    },
+    "Husk": {
+     "text": "The papery leaf layers that wrap an ear of corn."
+    },
+    "Silk": {
+     "text": "The fine, thread-like strands on an ear of corn."
+    },
+    "Kernel": {
+     "text": "A single seed of corn, the part you eat."
+    },
+    "Cob": {
+     "text": "The woody core that corn kernels grow on."
+    },
+    "Dog": {
+     "text": "As in \"corn dog\": a hot dog coated in cornmeal batter and fried on a stick."
+    },
+    "Flakes": {
+     "text": "As in \"corn flakes\": a crisp breakfast cereal made from toasted corn."
+    },
+    "Starch": {
+     "text": "As in \"cornstarch\": a fine powder from corn, used to thicken sauces."
+    },
+    "Rows": {
+     "text": "As in \"cornrows\": a hairstyle of tight braids lying close to the scalp."
+    }
+   }
   },
   {
    "id": 10113,
@@ -424,7 +844,45 @@
       "Bog rosemary"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Tomato": {
+     "text": "A juicy red fruit, usually eaten as a vegetable."
+    },
+    "Beet": {
+     "text": "A deep red root vegetable."
+    },
+    "Radish": {
+     "text": "A crisp root vegetable with a red skin and a peppery bite."
+    },
+    "Pomegranate": {
+     "text": "A fruit filled with juicy, ruby-red seeds."
+    },
+    "Rhubarb": {
+     "text": "A plant with tart red stalks, often used in pies."
+    },
+    "Gooseberry": {
+     "text": "A small, sour green berry."
+    },
+    "Tamarind": {
+     "text": "A sour, sticky tropical fruit pod used in cooking."
+    },
+    "Lemon": {
+     "text": "A bright yellow citrus fruit with a very sour taste."
+    },
+    "Sphagnum": {
+     "text": "A spongy peat moss that grows in bogs."
+    },
+    "Pitcher": {
+     "text": "A carnivorous bog plant with a tube-shaped leaf that traps insects."
+    },
+    "Sundew": {
+     "text": "A small bog plant with sticky, dewy tentacles that catch insects."
+    },
+    "Bog rosemary": {
+     "text": "A small evergreen shrub with pink flowers that grows in peat bogs."
+    }
+   }
   },
   {
    "id": 10114,
@@ -458,7 +916,45 @@
       "Philadelphia"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Float": {
+     "text": "A decorated platform that is rolled or pulled along a parade route."
+    },
+    "Balloon": {
+     "text": "A giant inflated figure, a feature of big holiday parades."
+    },
+    "Drumline": {
+     "text": "A group of marching percussionists in a parade."
+    },
+    "Confetti": {
+     "text": "Small bits of colored paper thrown in celebration."
+    },
+    "Marshal": {
+     "text": "The honored leader or organizer of a parade."
+    },
+    "Drum major": {
+     "text": "The person who leads a marching band, often with a baton."
+    },
+    "Twirler": {
+     "text": "A performer who spins and tosses a baton in a parade."
+    },
+    "Handler": {
+     "text": "A person who guides a big parade balloon with ropes."
+    },
+    "Pasadena": {
+     "text": "The California city that hosts the annual Rose Parade."
+    },
+    "New Orleans": {
+     "text": "The Louisiana city famous for its Mardi Gras parades."
+    },
+    "Rio": {
+     "text": "Brazil's Rio de Janeiro, famous for its Carnival parades."
+    },
+    "Philadelphia": {
+     "text": "The Pennsylvania city that hosts the annual Mummers Parade on New Year's Day."
+    }
+   }
   },
   {
    "id": 10115,
@@ -492,7 +988,45 @@
       "Jack"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Trot": {
+     "text": "As in \"turkey trot\": a Thanksgiving-day fun run, or an old-time dance."
+    },
+    "Baster": {
+     "text": "As in \"turkey baster\": a kitchen tool with a bulb for squirting juices over a roast."
+    },
+    "Vulture": {
+     "text": "As in \"turkey vulture\": a large dark scavenging bird with a bare red head."
+    },
+    "Club": {
+     "text": "As in \"turkey club\": a sandwich with turkey, bacon, lettuce, and tomato."
+    },
+    "Juice": {
+     "text": "As in \"cranberry juice\": a tart red drink pressed from cranberries."
+    },
+    "Bog": {
+     "text": "As in \"cranberry bog\": the wet field where cranberries grow."
+    },
+    "Relish": {
+     "text": "As in \"cranberry relish\": a chopped, tangy side dish served with turkey."
+    },
+    "Muffin": {
+     "text": "As in \"cranberry muffin\": a small baked quick bread dotted with cranberries."
+    },
+    "Cart": {
+     "text": "As in \"apple cart\": a wheeled cart for carrying apples, as in \"upset the apple cart\"."
+    },
+    "Turnover": {
+     "text": "As in \"apple turnover\": a folded pastry with an apple filling."
+    },
+    "Sauce": {
+     "text": "As in \"applesauce\": cooked, mashed apples."
+    },
+    "Jack": {
+     "text": "As in \"applejack\": a strong drink made from apples."
+    }
+   }
   },
   {
    "id": 10116,
@@ -526,7 +1060,45 @@
       "Soap"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Home": {
+     "text": "As in \"home plate\": the five-sided base in baseball where batters stand."
+    },
+    "License": {
+     "text": "As in \"license plate\": the metal tag with letters and numbers on a vehicle."
+    },
+    "Name": {
+     "text": "As in \"name plate\": a small sign showing a person's name."
+    },
+    "Tectonic": {
+     "text": "As in \"tectonic plate\": a giant slab of Earth's crust."
+    },
+    "Super": {
+     "text": "As in \"Super Bowl\": the championship game of the NFL."
+    },
+    "Dust": {
+     "text": "As in \"Dust Bowl\": the dry region of the 1930s Great Plains hit by dust storms."
+    },
+    "Goldfish": {
+     "text": "As in \"goldfish bowl\": a round glass tank for a pet fish."
+    },
+    "Toilet": {
+     "text": "As in \"toilet bowl\": the basin of a bathroom fixture."
+    },
+    "Petri": {
+     "text": "As in \"petri dish\": a shallow, round glass dish used to grow cultures in labs."
+    },
+    "Satellite": {
+     "text": "As in \"satellite dish\": a curved antenna that receives signals from space."
+    },
+    "Butter": {
+     "text": "As in \"butter dish\": a small covered dish for serving butter."
+    },
+    "Soap": {
+     "text": "As in \"soap dish\": a small tray that holds a bar of soap."
+    }
+   }
   },
   {
    "id": 10117,
@@ -560,7 +1132,45 @@
       "Ese"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Xie xie": {
+     "text": "How to say thank you in Mandarin Chinese."
+    },
+    "Kamsahamnida": {
+     "text": "How to say thank you formally in Korean."
+    },
+    "Khop khun": {
+     "text": "How to say thank you in Thai."
+    },
+    "Salamat": {
+     "text": "How to say thank you in Filipino (Tagalog)."
+    },
+    "Grazie": {
+     "text": "How to say thank you in Italian."
+    },
+    "Dziekuje": {
+     "text": "How to say thank you in Polish."
+    },
+    "Obrigado": {
+     "text": "How to say thank you in Portuguese, said by a man."
+    },
+    "Takk": {
+     "text": "How to say thank you in Norwegian."
+    },
+    "Asante": {
+     "text": "How to say thank you in Swahili."
+    },
+    "Ngiyabonga": {
+     "text": "How to say thank you in Zulu."
+    },
+    "Medaase": {
+     "text": "How to say thank you in Twi, spoken in Ghana."
+    },
+    "Ese": {
+     "text": "How to say thank you in Yoruba, spoken in Nigeria."
+    }
+   }
   },
   {
    "id": 10118,
@@ -594,7 +1204,45 @@
       "Brisket"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Wishbone": {
+     "text": "The forked bone of a bird that two people pull apart to make a wish."
+    },
+    "Cracker": {
+     "text": "A holiday party favor that bangs when two people pull its ends."
+    },
+    "Muscle": {
+     "text": "To pull one is to strain it by overstretching."
+    },
+    "Rank": {
+     "text": "To pull it is to use a higher authority to get your way, as in \"pull rank\"."
+    },
+    "Stocking": {
+     "text": "A sock-shaped bag that is stuffed with small gifts at Christmas."
+    },
+    "Envelope": {
+     "text": "A paper sleeve that you stuff with a letter or card."
+    },
+    "Mushroom": {
+     "text": "A fungus stuffed with a savory filling before baking."
+    },
+    "Pepper": {
+     "text": "A hollow vegetable stuffed with rice or meat and baked."
+    },
+    "Hem": {
+     "text": "To baste a hem is to sew it loosely with long stitches before the final stitch."
+    },
+    "Seam": {
+     "text": "To baste a seam is to sew it loosely and temporarily with long stitches."
+    },
+    "Quilt": {
+     "text": "To baste a quilt is to loosely stitch its layers together before quilting."
+    },
+    "Brisket": {
+     "text": "A cut of beef that you baste with its juices as it cooks."
+    }
+   }
   },
   {
    "id": 10119,
@@ -628,7 +1276,45 @@
       "Little James"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bradford": {
+     "text": "William Bradford, governor of Plymouth Colony and a Mayflower passenger."
+    },
+    "Standish": {
+     "text": "Myles Standish, military leader of Plymouth Colony and a Mayflower passenger."
+    },
+    "Alden": {
+     "text": "John Alden, a Mayflower passenger who became a leader of Plymouth Colony."
+    },
+    "Brewster": {
+     "text": "William Brewster, a Mayflower passenger and religious leader of Plymouth Colony."
+    },
+    "Massasoit": {
+     "text": "The Wampanoag leader who made a peace treaty with the Plymouth settlers."
+    },
+    "Squanto": {
+     "text": "A Patuxet man who helped the Plymouth settlers learn to grow crops."
+    },
+    "Hobbamock": {
+     "text": "A Pokanoket Wampanoag man who served as a guide and interpreter for Plymouth Colony."
+    },
+    "Metacom": {
+     "text": "A Wampanoag leader, son of Massasoit, known to the English as King Philip."
+    },
+    "Speedwell": {
+     "text": "A ship that set out with the Mayflower but was found unseaworthy and turned back."
+    },
+    "Fortune": {
+     "text": "A ship that brought more settlers to Plymouth in 1621."
+    },
+    "Anne": {
+     "text": "A ship that brought more settlers to Plymouth in 1623."
+    },
+    "Little James": {
+     "text": "A small ship that arrived at Plymouth in 1623, along with the Anne."
+    }
+   }
   },
   {
    "id": 10120,
@@ -666,7 +1352,45 @@
    "herrings": [
     "Bourbon Red",
     "Early Black"
-   ]
+   ],
+   "defs": {
+    "Bourbon Red": {
+     "text": "A heritage turkey breed with reddish-brown feathers and white wing tips."
+    },
+    "Royal Palm": {
+     "text": "A small heritage turkey breed with white and black feathers."
+    },
+    "Bronze": {
+     "text": "A heritage turkey breed with coppery, iridescent plumage."
+    },
+    "Midget White": {
+     "text": "A small, white heritage turkey breed that is compact in size."
+    },
+    "Northern Spy": {
+     "text": "An old American apple variety, known for being good for pies."
+    },
+    "Baldwin": {
+     "text": "An old American apple variety, once the top New England apple."
+    },
+    "Winesap": {
+     "text": "An old tangy American apple variety, good for cider and baking."
+    },
+    "Pippin": {
+     "text": "An old apple variety, a name used for many types of apples."
+    },
+    "Stevens": {
+     "text": "A widely grown cranberry variety, known for its large, dark red fruit."
+    },
+    "Ben Lear": {
+     "text": "An older cranberry variety, once widely grown in Wisconsin."
+    },
+    "Early Black": {
+     "text": "A traditional cranberry variety that ripens early and is dark red."
+    },
+    "Howes": {
+     "text": "An old Massachusetts cranberry variety, known for keeping well in storage."
+    }
+   }
   }
  ]
 }

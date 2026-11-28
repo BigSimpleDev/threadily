@@ -1,0 +1,270 @@
+# Pack 102 definitions. Blocks follow content/pack102.txt order; the @ line repeats id + title as a check.
+# Format and rules: PUZZLES.md ("Tile definitions") and scripts/defs.mjs.
+
+@ 10101 | Feast or Football
+Gravy boat: A small pitcher with a spout for pouring gravy at the table.
+Platter: A large, flat serving dish for a roast or other main course.
+Napkins: Cloth or paper squares used to wipe the hands and mouth while eating.
+Centerpiece: A decoration, such as flowers or gourds, placed in the middle of the table.
+Kickoff: The play that starts a football game or its second half.
+Halftime: The break in the middle of a football game, often with a show.
+Parade: A holiday-morning broadcast of floats, balloons, and marching bands.
+Touchdown: A six-point score in football, made by carrying the ball into the end zone.
+
+@ 10102 | Leaf Pile
+Crimson: A deep, rich red, a common color of autumn leaves.
+Amber: A warm, golden-orange yellow.
+Rust: A reddish-brown, like the color of aged iron.
+Gold: A bright yellow color, seen in many fall leaves.
+Raking: Gathering fallen leaves into piles with a long-handled tool.
+Gutters: The channels along a roof edge that need clearing of leaves in fall.
+Leaf blowing: Using a machine that blasts air to move leaves into a pile.
+Mulching: Spreading a layer of shredded leaves or bark to protect soil.
+
+@ 10103 | Sides and Sweets
+Stuffing: A seasoned bread mixture, served alongside the turkey.
+Green beans: A veggie side dish, often baked as a casserole at Thanksgiving.
+Rolls: Small, soft bread loaves served warm with butter.
+Yams: Sweet orange root vegetables, often baked with marshmallows or brown sugar.
+Pecan pie: A sweet pie filled with syrupy pecans.
+Apple crisp: A baked dessert of sliced apples under a crumbly oat topping.
+Pumpkin roll: A rolled spice cake with a creamy filling inside.
+Cobbler: A baked fruit dessert with a biscuit or batter topping.
+
+@ 10104 | Plenty to Go Around
+Pumpkin: A custard pie of spiced squash, a Thanksgiving classic.
+Pecan: A pie made with a sweet, gooey nut filling.
+Sweet potato: A pie made with mashed orange sweet potatoes, a Southern favorite.
+Mincemeat: A pie filled with chopped dried fruit, spices, and sometimes suet.
+Sage: A fragrant herb that gives stuffing its savory flavor.
+Celery: A crunchy green stalk, chopped into stuffing.
+Sausage: Seasoned ground meat that is often mixed into stuffing.
+Chestnut: A sweet, roasted nut often added to stuffing.
+Drippings: The juices and fat left in the pan after roasting meat, used to make gravy.
+Roux: A cooked mixture of flour and fat that thickens gravy.
+Giblet: The edible organs of a bird, such as the heart and liver, sometimes used in gravy.
+Ladle: A long-handled, deep spoon for serving gravy or soup.
+
+@ 10105 | Harvest Time
+Wheat: A grain crop ground into flour, harvested in summer.
+Barley: A grain crop used for animal feed, food, and brewing.
+Hay: Dried grass cut and stored as animal feed.
+Soybeans: Protein-rich beans harvested for food, oil, and animal feed.
+Sickle: A hand tool with a short curved blade for cutting grain.
+Scythe: A long-handled tool with a curved blade for mowing grain or grass.
+Pitchfork: A long-handled fork for tossing hay or straw.
+Combine: A big machine that cuts, threshes, and cleans grain in one pass.
+Sukkot: A Jewish autumn harvest festival with a week of meals in a hut.
+Chuseok: A Korean harvest festival, held in autumn, with a family feast.
+Lammas: An old English harvest festival that celebrates the first grain, on August 1.
+Pongal: A South Indian harvest festival marked by cooking a sweet rice dish.
+
+@ 10106 | Turkey Talk
+Wattle: The red flap of skin that hangs from a turkey's throat.
+Snood: The fleshy flap that dangles over a turkey's beak.
+Wishbone: The forked bone of a bird that two people pull apart to make a wish.
+Drumstick: The lower part of a turkey's leg, a popular piece to eat.
+Gobble: The loud, warbling call a male turkey makes.
+Cluck: A short, clicking call, like a hen's.
+Purr: A soft, rolling sound turkeys make when content.
+Yelp: A high-pitched call turkeys use to find each other.
+Brine: To soak the bird in salt water to keep it juicy, or the salty liquid itself.
+Baste: To spoon juices or butter over a roast while it cooks.
+Truss: To tie the bird's legs and wings so it cooks evenly.
+Rest: To let a cooked turkey sit before carving, so the juices settle.
+
+@ 10107 | Family Table
+Sippy cup: A spill-proof cup with a lid and spout for small children.
+Crayons: Colored wax sticks that kids draw with, often put out to keep them busy.
+Booster seat: A raised seat that lifts a child up to the table.
+Paper hat: A folded party hat, often a fun extra at the kids' table.
+Wine glass: A stemmed glass for serving wine, set out for the adults.
+Cloth napkin: A fabric napkin, a step up from paper at the formal table.
+Candles: Wax sticks with wicks, lit for a warm mood at the dinner table.
+Place card: A small card showing where each guest should sit.
+Nap: A short sleep, a common thing to take after a big meal.
+Leftovers: Food that remains after a meal, saved for later.
+Dishes: Plates and cutlery that need washing after dinner.
+Board game: A game played on a board, a common family activity after a meal.
+
+@ 10108 | Mayflower Voyage
+Hold: The space below deck of a ship where cargo is kept.
+Deck: The floor of a ship, where sailors and passengers walk.
+Mast: A tall pole that holds up a ship's sails.
+Rigging: The ropes and chains that support and control a ship's sails.
+Plymouth: The Massachusetts colony founded by the Mayflower passengers in 1620.
+Settlers: People who move to a new place to live and build a community.
+Compact: The Mayflower Compact, an agreement signed in 1620 to govern the new colony.
+Harvest: The gathering of crops, the occasion the colonists celebrated in 1621.
+Wampanoag: A Native nation of southeastern New England, whose people lived near Plymouth.
+Narragansett: A Native nation of what is now Rhode Island.
+Pequot: A Native nation of what is now southeastern Connecticut.
+Nipmuc: A Native nation of central Massachusetts and nearby areas.
+
+@ 10109 | Gratitude List
+Family: Relatives, a common thing to be thankful for.
+Health: Being well in body and mind, something people give thanks for.
+Friends: People you like and trust, a common thing to be thankful for.
+Home: A place to live, something people give thanks for.
+Cheers: An informal way of saying thanks, especially in British English.
+Ta: A short, casual British way of saying thank you.
+Much obliged: An old-fashioned way of saying you are grateful.
+Kudos: Praise or credit given for an achievement.
+Flowers: A bouquet of blooms, a common thank-you gift.
+Card: A folded paper with a written message, sent to say thanks.
+Chocolates: Sweet treats, a common thank-you gift.
+Fruit basket: A basket of fresh fruit, given as a thank-you gift.
+
+@ 10110 | Black Friday
+Doorbuster: A big sale item offered at a very low price to draw shoppers in early.
+Markdown: A cut in the price of an item.
+Clearance: A sale to sell off remaining stock at a low price.
+Rebate: A refund of part of the price, given after you buy something.
+Electronics: The store section with gadgets such as TVs and phones.
+Housewares: The store section with kitchen and home items.
+Toys: The store section with playthings for children.
+Apparel: The store section with clothing.
+Receipt: A slip of paper listing what you bought and paid.
+Coupon: A voucher that gives a discount on a purchase.
+Register: The machine at the checkout where purchases are rung up.
+Bagger: A store worker who puts groceries into bags.
+
+@ 10111 | Squash Court
+Butternut: A tan winter squash with sweet, orange flesh and a long neck.
+Acorn: A dark green, ribbed winter squash shaped like its namesake nut.
+Delicata: A small, oblong winter squash with cream and green stripes and an edible skin.
+Kabocha: A Japanese winter squash with sweet, dense flesh.
+Zucchini: A long, dark green summer squash.
+Pattypan: A small, round summer squash with scalloped edges.
+Crookneck: A yellow summer squash with a curved neck.
+Cousa: A pale green, tender summer squash, popular in Middle Eastern cooking.
+Squash: A fast indoor racket game played with a small rubber ball against walls.
+Racquetball: An indoor racket sport played with a hollow rubber ball against walls.
+Handball: A sport in which players hit a ball against a wall with their hands.
+Jai alai: A fast ball game from the Basque region, played with a long curved basket against a wall.
+
+@ 10112 | Corn Maze
+Cornbread: A quick bread made with cornmeal.
+Spoonbread: A soft, pudding-like Southern dish made with cornmeal.
+Hominy: Dried corn kernels soaked to make them swell and soften.
+Polenta: An Italian dish of boiled cornmeal.
+Husk: The papery leaf layers that wrap an ear of corn.
+Silk: The fine, thread-like strands on an ear of corn.
+Kernel: A single seed of corn, the part you eat.
+Cob: The woody core that corn kernels grow on.
+Dog: As in "corn dog": a hot dog coated in cornmeal batter and fried on a stick.
+Flakes: As in "corn flakes": a crisp breakfast cereal made from toasted corn.
+Starch: As in "cornstarch": a fine powder from corn, used to thicken sauces.
+Rows: As in "cornrows": a hairstyle of tight braids lying close to the scalp.
+
+@ 10113 | Cranberry Bog
+Tomato: A juicy red fruit, usually eaten as a vegetable.
+Beet: A deep red root vegetable.
+Radish: A crisp root vegetable with a red skin and a peppery bite.
+Pomegranate: A fruit filled with juicy, ruby-red seeds.
+Rhubarb: A plant with tart red stalks, often used in pies.
+Gooseberry: A small, sour green berry.
+Tamarind: A sour, sticky tropical fruit pod used in cooking.
+Lemon: A bright yellow citrus fruit with a very sour taste.
+Sphagnum: A spongy peat moss that grows in bogs.
+Pitcher: A carnivorous bog plant with a tube-shaped leaf that traps insects.
+Sundew: A small bog plant with sticky, dewy tentacles that catch insects.
+Bog rosemary: A small evergreen shrub with pink flowers that grows in peat bogs.
+
+@ 10114 | Parade Route
+Float: A decorated platform that is rolled or pulled along a parade route.
+Balloon: A giant inflated figure, a feature of big holiday parades.
+Drumline: A group of marching percussionists in a parade.
+Confetti: Small bits of colored paper thrown in celebration.
+Marshal: The honored leader or organizer of a parade.
+Drum major: The person who leads a marching band, often with a baton.
+Twirler: A performer who spins and tosses a baton in a parade.
+Handler: A person who guides a big parade balloon with ropes.
+Pasadena: The California city that hosts the annual Rose Parade.
+New Orleans: The Louisiana city famous for its Mardi Gras parades.
+Rio: Brazil's Rio de Janeiro, famous for its Carnival parades.
+Philadelphia: The Pennsylvania city that hosts the annual Mummers Parade on New Year's Day.
+
+@ 10115 | Gobble Gobble
+Trot: As in "turkey trot": a Thanksgiving-day fun run, or an old-time dance.
+Baster: As in "turkey baster": a kitchen tool with a bulb for squirting juices over a roast.
+Vulture: As in "turkey vulture": a large dark scavenging bird with a bare red head.
+Club: As in "turkey club": a sandwich with turkey, bacon, lettuce, and tomato.
+Juice: As in "cranberry juice": a tart red drink pressed from cranberries.
+Bog: As in "cranberry bog": the wet field where cranberries grow.
+Relish: As in "cranberry relish": a chopped, tangy side dish served with turkey.
+Muffin: As in "cranberry muffin": a small baked quick bread dotted with cranberries.
+Cart: As in "apple cart": a wheeled cart for carrying apples, as in "upset the apple cart".
+Turnover: As in "apple turnover": a folded pastry with an apple filling.
+Sauce: As in "applesauce": cooked, mashed apples.
+Jack: As in "applejack": a strong drink made from apples.
+
+@ 10116 | Pass the Plate
+Home: As in "home plate": the five-sided base in baseball where batters stand.
+License: As in "license plate": the metal tag with letters and numbers on a vehicle.
+Name: As in "name plate": a small sign showing a person's name.
+Tectonic: As in "tectonic plate": a giant slab of Earth's crust.
+Super: As in "Super Bowl": the championship game of the NFL.
+Dust: As in "Dust Bowl": the dry region of the 1930s Great Plains hit by dust storms.
+Goldfish: As in "goldfish bowl": a round glass tank for a pet fish.
+Toilet: As in "toilet bowl": the basin of a bathroom fixture.
+Petri: As in "petri dish": a shallow, round glass dish used to grow cultures in labs.
+Satellite: As in "satellite dish": a curved antenna that receives signals from space.
+Butter: As in "butter dish": a small covered dish for serving butter.
+Soap: As in "soap dish": a small tray that holds a bar of soap.
+
+@ 10117 | Thanks Abroad
+Xie xie: How to say thank you in Mandarin Chinese.
+Kamsahamnida: How to say thank you formally in Korean.
+Khop khun: How to say thank you in Thai.
+Salamat: How to say thank you in Filipino (Tagalog).
+Grazie: How to say thank you in Italian.
+Dziekuje: How to say thank you in Polish.
+Obrigado: How to say thank you in Portuguese, said by a man.
+Takk: How to say thank you in Norwegian.
+Asante: How to say thank you in Swahili.
+Ngiyabonga: How to say thank you in Zulu.
+Medaase: How to say thank you in Twi, spoken in Ghana.
+Ese: How to say thank you in Yoruba, spoken in Nigeria.
+
+@ 10118 | Wishbone
+Wishbone: The forked bone of a bird that two people pull apart to make a wish.
+Cracker: A holiday party favor that bangs when two people pull its ends.
+Muscle: To pull one is to strain it by overstretching.
+Rank: To pull it is to use a higher authority to get your way, as in "pull rank".
+Stocking: A sock-shaped bag that is stuffed with small gifts at Christmas.
+Envelope: A paper sleeve that you stuff with a letter or card.
+Mushroom: A fungus stuffed with a savory filling before baking.
+Pepper: A hollow vegetable stuffed with rice or meat and baked.
+Hem: To baste a hem is to sew it loosely with long stitches before the final stitch.
+Seam: To baste a seam is to sew it loosely and temporarily with long stitches.
+Quilt: To baste a quilt is to loosely stitch its layers together before quilting.
+Brisket: A cut of beef that you baste with its juices as it cooks.
+
+@ 10119 | First Thanksgiving
+Bradford: William Bradford, governor of Plymouth Colony and a Mayflower passenger.
+Standish: Myles Standish, military leader of Plymouth Colony and a Mayflower passenger.
+Alden: John Alden, a Mayflower passenger who became a leader of Plymouth Colony.
+Brewster: William Brewster, a Mayflower passenger and religious leader of Plymouth Colony.
+Massasoit: The Wampanoag leader who made a peace treaty with the Plymouth settlers.
+Squanto: A Patuxet man who helped the Plymouth settlers learn to grow crops.
+Hobbamock: A Pokanoket Wampanoag man who served as a guide and interpreter for Plymouth Colony.
+Metacom: A Wampanoag leader, son of Massasoit, known to the English as King Philip.
+Speedwell: A ship that set out with the Mayflower but was found unseaworthy and turned back.
+Fortune: A ship that brought more settlers to Plymouth in 1621.
+Anne: A ship that brought more settlers to Plymouth in 1623.
+Little James: A small ship that arrived at Plymouth in 1623, along with the Anne.
+
+@ 10120 | Heirloom Harvest
+Bourbon Red: A heritage turkey breed with reddish-brown feathers and white wing tips.
+Royal Palm: A small heritage turkey breed with white and black feathers.
+Bronze: A heritage turkey breed with coppery, iridescent plumage.
+Midget White: A small, white heritage turkey breed that is compact in size.
+Northern Spy: An old American apple variety, known for being good for pies.
+Baldwin: An old American apple variety, once the top New England apple.
+Winesap: An old tangy American apple variety, good for cider and baking.
+Pippin: An old apple variety, a name used for many types of apples.
+Stevens: A widely grown cranberry variety, known for its large, dark red fruit.
+Ben Lear: An older cranberry variety, once widely grown in Wisconsin.
+Early Black: A traditional cranberry variety that ripens early and is dark red.
+Howes: An old Massachusetts cranberry variety, known for keeping well in storage.

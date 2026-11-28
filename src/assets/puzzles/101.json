@@ -24,7 +24,33 @@
       "Skeleton"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Lollipop": {
+     "text": "A hard candy on a stick, a common trick-or-treat handout."
+    },
+    "Gum": {
+     "text": "A chewy candy that is chewed but not swallowed, often given out on Halloween."
+    },
+    "Raisins": {
+     "text": "Dried grapes, a small snack box sometimes handed out as a healthier treat."
+    },
+    "Toffee": {
+     "text": "A chewy or brittle buttery candy made by boiling sugar and butter."
+    },
+    "Pumpkins": {
+     "text": "Large orange gourds, a classic porch display often carved into jack-o'-lanterns."
+    },
+    "Hay bale": {
+     "text": "A tightly bundled block of dried grass, stacked as autumn porch decor."
+    },
+    "Cobweb": {
+     "text": "A spider's web, or fake stretchy webbing draped on porches for Halloween."
+    },
+    "Skeleton": {
+     "text": "A model of human bones, hung or seated on porches as a spooky decoration."
+    }
+   }
   },
   {
    "id": 10002,
@@ -49,7 +75,33 @@
       "Vine"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bat": {
+     "text": "A small flying mammal that hunts insects at night."
+    },
+    "Owl": {
+     "text": "A night-hunting bird with big eyes and silent flight."
+    },
+    "Moth": {
+     "text": "A winged insect that is active at night and drawn to lights."
+    },
+    "Broomstick": {
+     "text": "A witch's flying ride in folklore, and a night flier in stories."
+    },
+    "Spider": {
+     "text": "An eight-legged creature that spins webs and creeps along walls."
+    },
+    "Centipede": {
+     "text": "A long, many-legged creature that creeps along the ground."
+    },
+    "Fog": {
+     "text": "Low, thick mist that creeps in and drifts along the ground."
+    },
+    "Vine": {
+     "text": "A climbing plant whose stems creep along walls and fences."
+    }
+   }
   },
   {
    "id": 10003,
@@ -74,7 +126,33 @@
       "Frosty"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Scoop": {
+     "text": "To dig the seeds and pulp out of a pumpkin before carving it."
+    },
+    "Knife": {
+     "text": "A blade used to cut the face into a pumpkin, with a grown-up's help."
+    },
+    "Stencil": {
+     "text": "A cut-out pattern you trace to mark a design on a pumpkin."
+    },
+    "Candle": {
+     "text": "Wax with a wick, placed inside a jack-o'-lantern to make it glow."
+    },
+    "Crisp": {
+     "text": "Cool and refreshing, a word for fresh autumn air."
+    },
+    "Breezy": {
+     "text": "Pleasantly windy, a common fall weather description."
+    },
+    "Chilly": {
+     "text": "Uncomfortably cool, but not freezing."
+    },
+    "Frosty": {
+     "text": "Cold enough that a thin layer of ice crystals forms on surfaces."
+    }
+   }
   },
   {
    "id": 10004,
@@ -108,7 +186,45 @@
       "Visor"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Cape": {
+     "text": "A cloak worn hanging from the shoulders, a superhero staple."
+    },
+    "Mask": {
+     "text": "A covering for the face that hides a hero's identity."
+    },
+    "Emblem": {
+     "text": "A chest symbol, such as a letter or shield, that marks a superhero."
+    },
+    "Boots": {
+     "text": "Tall, sturdy footwear that completes a superhero outfit."
+    },
+    "Eyepatch": {
+     "text": "A cloth covering worn over one eye in a classic pirate costume."
+    },
+    "Hook hand": {
+     "text": "A curved hook worn in place of a hand in a pirate costume."
+    },
+    "Tricorn": {
+     "text": "A three-cornered hat, the classic pirate hat."
+    },
+    "Parrot": {
+     "text": "A colorful talking bird, a pirate's stereotypical shoulder buddy."
+    },
+    "Helmet": {
+     "text": "A hard dome with a visor, worn on an astronaut's head."
+    },
+    "Spacesuit": {
+     "text": "A sealed, padded outfit that lets an astronaut survive in space."
+    },
+    "Moon boots": {
+     "text": "Chunky, padded boots, styled after those worn by astronauts on the Moon."
+    },
+    "Visor": {
+     "text": "The clear, shielding front of an astronaut's helmet."
+    }
+   }
   },
   {
    "id": 10005,
@@ -133,7 +249,33 @@
       "Bloody punch"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Candy corn": {
+     "text": "A tri-colored, triangular candy in yellow, orange, and white."
+    },
+    "Gummy worms": {
+     "text": "Chewy, wiggly fruit-flavored candies shaped like worms."
+    },
+    "Caramels": {
+     "text": "Soft, chewy candies made from melted sugar and butter."
+    },
+    "Taffy": {
+     "text": "A stretchy, chewy candy that is pulled until smooth."
+    },
+    "Mummy dogs": {
+     "text": "Hot dogs wrapped in strips of dough to look like bandaged mummies."
+    },
+    "Witch hands": {
+     "text": "A party snack made to look like green, bony witch fingers."
+    },
+    "Eyeball pops": {
+     "text": "Round candy or cake pops decorated to look like eyes."
+    },
+    "Bloody punch": {
+     "text": "A red party drink served with a spooky name."
+    }
+   }
   },
   {
    "id": 10006,
@@ -171,7 +313,45 @@
    "herrings": [
     "Cobra",
     "Lightning"
-   ]
+   ],
+   "defs": {
+    "Vampire": {
+     "text": "A legendary creature in stories that has long fangs and drinks blood."
+    },
+    "Werewolf": {
+     "text": "A legendary person who turns into a wolf-like beast under the full moon."
+    },
+    "Cobra": {
+     "text": "A venomous snake with long, hollow fangs and a flaring hood."
+    },
+    "Saber-tooth": {
+     "text": "An extinct big cat known for its long, curved upper teeth, or fangs."
+    },
+    "Frankenstein": {
+     "text": "Dr. Frankenstein's monster in fiction, pictured with neck bolts."
+    },
+    "Toolbox": {
+     "text": "A case for tools, which often holds nuts and bolts."
+    },
+    "Lightning": {
+     "text": "A bright electric flash in the sky, drawn as a zigzag bolt."
+    },
+    "Crossbow": {
+     "text": "A bow mounted on a stock that fires short arrows called bolts."
+    },
+    "Mummy": {
+     "text": "A preserved body wrapped in cloth strips, or a movie monster in bandages."
+    },
+    "Medic": {
+     "text": "A first-aid worker who wraps wounds in bandages."
+    },
+    "Boxer": {
+     "text": "A fighter who wraps the hands in bandages under the gloves."
+    },
+    "Hospital": {
+     "text": "A medical facility where patients get bandages and treatment."
+    }
+   }
   },
   {
    "id": 10007,
@@ -205,7 +385,45 @@
       "Old clock"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Creak": {
+     "text": "A long, squeaky sound, like old floorboards or a hinge."
+    },
+    "Moan": {
+     "text": "A low, drawn-out sound, like a ghost's cry in stories."
+    },
+    "Rattle": {
+     "text": "A series of quick clacking sounds, like chains or loose windows."
+    },
+    "Howl": {
+     "text": "A long, mournful cry, like a wolf's or the wind's."
+    },
+    "Attic": {
+     "text": "The room just under the roof, used for storing old things."
+    },
+    "Cellar": {
+     "text": "An underground room beneath a house, often damp and dark."
+    },
+    "Crypt": {
+     "text": "A stone chamber under a church, used for burials."
+    },
+    "Parlor": {
+     "text": "An old-fashioned sitting room for receiving guests."
+    },
+    "Candelabra": {
+     "text": "A branched holder for several candles."
+    },
+    "Portrait": {
+     "text": "A painting of a person, often one whose eyes seem to follow you in stories."
+    },
+    "Coffin": {
+     "text": "A box in which a dead person is buried."
+    },
+    "Old clock": {
+     "text": "An antique timepiece, whose chimes are creepy in spooky stories."
+    }
+   }
   },
   {
    "id": 10008,
@@ -239,7 +457,45 @@
       "Owl"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Eye of newt": {
+     "text": "A potion ingredient from witch stories, said in folk tradition to mean mustard seed."
+    },
+    "Toadstool": {
+     "text": "A poisonous-looking mushroom with an umbrella-shaped cap."
+    },
+    "Bat wing": {
+     "text": "A creepy potion ingredient from witch stories and the Halloween cauldron."
+    },
+    "Mandrake": {
+     "text": "A plant with a forked root, said in legend to scream when pulled."
+    },
+    "Cauldron": {
+     "text": "A big iron pot that witches stir potions in, in stories."
+    },
+    "Broom": {
+     "text": "A tool with bristles for sweeping, and a witch's flying ride in legend."
+    },
+    "Spellbook": {
+     "text": "A book of magic spells, kept by witches in stories."
+    },
+    "Crystal ball": {
+     "text": "A glass sphere used by fortune tellers to look into the future."
+    },
+    "Black cat": {
+     "text": "A dark-furred cat, a traditional companion of witches in folklore."
+    },
+    "Toad": {
+     "text": "A warty, jumping amphibian, a witch's traditional pet in stories."
+    },
+    "Raven": {
+     "text": "A large black bird, long linked with witches and spooky tales."
+    },
+    "Owl": {
+     "text": "A night bird, long associated with witches and wise, mysterious magic."
+    }
+   }
   },
   {
    "id": 10009,
@@ -273,7 +529,45 @@
       "Fur"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Count": {
+     "text": "Dracula's title; the vampire is Count Dracula."
+    },
+    "Castle": {
+     "text": "Dracula's gloomy stone home in the story."
+    },
+    "Transylvania": {
+     "text": "The region of Romania where Dracula's story is set."
+    },
+    "Renfield": {
+     "text": "Dracula's servant, a madman in Bram Stoker's novel."
+    },
+    "Igor": {
+     "text": "The hunchbacked lab assistant of film versions of Frankenstein."
+    },
+    "Lab": {
+     "text": "The place where Dr. Frankenstein brings his creation to life."
+    },
+    "Monster": {
+     "text": "The stitched-together creature of the Frankenstein story."
+    },
+    "Mary Shelley": {
+     "text": "The English author who wrote the novel Frankenstein."
+    },
+    "Full moon": {
+     "text": "The bright, round moon that makes the Wolfman transform."
+    },
+    "Silver": {
+     "text": "A shiny metal that, in legend, can harm a werewolf."
+    },
+    "Howl": {
+     "text": "A long, wolf-like cry, which the Wolfman lets out."
+    },
+    "Fur": {
+     "text": "The thick hair that covers the Wolfman after he transforms."
+    }
+   }
   },
   {
    "id": 10010,
@@ -307,7 +601,45 @@
       "Femur"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Headstone": {
+     "text": "An upright stone marking a grave and carved with a name."
+    },
+    "Mausoleum": {
+     "text": "A stone building that holds graves above ground."
+    },
+    "Epitaph": {
+     "text": "A short line of words written on a gravestone in memory of someone."
+    },
+    "Wreath": {
+     "text": "A ring of flowers or leaves laid at a grave as a tribute."
+    },
+    "Spirit": {
+     "text": "The soul of a person, often imagined as a ghost."
+    },
+    "Specter": {
+     "text": "A ghost or ghostly apparition."
+    },
+    "Phantom": {
+     "text": "A ghost, or something that appears but is not real."
+    },
+    "Wraith": {
+     "text": "A ghost, especially one that appears just before or after a person's death."
+    },
+    "Skull": {
+     "text": "The bony frame of the head that protects the brain."
+    },
+    "Ribcage": {
+     "text": "The bony cage of ribs that protects the heart and lungs."
+    },
+    "Pelvis": {
+     "text": "The bowl-shaped group of hip bones."
+    },
+    "Femur": {
+     "text": "The thigh bone, the longest bone in the body."
+    }
+   }
   },
   {
    "id": 10011,
@@ -341,7 +673,45 @@
       "Veins"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Town": {
+     "text": "As in \"ghost town\": a once-busy place now abandoned."
+    },
+    "Writer": {
+     "text": "As in \"ghost writer\": someone who writes for another person, who gets the credit."
+    },
+    "Story": {
+     "text": "As in \"ghost story\": a tale meant to give listeners a good scare."
+    },
+    "Pepper": {
+     "text": "As in \"ghost pepper\": a very hot chili pepper."
+    },
+    "Hazel": {
+     "text": "As in \"witch hazel\": a shrub whose extract is used on skin."
+    },
+    "Doctor": {
+     "text": "As in \"witch doctor\": a traditional healer, in some cultures."
+    },
+    "Craft": {
+     "text": "As in \"witchcraft\": the practice of magic."
+    },
+    "Trial": {
+     "text": "As in \"witch trial\": a historic court case like those held in Salem in 1692."
+    },
+    "Web": {
+     "text": "As in \"spider web\": a silk net spun by a spider to catch insects."
+    },
+    "Monkey": {
+     "text": "As in \"spider monkey\": a long-limbed monkey of Central and South America."
+    },
+    "Plant": {
+     "text": "As in \"spider plant\": a common houseplant with arching striped leaves."
+    },
+    "Veins": {
+     "text": "As in \"spider veins\": tiny red or blue lines visible just under the skin."
+    }
+   }
   },
   {
    "id": 10012,
@@ -375,7 +745,45 @@
       "Horseshoe"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Hex": {
+     "text": "A magic spell meant to bring bad luck."
+    },
+    "Jinx": {
+     "text": "A curse or bad luck, or a person said to cause it."
+    },
+    "Curse": {
+     "text": "A spell wishing harm on someone."
+    },
+    "Charm": {
+     "text": "A spell or a small object believed to bring good luck."
+    },
+    "Coven": {
+     "text": "A gathering of witches, usually thirteen in tradition."
+    },
+    "Familiar": {
+     "text": "An animal companion believed to help a witch in folklore."
+    },
+    "Sabbat": {
+     "text": "A seasonal gathering or festival of witches, in tradition."
+    },
+    "Grimoire": {
+     "text": "A book of spells and magical instructions."
+    },
+    "Ladder": {
+     "text": "Walking under one is said to bring bad luck."
+    },
+    "Mirror": {
+     "text": "Breaking one is said to bring seven years of bad luck."
+    },
+    "Spilled salt": {
+     "text": "Said to bring bad luck unless you toss a pinch over your shoulder."
+    },
+    "Horseshoe": {
+     "text": "Hung over a door, it is said to bring good luck."
+    }
+   }
   },
   {
    "id": 10013,
@@ -409,7 +817,45 @@
       "Great horned"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Vampire bat": {
+     "text": "A small bat of Latin America that feeds on animal blood."
+    },
+    "Fruit bat": {
+     "text": "A large bat that eats fruit and nectar."
+    },
+    "Flying fox": {
+     "text": "A large fruit bat with a fox-like face."
+    },
+    "Pipistrelle": {
+     "text": "A small insect-eating bat common in Europe."
+    },
+    "Tarantula": {
+     "text": "A big, hairy spider, often found in warm, dry places."
+    },
+    "Black widow": {
+     "text": "A venomous spider with a red hourglass mark on its underside."
+    },
+    "Wolf spider": {
+     "text": "A hairy hunting spider that chases prey instead of spinning a web."
+    },
+    "Jumping": {
+     "text": "As in \"jumping spider\": a small spider that pounces on its prey."
+    },
+    "Barn owl": {
+     "text": "A pale owl with a heart-shaped face, often found around farm buildings."
+    },
+    "Snowy owl": {
+     "text": "A large white owl of the Arctic."
+    },
+    "Screech owl": {
+     "text": "A small owl with ear tufts, known for its whinnying call."
+    },
+    "Great horned": {
+     "text": "As in \"great horned owl\": a large owl with feather tufts that look like horns."
+    }
+   }
   },
   {
    "id": 10014,
@@ -447,7 +893,45 @@
    "herrings": [
     "Blood",
     "Blue"
-   ]
+   ],
+   "defs": {
+    "Crescent": {
+     "text": "The curved, sliver-shaped phase of the Moon."
+    },
+    "Gibbous": {
+     "text": "The Moon phase when more than half of it is lit but it is not yet full."
+    },
+    "Waxing": {
+     "text": "Growing larger, as the lit part of the Moon increases."
+    },
+    "Waning": {
+     "text": "Growing smaller, as the lit part of the Moon decreases."
+    },
+    "Harvest": {
+     "text": "The name for the full moon nearest the autumn equinox."
+    },
+    "Hunter's": {
+     "text": "The name for the full moon that follows the Harvest Moon, in October."
+    },
+    "Blood": {
+     "text": "A nickname for a full moon that turns red during a total lunar eclipse."
+    },
+    "Blue": {
+     "text": "A second full moon within one calendar month, or a nickname for it."
+    },
+    "Wolf": {
+     "text": "A wild dog-like animal known for howling at the moon."
+    },
+    "Coyote": {
+     "text": "A wild North American relative of the wolf that yips and howls."
+    },
+    "Wind": {
+     "text": "Moving air that can make a long, eerie howl."
+    },
+    "Banshee": {
+     "text": "A spirit in Irish legend whose wailing cry is said to warn of a death."
+    }
+   }
   },
   {
    "id": 10015,
@@ -481,7 +965,117 @@
       "Twitchy"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bamboo": {
+     "text": "A tall, woody, fast-growing grass. Hides BOO.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Taboo": {
+     "text": "Something forbidden by custom. Hides BOO.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Booth": {
+     "text": "A small stall or enclosed seat. Hides BOO.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Booklet": {
+     "text": "A small, thin book. Hides BOO.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Acrobat": {
+     "text": "A performer of gymnastic tricks. Hides BAT.",
+     "mark": [
+      [
+       4,
+       7
+      ]
+     ]
+    },
+    "Batch": {
+     "text": "A group of things made or done at once. Hides BAT.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Debate": {
+     "text": "A formal argument between two sides. Hides BAT.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Combat": {
+     "text": "Fighting between armed forces. Hides BAT.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Switch": {
+     "text": "A device that turns power on or off. Hides WITCH.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Twitch": {
+     "text": "A sudden, small jerk of a muscle. Hides WITCH.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Switchback": {
+     "text": "A sharp zigzag turn on a mountain road. Hides WITCH.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Twitchy": {
+     "text": "Nervous and jumpy. Hides WITCH.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 10016,
@@ -518,7 +1112,45 @@
    ],
    "herrings": [
     "Spice"
-   ]
+   ],
+   "defs": {
+    "Cat": {
+     "text": "As in \"black cat\": a dark-furred cat, a Halloween symbol."
+    },
+    "Widow": {
+     "text": "As in \"black widow\": a venomous spider with a red hourglass mark."
+    },
+    "Magic": {
+     "text": "As in \"black magic\": sorcery used for evil, in stories."
+    },
+    "Friday": {
+     "text": "As in \"Black Friday\": the shopping day after Thanksgiving."
+    },
+    "Peel": {
+     "text": "As in \"orange peel\": the colorful outer skin of the fruit."
+    },
+    "Juice": {
+     "text": "As in \"orange juice\": a breakfast drink squeezed from oranges."
+    },
+    "Zest": {
+     "text": "As in \"orange zest\": the grated outer peel, used to flavor food."
+    },
+    "Crush": {
+     "text": "As in \"Orange Crush\": a brand of orange soda."
+    },
+    "Pie": {
+     "text": "As in \"pumpkin pie\": a custard-filled dessert baked in a crust."
+    },
+    "Spice": {
+     "text": "As in \"pumpkin spice\": a blend of cinnamon, nutmeg, ginger, and cloves."
+    },
+    "Patch": {
+     "text": "As in \"pumpkin patch\": a field where pumpkins are grown."
+    },
+    "Seeds": {
+     "text": "As in \"pumpkin seeds\": the flat, edible seeds scooped from inside."
+    }
+   }
   },
   {
    "id": 10017,
@@ -552,7 +1184,45 @@
       "Doll"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Slasher": {
+     "text": "A horror subgenre where a killer stalks a group of victims."
+    },
+    "Zombie": {
+     "text": "A horror subgenre of walking undead creatures."
+    },
+    "Creature": {
+     "text": "A horror subgenre featuring a monstrous beast, as in \"creature feature\"."
+    },
+    "Folk": {
+     "text": "A horror subgenre drawing on rural traditions and old beliefs."
+    },
+    "Camp": {
+     "text": "A summer-camp setting, common in horror movies."
+    },
+    "Motel": {
+     "text": "A roadside inn, a spooky setting for many horror films."
+    },
+    "Cabin": {
+     "text": "A small, remote woodland house, a classic horror setting."
+    },
+    "Asylum": {
+     "text": "An old institution once used to house the mentally ill, a creepy horror setting."
+    },
+    "Chainsaw": {
+     "text": "A motorized saw that is a feature in some horror films."
+    },
+    "Hockey mask": {
+     "text": "A white protective face mask, famous from a horror-movie villain."
+    },
+    "Music box": {
+     "text": "A small box that plays a tinkling tune, creepy in horror films."
+    },
+    "Doll": {
+     "text": "A toy figure of a person, creepy when it comes to life in horror stories."
+    }
+   }
   },
   {
    "id": 10018,
@@ -586,7 +1256,45 @@
       "Teabag"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pumpkin": {
+     "text": "A large orange gourd, carved into a jack-o'-lantern."
+    },
+    "Turkey": {
+     "text": "A roast bird that is carved at Thanksgiving dinner."
+    },
+    "Initials": {
+     "text": "Letters of one's name, which can be carved into a tree or desk."
+    },
+    "Totem": {
+     "text": "A carved wooden pole with symbols, made by some Indigenous peoples."
+    },
+    "Apples": {
+     "text": "Floating fruit that you try to catch with your teeth in a Halloween game."
+    },
+    "Hair": {
+     "text": "Cut short at the chin or neck in a style called a bob."
+    },
+    "Head": {
+     "text": "To bob it is to move it up and down quickly."
+    },
+    "Float": {
+     "text": "To bob is to bob up and down on the water, like a fishing float."
+    },
+    "Donut": {
+     "text": "A fried ring of dough often dunked in coffee."
+    },
+    "Basketball": {
+     "text": "To dunk it is to slam it down through the hoop."
+    },
+    "Biscotti": {
+     "text": "A twice-baked Italian cookie, often dunked in coffee."
+    },
+    "Teabag": {
+     "text": "A small bag of tea leaves dunked in hot water."
+    }
+   }
   },
   {
    "id": 10019,
@@ -620,7 +1328,45 @@
       "Eleanor"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Raven": {
+     "text": "The bird in Edgar Allan Poe's famous poem of the same name."
+    },
+    "Usher": {
+     "text": "The family name in Poe's \"The Fall of the House of Usher\"."
+    },
+    "Amontillado": {
+     "text": "The wine in Poe's tale \"The Cask of Amontillado\"."
+    },
+    "Lenore": {
+     "text": "The lost love mourned in Poe's poem \"The Raven\"."
+    },
+    "Ichabod": {
+     "text": "The schoolteacher Crane in Washington Irving's \"The Legend of Sleepy Hollow\"."
+    },
+    "Hollow": {
+     "text": "Sleepy Hollow, the village in Washington Irving's best-known story."
+    },
+    "Horseman": {
+     "text": "The Headless Horseman, who chases Ichabod Crane in the story."
+    },
+    "Katrina": {
+     "text": "The farmer Van Tassel's daughter, courted by Ichabod Crane in the story."
+    },
+    "Lottery": {
+     "text": "A short story by Shirley Jackson about a village's yearly ritual."
+    },
+    "Hill House": {
+     "text": "The haunted mansion in Shirley Jackson's novel \"The Haunting of Hill House\"."
+    },
+    "Merricat": {
+     "text": "The narrator of Shirley Jackson's \"We Have Always Lived in the Castle\"."
+    },
+    "Eleanor": {
+     "text": "The lonely main character of \"The Haunting of Hill House\"."
+    }
+   }
   },
   {
    "id": 10020,
@@ -654,7 +1400,45 @@
       "Night lizard"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Nightjar": {
+     "text": "A nocturnal bird with camouflaged feathers that hunts insects."
+    },
+    "Potoo": {
+     "text": "A South American nocturnal bird that looks like a tree stump by day."
+    },
+    "Kiwi": {
+     "text": "A flightless, nocturnal bird from New Zealand."
+    },
+    "Frogmouth": {
+     "text": "A nocturnal bird with a wide, frog-like beak."
+    },
+    "Kinkajou": {
+     "text": "A nocturnal, tree-dwelling rainforest mammal with a prehensile tail."
+    },
+    "Bushbaby": {
+     "text": "A small, big-eyed African primate that is active at night."
+    },
+    "Aardwolf": {
+     "text": "An African hyena-like mammal that feeds on termites at night."
+    },
+    "Pangolin": {
+     "text": "A scaly, nocturnal mammal that eats ants and termites."
+    },
+    "Gecko": {
+     "text": "A small lizard, many kinds of which are active at night."
+    },
+    "Tuatara": {
+     "text": "A rare lizard-like reptile of New Zealand that is active at night."
+    },
+    "Boa": {
+     "text": "A large, nonvenomous constrictor snake, often active after dark."
+    },
+    "Night lizard": {
+     "text": "A small, secretive lizard of the southwestern U.S. and Mexico."
+    }
+   }
   }
  ]
 }

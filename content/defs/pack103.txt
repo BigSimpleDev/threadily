@@ -1,0 +1,271 @@
+# Pack 103 definitions. Blocks follow content/pack103.txt order; the @ line repeats id + title as a check.
+# Format and rules: PUZZLES.md ("Tile definitions") and scripts/defs.mjs.
+
+@ 10201 | Tree or Stocking
+Tinsel: Thin, shiny metallic strands hung on a Christmas tree.
+Ornament: A small decoration hung from a Christmas tree.
+Garland: A long string of greenery, beads, or popcorn draped on a tree.
+Star: A glowing decoration placed at the very top of a Christmas tree.
+Orange: A citrus fruit, a traditional treat tucked into a stocking toe.
+Candy cane: A white-and-red striped, curved peppermint stick.
+Socks: Foot coverings, a practical stocking-stuffer gift.
+Coal: Black fuel rock, said by tradition to be left in the stockings of naughty children.
+
+@ 10202 | Elf or Reindeer
+Workshop: The place where Santa's elves are said to make toys.
+Pointy ears: Ears that taper to a point, a trademark look of storybook elves.
+Toys: Playthings that Santa's elves are said to make in the North Pole.
+Curly shoes: Shoes with upturned, curled toes, a classic elf costume piece.
+Antlers: The branched horns on a reindeer's head.
+Sleigh: A sled that Santa's reindeer are said to pull through the sky.
+Hooves: The hard, split nails on a reindeer's feet.
+Red nose: The famous glowing nose of Rudolph the reindeer in the song.
+
+@ 10203 | Cookie Swap
+Spritz: A buttery cookie shaped by pressing dough through a cookie press.
+Thumbprint: A cookie with a dent in the middle that holds jam or icing.
+Pizzelle: A thin, crisp Italian waffle cookie pressed in a patterned iron.
+Shortbread: A rich, crumbly buttery cookie of Scottish origin.
+Sprinkles: Tiny colored candy bits scattered over cookies and cakes.
+Royal icing: A hard-drying white icing made with egg whites or meringue powder, used to decorate cookies.
+Cutters: Metal or plastic shapes pressed into rolled dough to make cookies.
+Rolling pin: A cylinder used to flatten dough before cutting.
+
+@ 10204 | Holiday Music
+Silent Night: A gentle Christmas carol first sung in Austria in 1818.
+Jingle Bells: A cheerful winter song about a sleigh ride.
+O Holy Night: A Christmas carol with a soaring melody, often sung as a solo.
+Noel: A French word for Christmas, also the title of a carol.
+Sugar Plum: The Sugar Plum Fairy, a dancer in Tchaikovsky's ballet The Nutcracker.
+Mouse King: The seven-headed villain who battles the Nutcracker in the story.
+Clara: The young girl who receives the Nutcracker doll in the ballet.
+Drosselmeyer: The toymaker and godfather who gives Clara the Nutcracker.
+Sleigh bells: Small metal bells on a horse's harness that jingle as it moves, or the sound of them.
+Handbells: Bells with a handle, rung by a choir in a group to play tunes.
+Organ: A keyboard instrument with pipes, often heard in churches at Christmas.
+Celesta: A keyboard instrument with a bell-like sound, heard in the Sugar Plum Fairy's dance.
+
+@ 10205 | Santa's Workshop
+Dasher: One of Santa's reindeer in the poem "A Visit from St. Nicholas".
+Prancer: One of Santa's reindeer in the poem "A Visit from St. Nicholas".
+Donner: One of Santa's reindeer in the poem "A Visit from St. Nicholas".
+Blitzen: One of Santa's reindeer in the poem "A Visit from St. Nicholas".
+Sleigh: The sled Santa is said to ride on Christmas Eve.
+Naughty list: A list Santa is said to keep of children who misbehaved.
+Sack: A big bag that Santa is said to carry full of toys.
+Chimney: The flue Santa is said to come down to deliver gifts.
+Cookies: A traditional treat that children leave out for Santa on Christmas Eve.
+Milk: A traditional drink that children leave out for Santa on Christmas Eve.
+Carrots: A traditional snack that children leave out for Santa's reindeer.
+Fudge: A soft, rich chocolate candy, a treat that children might leave for Santa.
+
+@ 10206 | Christmas Dinner
+Prime rib: A tender, juicy roast of beef, a popular Christmas main course.
+Goose: A large roast bird, a traditional Christmas main course in Britain and Europe.
+Ham: Cured pork, often glazed and baked for a holiday meal.
+Lutefisk: A Scandinavian dish of dried whitefish treated with lye, served at Christmas.
+Eggnog: A creamy holiday drink made with milk, eggs, and spices.
+Mulled wine: Red wine warmed with spices, a winter holiday drink.
+Wassail: A hot spiced cider or ale, drunk in a traditional toast to good health.
+Hot toddy: A warm drink of liquor, hot water, honey, and lemon.
+Plum pudding: A rich, steamed holiday dessert of dried fruit, set aflame at the table in Britain.
+Stollen: A German Christmas bread filled with dried fruit and dusted with sugar.
+Trifle: A layered dessert of sponge cake, fruit, custard, and cream.
+Buche: A Christmas cake rolled and decorated to look like a log, from "Buche de Noel".
+
+@ 10207 | Twelve Days
+Partridge: The bird in the pear tree, the first gift in the carol.
+Turtle doves: The gift on the second day in the carol "The Twelve Days of Christmas".
+Gold rings: The gift on the fifth day in the carol, usually sung loudest.
+Swans: The birds that are the gift on the seventh day in the carol.
+Calendar: A set of numbered doors or windows opened one a day to count down to Christmas.
+Wreath: A ring of greenery with candles, used to mark the weeks of Advent.
+Candles: Wax lights lit one at a time on the Advent wreath.
+Sunday: The day of the week on which each Advent candle is lit.
+Shepherd: A person who tends sheep, in the Nativity story the first to hear of the birth.
+Magi: The wise men who followed a star to bring gifts, in the Nativity story.
+Angel: A heavenly messenger who announces the birth in the Nativity story.
+Donkey: A pack animal, said by tradition to have carried Mary to Bethlehem.
+
+@ 10208 | Naughty or Nice
+Mischievous: Playfully troublesome or likely to cause small trouble.
+Impish: Playfully naughty, like a little imp.
+Rascally: Cheekily dishonest or badly behaved in a playful way.
+Cheeky: Showing a bit of playful, impolite boldness.
+Kindly: Warm-hearted, gentle, and caring toward others.
+Gracious: Polite, courteous, and generous toward others.
+Amiable: Friendly and easy to get along with.
+Gentle: Soft in manner, kind, and not rough.
+Frigid: Extremely cold.
+Glacial: Very cold, like a glacier or ice.
+Nippy: Pleasantly or sharply cold, in a chilly way.
+Wintry: Cold and typical of winter.
+
+@ 10209 | Around the World
+Posadas: Nine nights of processions and parties before Christmas in Mexico.
+Pinata: A decorated, candy-filled figure that children break open with a stick.
+Tamales: Steamed corn-dough parcels with a filling, a Christmas dish in Mexico.
+Bunuelos: Crisp fried dough fritters, a sweet holiday treat in Mexico.
+Parol: A star-shaped Christmas lantern, a symbol of the holiday in the Philippines.
+Simbang Gabi: A series of nine early-morning Masses before Christmas in the Philippines.
+Noche Buena: The big family feast on Christmas Eve in the Philippines.
+Lechon: A whole roast pig, a centerpiece of Filipino feasts.
+Befana: A friendly witch in Italian folklore who brings gifts to children on Epiphany eve.
+Presepio: A Nativity scene, a traditional Christmas display in Italy.
+Zampone: A stuffed pig's trotter sausage, a New Year's dish in Italy.
+Tombola: A bingo-like family game that is played at Christmas in Italy.
+Lucia: The saint celebrated on December 13 with a procession of girls in white and candle crowns in Sweden.
+Julbord: A Swedish Christmas buffet table.
+Glogg: A spiced hot wine drink, popular at Christmas in Sweden.
+Tomte: A small, gnome-like creature in Swedish folklore who guards the farm and brings gifts.
+
+@ 10210 | 'Tis the Season
+Tree: As in "Christmas tree": an evergreen decorated for the holiday.
+Cracker: As in "Christmas cracker": a paper tube that bangs when pulled, holding a small gift.
+Carol: As in "Christmas carol": a festive song sung at the holiday.
+Eve: As in "Christmas Eve": December 24, the night before Christmas.
+Inn: As in "Holiday Inn": a well-known chain of hotels.
+Weekend: As in "holiday weekend": a long weekend that includes a public holiday.
+Pay: As in "holiday pay": extra wages paid for working on a public holiday.
+Rental: As in "holiday rental": a house or apartment rented for a vacation.
+Solstice: As in "winter solstice": the shortest day of the year.
+Olympics: As in "Winter Olympics": the international games of snow and ice sports.
+Squash: As in "winter squash": a hard-skinned squash harvested in the fall and stored through winter.
+Garden: As in "winter garden": a garden of plants that grow in cold seasons, or a glass-roofed conservatory.
+
+@ 10211 | Holiday Tales
+Scrooge: The miserly main character of Charles Dickens's A Christmas Carol.
+Marley: Scrooge's late business partner, who appears as a ghost.
+Tiny Tim: Bob Cratchit's frail, cheerful young son in the story.
+Fezziwig: Scrooge's kind-hearted former boss, known for his lively Christmas party.
+Della: The wife in O. Henry's story who sells her hair to buy a gift.
+Jim: The husband in "The Gift of the Magi" who sells his watch to buy a gift.
+Combs: The set of hair combs that Jim buys for Della in the story.
+Watch chain: The chain Della buys for Jim's watch in the story.
+Kerchief: A scarf worn on the head, as Ma wears in "A Visit from St. Nicholas".
+Rooftop: The place where Santa's reindeer land in the poem.
+Clatter: The noise on the lawn that wakes the narrator in the poem.
+Nightcap: A cap worn for sleep, which the narrator wears in the poem.
+
+@ 10212 | Winter Celebrations
+Yule: An old winter festival of northern Europe, later linked to Christmas.
+Saturnalia: An ancient Roman festival in December, honoring the god Saturn.
+Dongzhi: The Chinese winter solstice festival.
+Yalda: The Iranian festival of the longest night of the year.
+Hogmanay: The Scottish celebration of New Year's Eve.
+Grapes: In Spain, twelve are eaten at midnight on New Year's Eve for luck.
+Ball drop: The glittering ball lowered in Times Square at midnight on New Year's Eve.
+Resolutions: Promises people make to improve themselves in the new year.
+Harbin: A Chinese city famous for its giant ice and snow sculpture festival.
+Sapporo: A Japanese city famous for its yearly Snow Festival.
+Quebec: A Canadian city known for its Winter Carnival.
+St. Paul: The Minnesota city known for its Winter Carnival.
+
+@ 10213 | Deck the Halls
+Fraser fir: A popular Christmas tree with soft needles and a pleasant scent.
+Douglas fir: A popular Christmas tree with soft, sweet-smelling needles.
+Blue spruce: A tree with silvery blue needles, sometimes used as a Christmas tree.
+Scotch pine: A Christmas tree that holds its needles well.
+Holly: An evergreen shrub with spiky leaves and red berries, used for decorating.
+Mistletoe: A plant hung overhead, under which people kiss by tradition.
+Ivy: A climbing evergreen vine, used in holiday decorations.
+Poinsettia: A Mexican plant with red leaves, a favorite Christmas flower.
+Pinecone: The woody seed cone of a pine tree, used to decorate wreaths.
+Bow: A decorative knot of ribbon.
+Wire frame: The metal ring a wreath is built on.
+Berries: Small round fruits, such as red holly berries, added to wreaths.
+
+@ 10214 | Bright Lights
+String: A strand of lights wired along a cord, wrapped around trees and houses.
+Icicle: A string of lights with strands that hang down like ice, draped on the eaves.
+Net: A grid of lights on a mesh that can be thrown over a bush.
+Projector: A device that beams moving patterns or colors onto a house.
+North: As in "North Star": the star that sits nearly over Earth's North Pole.
+Shooting: As in "shooting star": a streak of light made by a meteor burning up.
+Falling: As in "falling star": another name for a shooting star.
+Morning: As in "morning star": a bright planet, often Venus, seen before sunrise.
+Paper: A lantern made of thin paper over a frame, common in Asian festivals.
+Storm: A lantern with a protective glass cover, made to resist wind.
+Hurricane: A lantern with a tall glass chimney that shields the flame.
+Sky: A paper lantern lifted into the air by a small flame.
+
+@ 10215 | Silver and Gold
+Bells: As in "silver bells": a Christmas song, or shiny bells.
+Lining: As in "silver lining": a hopeful side to a bad situation.
+Screen: As in "silver screen": the movies.
+Spoon: As in "silver spoon": a symbol of being born into wealth.
+Rush: As in "gold rush": a surge of people to a place where gold is found.
+Finch: As in "goldfinch": a small yellow songbird.
+Digger: As in "gold digger": a person who seeks money through a relationship.
+Coast: As in "Gold Coast": a seaside region, such as in Australia.
+Room: As in "green room": the backstage lounge for performers.
+Thumb: As in "green thumb": a knack for growing plants.
+Card: As in "green card": a U.S. permanent-resident card.
+Bean: As in "green bean": a long, slender, edible pod.
+
+@ 10216 | Hidden Christmas
+Shelf: Sh[elf] | A flat board for holding things. Hides ELF.
+Selfish: S[elf]ish | Caring only about oneself. Hides ELF.
+Delft: D[elf]t | A Dutch city known for blue-and-white pottery. Hides ELF.
+Itself: Its[elf] | Used to refer to a thing already mentioned. Hides ELF.
+Starve: [Star]ve | To suffer or die from lack of food. Hides STAR.
+Mustard: Mu[star]d | A tangy yellow condiment. Hides STAR.
+Upstart: Up[star]t | A person who has just risen to power and acts boldly. Hides STAR.
+Startle: [Star]tle | To surprise suddenly. Hides STAR.
+Street: S[tree]t | A public road in a city or town. Hides TREE.
+Retreat: To withdraw from a place or position. Does not actually hide TREE (RETREAT has only "tre").
+Treaty: A formal agreement between nations. Does not actually hide TREE (TREATY has "trea").
+
+Entree: En[tree] | The main course of a meal. Hides TREE.
+
+@ 10217 | Joy to the World
+Pere Noel: The French name for Father Christmas, or Santa.
+Sinterklaas: The Dutch gift-bringer, based on Saint Nicholas, who arrives in early December.
+Ded Moroz: Grandfather Frost, the Russian gift-bringer who comes at New Year's.
+Joulupukki: The Finnish Christmas gift-bringer, whose name means "Yule goat".
+Joyeux Noel: How to say Merry Christmas in French.
+Buon Natale: How to say Merry Christmas in Italian.
+God Jul: How to say Merry Christmas in Swedish.
+Feliz Natal: How to say Merry Christmas in Portuguese.
+Nuremberg: A German city with one of the oldest and best-known Christmas markets.
+Strasbourg: A French city famed for its Christmas market, among the oldest in Europe.
+Vienna: The Austrian capital, known for its Christmas markets.
+Dresden: A German city whose Striezelmarkt is one of the oldest Christmas markets.
+
+@ 10218 | Jingle All the Way
+Blue: As in "bluebell": a plant with blue, bell-shaped flowers.
+Cow: As in "cowbell": a bell hung around a cow's neck.
+Dumb: As in "dumbbell": a short weight lifted for exercise.
+Door: As in "doorbell": a button or chime that signals someone at the door.
+Snow: As in "snowball": a ball of packed snow.
+Disco: As in "disco ball": a mirrored sphere that spins to scatter light at dances.
+Eye: As in "eyeball": the round part of the eye.
+Meat: As in "meatball": a round lump of ground meat.
+Soap: As in "soap flakes": thin pieces of soap used for washing clothes.
+Bran: As in "bran flakes": a breakfast cereal made from wheat bran.
+Chili: As in "chili flakes": crushed dried red pepper used to add heat.
+Oat: As in "oat flakes": rolled, flattened oats, as in oatmeal.
+
+@ 10219 | Word Origins
+Yule: A winter festival and, from Old Norse jol, an old word for Christmas.
+Wassail: A spiced drink and a toast to good health, from an Old English or Norse greeting.
+Mistletoe: A plant hung at Christmas, with a name of Old English origin.
+Holly: An evergreen with spiky leaves and red berries, from an Old English word.
+Noel: A word for Christmas, borrowed from French and ultimately from Latin.
+Carol: A festive song, whose name comes through French from an older word for a ring dance.
+Advent: The season before Christmas, from a Latin word meaning "arrival".
+Nativity: The birth of Jesus, a word from Latin meaning "birth".
+
+@ 10220 | Snow Science
+Dendrite: A snow crystal with a branching, fern-like shape.
+Plate: A flat, six-sided snow crystal.
+Column: A snow crystal shaped like a hollow, six-sided pillar.
+Needle: A long, thin snow crystal that looks like a tiny needle.
+Frazil: Tiny ice crystals that first form in a freezing sea, making an oily-looking slush.
+Nilas: A thin, flexible crust of newly formed sea ice.
+Pancake: A round piece of sea ice with raised edges, formed from slush.
+Floe: A flat, floating chunk of sea ice.
+Depth hoar: A weak layer of large, loose crystals at the bottom of a snowpack.
+Wind slab: A stiff layer of snow packed together by the wind.
+Crust: A hard layer on a snowpack's surface, formed when it melts and refreezes.
+Firn: Old, compacted snow that has partly turned toward glacier ice.

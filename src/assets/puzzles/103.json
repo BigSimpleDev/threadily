@@ -24,7 +24,33 @@
       "Coal"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Tinsel": {
+     "text": "Thin, shiny metallic strands hung on a Christmas tree."
+    },
+    "Ornament": {
+     "text": "A small decoration hung from a Christmas tree."
+    },
+    "Garland": {
+     "text": "A long string of greenery, beads, or popcorn draped on a tree."
+    },
+    "Star": {
+     "text": "A glowing decoration placed at the very top of a Christmas tree."
+    },
+    "Orange": {
+     "text": "A citrus fruit, a traditional treat tucked into a stocking toe."
+    },
+    "Candy cane": {
+     "text": "A white-and-red striped, curved peppermint stick."
+    },
+    "Socks": {
+     "text": "Foot coverings, a practical stocking-stuffer gift."
+    },
+    "Coal": {
+     "text": "Black fuel rock, said by tradition to be left in the stockings of naughty children."
+    }
+   }
   },
   {
    "id": 10202,
@@ -49,7 +75,33 @@
       "Red nose"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Workshop": {
+     "text": "The place where Santa's elves are said to make toys."
+    },
+    "Pointy ears": {
+     "text": "Ears that taper to a point, a trademark look of storybook elves."
+    },
+    "Toys": {
+     "text": "Playthings that Santa's elves are said to make in the North Pole."
+    },
+    "Curly shoes": {
+     "text": "Shoes with upturned, curled toes, a classic elf costume piece."
+    },
+    "Antlers": {
+     "text": "The branched horns on a reindeer's head."
+    },
+    "Sleigh": {
+     "text": "A sled that Santa's reindeer are said to pull through the sky."
+    },
+    "Hooves": {
+     "text": "The hard, split nails on a reindeer's feet."
+    },
+    "Red nose": {
+     "text": "The famous glowing nose of Rudolph the reindeer in the song."
+    }
+   }
   },
   {
    "id": 10203,
@@ -74,7 +126,33 @@
       "Rolling pin"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Spritz": {
+     "text": "A buttery cookie shaped by pressing dough through a cookie press."
+    },
+    "Thumbprint": {
+     "text": "A cookie with a dent in the middle that holds jam or icing."
+    },
+    "Pizzelle": {
+     "text": "A thin, crisp Italian waffle cookie pressed in a patterned iron."
+    },
+    "Shortbread": {
+     "text": "A rich, crumbly buttery cookie of Scottish origin."
+    },
+    "Sprinkles": {
+     "text": "Tiny colored candy bits scattered over cookies and cakes."
+    },
+    "Royal icing": {
+     "text": "A hard-drying white icing made with egg whites or meringue powder, used to decorate cookies."
+    },
+    "Cutters": {
+     "text": "Metal or plastic shapes pressed into rolled dough to make cookies."
+    },
+    "Rolling pin": {
+     "text": "A cylinder used to flatten dough before cutting."
+    }
+   }
   },
   {
    "id": 10204,
@@ -108,7 +186,45 @@
       "Celesta"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Silent Night": {
+     "text": "A gentle Christmas carol first sung in Austria in 1818."
+    },
+    "Jingle Bells": {
+     "text": "A cheerful winter song about a sleigh ride."
+    },
+    "O Holy Night": {
+     "text": "A Christmas carol with a soaring melody, often sung as a solo."
+    },
+    "Noel": {
+     "text": "A French word for Christmas, also the title of a carol."
+    },
+    "Sugar Plum": {
+     "text": "The Sugar Plum Fairy, a dancer in Tchaikovsky's ballet The Nutcracker."
+    },
+    "Mouse King": {
+     "text": "The seven-headed villain who battles the Nutcracker in the story."
+    },
+    "Clara": {
+     "text": "The young girl who receives the Nutcracker doll in the ballet."
+    },
+    "Drosselmeyer": {
+     "text": "The toymaker and godfather who gives Clara the Nutcracker."
+    },
+    "Sleigh bells": {
+     "text": "Small metal bells on a horse's harness that jingle as it moves, or the sound of them."
+    },
+    "Handbells": {
+     "text": "Bells with a handle, rung by a choir in a group to play tunes."
+    },
+    "Organ": {
+     "text": "A keyboard instrument with pipes, often heard in churches at Christmas."
+    },
+    "Celesta": {
+     "text": "A keyboard instrument with a bell-like sound, heard in the Sugar Plum Fairy's dance."
+    }
+   }
   },
   {
    "id": 10205,
@@ -142,7 +258,45 @@
       "Fudge"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Dasher": {
+     "text": "One of Santa's reindeer in the poem \"A Visit from St. Nicholas\"."
+    },
+    "Prancer": {
+     "text": "One of Santa's reindeer in the poem \"A Visit from St. Nicholas\"."
+    },
+    "Donner": {
+     "text": "One of Santa's reindeer in the poem \"A Visit from St. Nicholas\"."
+    },
+    "Blitzen": {
+     "text": "One of Santa's reindeer in the poem \"A Visit from St. Nicholas\"."
+    },
+    "Sleigh": {
+     "text": "The sled Santa is said to ride on Christmas Eve."
+    },
+    "Naughty list": {
+     "text": "A list Santa is said to keep of children who misbehaved."
+    },
+    "Sack": {
+     "text": "A big bag that Santa is said to carry full of toys."
+    },
+    "Chimney": {
+     "text": "The flue Santa is said to come down to deliver gifts."
+    },
+    "Cookies": {
+     "text": "A traditional treat that children leave out for Santa on Christmas Eve."
+    },
+    "Milk": {
+     "text": "A traditional drink that children leave out for Santa on Christmas Eve."
+    },
+    "Carrots": {
+     "text": "A traditional snack that children leave out for Santa's reindeer."
+    },
+    "Fudge": {
+     "text": "A soft, rich chocolate candy, a treat that children might leave for Santa."
+    }
+   }
   },
   {
    "id": 10206,
@@ -176,7 +330,45 @@
       "Buche"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Prime rib": {
+     "text": "A tender, juicy roast of beef, a popular Christmas main course."
+    },
+    "Goose": {
+     "text": "A large roast bird, a traditional Christmas main course in Britain and Europe."
+    },
+    "Ham": {
+     "text": "Cured pork, often glazed and baked for a holiday meal."
+    },
+    "Lutefisk": {
+     "text": "A Scandinavian dish of dried whitefish treated with lye, served at Christmas."
+    },
+    "Eggnog": {
+     "text": "A creamy holiday drink made with milk, eggs, and spices."
+    },
+    "Mulled wine": {
+     "text": "Red wine warmed with spices, a winter holiday drink."
+    },
+    "Wassail": {
+     "text": "A hot spiced cider or ale, drunk in a traditional toast to good health."
+    },
+    "Hot toddy": {
+     "text": "A warm drink of liquor, hot water, honey, and lemon."
+    },
+    "Plum pudding": {
+     "text": "A rich, steamed holiday dessert of dried fruit, set aflame at the table in Britain."
+    },
+    "Stollen": {
+     "text": "A German Christmas bread filled with dried fruit and dusted with sugar."
+    },
+    "Trifle": {
+     "text": "A layered dessert of sponge cake, fruit, custard, and cream."
+    },
+    "Buche": {
+     "text": "A Christmas cake rolled and decorated to look like a log, from \"Buche de Noel\"."
+    }
+   }
   },
   {
    "id": 10207,
@@ -210,7 +402,45 @@
       "Donkey"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Partridge": {
+     "text": "The bird in the pear tree, the first gift in the carol."
+    },
+    "Turtle doves": {
+     "text": "The gift on the second day in the carol \"The Twelve Days of Christmas\"."
+    },
+    "Gold rings": {
+     "text": "The gift on the fifth day in the carol, usually sung loudest."
+    },
+    "Swans": {
+     "text": "The birds that are the gift on the seventh day in the carol."
+    },
+    "Calendar": {
+     "text": "A set of numbered doors or windows opened one a day to count down to Christmas."
+    },
+    "Wreath": {
+     "text": "A ring of greenery with candles, used to mark the weeks of Advent."
+    },
+    "Candles": {
+     "text": "Wax lights lit one at a time on the Advent wreath."
+    },
+    "Sunday": {
+     "text": "The day of the week on which each Advent candle is lit."
+    },
+    "Shepherd": {
+     "text": "A person who tends sheep, in the Nativity story the first to hear of the birth."
+    },
+    "Magi": {
+     "text": "The wise men who followed a star to bring gifts, in the Nativity story."
+    },
+    "Angel": {
+     "text": "A heavenly messenger who announces the birth in the Nativity story."
+    },
+    "Donkey": {
+     "text": "A pack animal, said by tradition to have carried Mary to Bethlehem."
+    }
+   }
   },
   {
    "id": 10208,
@@ -244,7 +474,45 @@
       "Wintry"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Mischievous": {
+     "text": "Playfully troublesome or likely to cause small trouble."
+    },
+    "Impish": {
+     "text": "Playfully naughty, like a little imp."
+    },
+    "Rascally": {
+     "text": "Cheekily dishonest or badly behaved in a playful way."
+    },
+    "Cheeky": {
+     "text": "Showing a bit of playful, impolite boldness."
+    },
+    "Kindly": {
+     "text": "Warm-hearted, gentle, and caring toward others."
+    },
+    "Gracious": {
+     "text": "Polite, courteous, and generous toward others."
+    },
+    "Amiable": {
+     "text": "Friendly and easy to get along with."
+    },
+    "Gentle": {
+     "text": "Soft in manner, kind, and not rough."
+    },
+    "Frigid": {
+     "text": "Extremely cold."
+    },
+    "Glacial": {
+     "text": "Very cold, like a glacier or ice."
+    },
+    "Nippy": {
+     "text": "Pleasantly or sharply cold, in a chilly way."
+    },
+    "Wintry": {
+     "text": "Cold and typical of winter."
+    }
+   }
   },
   {
    "id": 10209,
@@ -287,7 +555,57 @@
       "Tomte"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Posadas": {
+     "text": "Nine nights of processions and parties before Christmas in Mexico."
+    },
+    "Pinata": {
+     "text": "A decorated, candy-filled figure that children break open with a stick."
+    },
+    "Tamales": {
+     "text": "Steamed corn-dough parcels with a filling, a Christmas dish in Mexico."
+    },
+    "Bunuelos": {
+     "text": "Crisp fried dough fritters, a sweet holiday treat in Mexico."
+    },
+    "Parol": {
+     "text": "A star-shaped Christmas lantern, a symbol of the holiday in the Philippines."
+    },
+    "Simbang Gabi": {
+     "text": "A series of nine early-morning Masses before Christmas in the Philippines."
+    },
+    "Noche Buena": {
+     "text": "The big family feast on Christmas Eve in the Philippines."
+    },
+    "Lechon": {
+     "text": "A whole roast pig, a centerpiece of Filipino feasts."
+    },
+    "Befana": {
+     "text": "A friendly witch in Italian folklore who brings gifts to children on Epiphany eve."
+    },
+    "Presepio": {
+     "text": "A Nativity scene, a traditional Christmas display in Italy."
+    },
+    "Zampone": {
+     "text": "A stuffed pig's trotter sausage, a New Year's dish in Italy."
+    },
+    "Tombola": {
+     "text": "A bingo-like family game that is played at Christmas in Italy."
+    },
+    "Lucia": {
+     "text": "The saint celebrated on December 13 with a procession of girls in white and candle crowns in Sweden."
+    },
+    "Julbord": {
+     "text": "A Swedish Christmas buffet table."
+    },
+    "Glogg": {
+     "text": "A spiced hot wine drink, popular at Christmas in Sweden."
+    },
+    "Tomte": {
+     "text": "A small, gnome-like creature in Swedish folklore who guards the farm and brings gifts."
+    }
+   }
   },
   {
    "id": 10210,
@@ -321,7 +639,45 @@
       "Garden"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Tree": {
+     "text": "As in \"Christmas tree\": an evergreen decorated for the holiday."
+    },
+    "Cracker": {
+     "text": "As in \"Christmas cracker\": a paper tube that bangs when pulled, holding a small gift."
+    },
+    "Carol": {
+     "text": "As in \"Christmas carol\": a festive song sung at the holiday."
+    },
+    "Eve": {
+     "text": "As in \"Christmas Eve\": December 24, the night before Christmas."
+    },
+    "Inn": {
+     "text": "As in \"Holiday Inn\": a well-known chain of hotels."
+    },
+    "Weekend": {
+     "text": "As in \"holiday weekend\": a long weekend that includes a public holiday."
+    },
+    "Pay": {
+     "text": "As in \"holiday pay\": extra wages paid for working on a public holiday."
+    },
+    "Rental": {
+     "text": "As in \"holiday rental\": a house or apartment rented for a vacation."
+    },
+    "Solstice": {
+     "text": "As in \"winter solstice\": the shortest day of the year."
+    },
+    "Olympics": {
+     "text": "As in \"Winter Olympics\": the international games of snow and ice sports."
+    },
+    "Squash": {
+     "text": "As in \"winter squash\": a hard-skinned squash harvested in the fall and stored through winter."
+    },
+    "Garden": {
+     "text": "As in \"winter garden\": a garden of plants that grow in cold seasons, or a glass-roofed conservatory."
+    }
+   }
   },
   {
    "id": 10211,
@@ -355,7 +711,45 @@
       "Nightcap"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Scrooge": {
+     "text": "The miserly main character of Charles Dickens's A Christmas Carol."
+    },
+    "Marley": {
+     "text": "Scrooge's late business partner, who appears as a ghost."
+    },
+    "Tiny Tim": {
+     "text": "Bob Cratchit's frail, cheerful young son in the story."
+    },
+    "Fezziwig": {
+     "text": "Scrooge's kind-hearted former boss, known for his lively Christmas party."
+    },
+    "Della": {
+     "text": "The wife in O. Henry's story who sells her hair to buy a gift."
+    },
+    "Jim": {
+     "text": "The husband in \"The Gift of the Magi\" who sells his watch to buy a gift."
+    },
+    "Combs": {
+     "text": "The set of hair combs that Jim buys for Della in the story."
+    },
+    "Watch chain": {
+     "text": "The chain Della buys for Jim's watch in the story."
+    },
+    "Kerchief": {
+     "text": "A scarf worn on the head, as Ma wears in \"A Visit from St. Nicholas\"."
+    },
+    "Rooftop": {
+     "text": "The place where Santa's reindeer land in the poem."
+    },
+    "Clatter": {
+     "text": "The noise on the lawn that wakes the narrator in the poem."
+    },
+    "Nightcap": {
+     "text": "A cap worn for sleep, which the narrator wears in the poem."
+    }
+   }
   },
   {
    "id": 10212,
@@ -389,7 +783,45 @@
       "St. Paul"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Yule": {
+     "text": "An old winter festival of northern Europe, later linked to Christmas."
+    },
+    "Saturnalia": {
+     "text": "An ancient Roman festival in December, honoring the god Saturn."
+    },
+    "Dongzhi": {
+     "text": "The Chinese winter solstice festival."
+    },
+    "Yalda": {
+     "text": "The Iranian festival of the longest night of the year."
+    },
+    "Hogmanay": {
+     "text": "The Scottish celebration of New Year's Eve."
+    },
+    "Grapes": {
+     "text": "In Spain, twelve are eaten at midnight on New Year's Eve for luck."
+    },
+    "Ball drop": {
+     "text": "The glittering ball lowered in Times Square at midnight on New Year's Eve."
+    },
+    "Resolutions": {
+     "text": "Promises people make to improve themselves in the new year."
+    },
+    "Harbin": {
+     "text": "A Chinese city famous for its giant ice and snow sculpture festival."
+    },
+    "Sapporo": {
+     "text": "A Japanese city famous for its yearly Snow Festival."
+    },
+    "Quebec": {
+     "text": "A Canadian city known for its Winter Carnival."
+    },
+    "St. Paul": {
+     "text": "The Minnesota city known for its Winter Carnival."
+    }
+   }
   },
   {
    "id": 10213,
@@ -423,7 +855,45 @@
       "Berries"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Fraser fir": {
+     "text": "A popular Christmas tree with soft needles and a pleasant scent."
+    },
+    "Douglas fir": {
+     "text": "A popular Christmas tree with soft, sweet-smelling needles."
+    },
+    "Blue spruce": {
+     "text": "A tree with silvery blue needles, sometimes used as a Christmas tree."
+    },
+    "Scotch pine": {
+     "text": "A Christmas tree that holds its needles well."
+    },
+    "Holly": {
+     "text": "An evergreen shrub with spiky leaves and red berries, used for decorating."
+    },
+    "Mistletoe": {
+     "text": "A plant hung overhead, under which people kiss by tradition."
+    },
+    "Ivy": {
+     "text": "A climbing evergreen vine, used in holiday decorations."
+    },
+    "Poinsettia": {
+     "text": "A Mexican plant with red leaves, a favorite Christmas flower."
+    },
+    "Pinecone": {
+     "text": "The woody seed cone of a pine tree, used to decorate wreaths."
+    },
+    "Bow": {
+     "text": "A decorative knot of ribbon."
+    },
+    "Wire frame": {
+     "text": "The metal ring a wreath is built on."
+    },
+    "Berries": {
+     "text": "Small round fruits, such as red holly berries, added to wreaths."
+    }
+   }
   },
   {
    "id": 10214,
@@ -457,7 +927,45 @@
       "Sky"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "String": {
+     "text": "A strand of lights wired along a cord, wrapped around trees and houses."
+    },
+    "Icicle": {
+     "text": "A string of lights with strands that hang down like ice, draped on the eaves."
+    },
+    "Net": {
+     "text": "A grid of lights on a mesh that can be thrown over a bush."
+    },
+    "Projector": {
+     "text": "A device that beams moving patterns or colors onto a house."
+    },
+    "North": {
+     "text": "As in \"North Star\": the star that sits nearly over Earth's North Pole."
+    },
+    "Shooting": {
+     "text": "As in \"shooting star\": a streak of light made by a meteor burning up."
+    },
+    "Falling": {
+     "text": "As in \"falling star\": another name for a shooting star."
+    },
+    "Morning": {
+     "text": "As in \"morning star\": a bright planet, often Venus, seen before sunrise."
+    },
+    "Paper": {
+     "text": "A lantern made of thin paper over a frame, common in Asian festivals."
+    },
+    "Storm": {
+     "text": "A lantern with a protective glass cover, made to resist wind."
+    },
+    "Hurricane": {
+     "text": "A lantern with a tall glass chimney that shields the flame."
+    },
+    "Sky": {
+     "text": "A paper lantern lifted into the air by a small flame."
+    }
+   }
   },
   {
    "id": 10215,
@@ -491,7 +999,45 @@
       "Bean"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bells": {
+     "text": "As in \"silver bells\": a Christmas song, or shiny bells."
+    },
+    "Lining": {
+     "text": "As in \"silver lining\": a hopeful side to a bad situation."
+    },
+    "Screen": {
+     "text": "As in \"silver screen\": the movies."
+    },
+    "Spoon": {
+     "text": "As in \"silver spoon\": a symbol of being born into wealth."
+    },
+    "Rush": {
+     "text": "As in \"gold rush\": a surge of people to a place where gold is found."
+    },
+    "Finch": {
+     "text": "As in \"goldfinch\": a small yellow songbird."
+    },
+    "Digger": {
+     "text": "As in \"gold digger\": a person who seeks money through a relationship."
+    },
+    "Coast": {
+     "text": "As in \"Gold Coast\": a seaside region, such as in Australia."
+    },
+    "Room": {
+     "text": "As in \"green room\": the backstage lounge for performers."
+    },
+    "Thumb": {
+     "text": "As in \"green thumb\": a knack for growing plants."
+    },
+    "Card": {
+     "text": "As in \"green card\": a U.S. permanent-resident card."
+    },
+    "Bean": {
+     "text": "As in \"green bean\": a long, slender, edible pod."
+    }
+   }
   },
   {
    "id": 10216,
@@ -525,7 +1071,105 @@
       "Entree"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Shelf": {
+     "text": "A flat board for holding things. Hides ELF.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Selfish": {
+     "text": "Caring only about oneself. Hides ELF.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Delft": {
+     "text": "A Dutch city known for blue-and-white pottery. Hides ELF.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Itself": {
+     "text": "Used to refer to a thing already mentioned. Hides ELF.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Starve": {
+     "text": "To suffer or die from lack of food. Hides STAR.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Mustard": {
+     "text": "A tangy yellow condiment. Hides STAR.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Upstart": {
+     "text": "A person who has just risen to power and acts boldly. Hides STAR.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Startle": {
+     "text": "To surprise suddenly. Hides STAR.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Street": {
+     "text": "A public road in a city or town. Hides TREE.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Retreat": {
+     "text": "To withdraw from a place or position. Does not actually hide TREE (RETREAT has only \"tre\")."
+    },
+    "Treaty": {
+     "text": "A formal agreement between nations. Does not actually hide TREE (TREATY has \"trea\")."
+    },
+    "Entree": {
+     "text": "The main course of a meal. Hides TREE.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 10217,
@@ -559,7 +1203,45 @@
       "Dresden"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pere Noel": {
+     "text": "The French name for Father Christmas, or Santa."
+    },
+    "Sinterklaas": {
+     "text": "The Dutch gift-bringer, based on Saint Nicholas, who arrives in early December."
+    },
+    "Ded Moroz": {
+     "text": "Grandfather Frost, the Russian gift-bringer who comes at New Year's."
+    },
+    "Joulupukki": {
+     "text": "The Finnish Christmas gift-bringer, whose name means \"Yule goat\"."
+    },
+    "Joyeux Noel": {
+     "text": "How to say Merry Christmas in French."
+    },
+    "Buon Natale": {
+     "text": "How to say Merry Christmas in Italian."
+    },
+    "God Jul": {
+     "text": "How to say Merry Christmas in Swedish."
+    },
+    "Feliz Natal": {
+     "text": "How to say Merry Christmas in Portuguese."
+    },
+    "Nuremberg": {
+     "text": "A German city with one of the oldest and best-known Christmas markets."
+    },
+    "Strasbourg": {
+     "text": "A French city famed for its Christmas market, among the oldest in Europe."
+    },
+    "Vienna": {
+     "text": "The Austrian capital, known for its Christmas markets."
+    },
+    "Dresden": {
+     "text": "A German city whose Striezelmarkt is one of the oldest Christmas markets."
+    }
+   }
   },
   {
    "id": 10218,
@@ -593,7 +1275,45 @@
       "Oat"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Blue": {
+     "text": "As in \"bluebell\": a plant with blue, bell-shaped flowers."
+    },
+    "Cow": {
+     "text": "As in \"cowbell\": a bell hung around a cow's neck."
+    },
+    "Dumb": {
+     "text": "As in \"dumbbell\": a short weight lifted for exercise."
+    },
+    "Door": {
+     "text": "As in \"doorbell\": a button or chime that signals someone at the door."
+    },
+    "Snow": {
+     "text": "As in \"snowball\": a ball of packed snow."
+    },
+    "Disco": {
+     "text": "As in \"disco ball\": a mirrored sphere that spins to scatter light at dances."
+    },
+    "Eye": {
+     "text": "As in \"eyeball\": the round part of the eye."
+    },
+    "Meat": {
+     "text": "As in \"meatball\": a round lump of ground meat."
+    },
+    "Soap": {
+     "text": "As in \"soap flakes\": thin pieces of soap used for washing clothes."
+    },
+    "Bran": {
+     "text": "As in \"bran flakes\": a breakfast cereal made from wheat bran."
+    },
+    "Chili": {
+     "text": "As in \"chili flakes\": crushed dried red pepper used to add heat."
+    },
+    "Oat": {
+     "text": "As in \"oat flakes\": rolled, flattened oats, as in oatmeal."
+    }
+   }
   },
   {
    "id": 10219,
@@ -619,7 +1339,33 @@
      ]
     }
    ],
-   "note": "Yule from jól, wassail from ves heill, mistletoe from mistiltan, holly from holegn; Noel from natalis, carol from carole (a ring dance), advent from adventus, nativity from nativitas"
+   "note": "Yule from jól, wassail from ves heill, mistletoe from mistiltan, holly from holegn; Noel from natalis, carol from carole (a ring dance), advent from adventus, nativity from nativitas",
+   "defs": {
+    "Yule": {
+     "text": "A winter festival and, from Old Norse jol, an old word for Christmas."
+    },
+    "Wassail": {
+     "text": "A spiced drink and a toast to good health, from an Old English or Norse greeting."
+    },
+    "Mistletoe": {
+     "text": "A plant hung at Christmas, with a name of Old English origin."
+    },
+    "Holly": {
+     "text": "An evergreen with spiky leaves and red berries, from an Old English word."
+    },
+    "Noel": {
+     "text": "A word for Christmas, borrowed from French and ultimately from Latin."
+    },
+    "Carol": {
+     "text": "A festive song, whose name comes through French from an older word for a ring dance."
+    },
+    "Advent": {
+     "text": "The season before Christmas, from a Latin word meaning \"arrival\"."
+    },
+    "Nativity": {
+     "text": "The birth of Jesus, a word from Latin meaning \"birth\"."
+    }
+   }
   },
   {
    "id": 10220,
@@ -653,7 +1399,45 @@
       "Firn"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Dendrite": {
+     "text": "A snow crystal with a branching, fern-like shape."
+    },
+    "Plate": {
+     "text": "A flat, six-sided snow crystal."
+    },
+    "Column": {
+     "text": "A snow crystal shaped like a hollow, six-sided pillar."
+    },
+    "Needle": {
+     "text": "A long, thin snow crystal that looks like a tiny needle."
+    },
+    "Frazil": {
+     "text": "Tiny ice crystals that first form in a freezing sea, making an oily-looking slush."
+    },
+    "Nilas": {
+     "text": "A thin, flexible crust of newly formed sea ice."
+    },
+    "Pancake": {
+     "text": "A round piece of sea ice with raised edges, formed from slush."
+    },
+    "Floe": {
+     "text": "A flat, floating chunk of sea ice."
+    },
+    "Depth hoar": {
+     "text": "A weak layer of large, loose crystals at the bottom of a snowpack."
+    },
+    "Wind slab": {
+     "text": "A stiff layer of snow packed together by the wind."
+    },
+    "Crust": {
+     "text": "A hard layer on a snowpack's surface, formed when it melts and refreezes."
+    },
+    "Firn": {
+     "text": "Old, compacted snow that has partly turned toward glacier ice."
+    }
+   }
   }
  ]
 }
