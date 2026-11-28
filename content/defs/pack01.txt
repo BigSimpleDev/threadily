@@ -1,0 +1,164 @@
+# Pack 1 definitions. Blocks follow content/pack01.txt order; the @ line repeats id + title as a check.
+# Format and rules: PUZZLES.md ("Tile definitions") and scripts/defs.mjs.
+
+@ 1 | Breakfast or Dessert
+Pancake: A flat, round cake of batter cooked on a griddle.
+Waffle: A crisp batter cake baked in a grid-patterned iron.
+Omelet: Beaten eggs cooked flat in a pan, often folded over a filling.
+Cereal: Grain flakes or puffs, usually eaten from a bowl with milk.
+Brownie: A dense, fudgy chocolate square baked in a pan.
+Cupcake: A small, single-serving cake baked in a paper cup, often frosted.
+Sundae: Ice cream topped with syrup, whipped cream, and often a cherry.
+Pie: A baked pastry crust holding a sweet filling such as apple or cherry.
+
+@ 2 | Sky or Sea
+Cloud: A visible mass of tiny water droplets or ice crystals floating in the air.
+Rainbow: An arc of colors that appears when sunlight shines through raindrops.
+Comet: An icy body that grows a glowing tail as it nears the Sun.
+Kite: A light frame covered in fabric or paper, flown on a string in the wind.
+Coral: Rock-like reefs built by colonies of tiny sea animals.
+Wave: A moving ridge of water on the surface of the sea.
+Seaweed: Algae that grows in the ocean, such as kelp.
+Jellyfish: A soft, see-through sea animal with trailing, stinging tentacles.
+
+@ 3 | Farm or Zoo
+Cow: A large farm animal raised for milk and beef.
+Goat: A hardy, horned farm animal kept for milk and cheese.
+Pig: A stout farm animal with a flat snout, raised for pork.
+Hen: A female chicken, kept on farms for her eggs.
+Lion: A big cat of the African grasslands; the males have shaggy manes.
+Zebra: A wild African relative of the horse with black-and-white stripes.
+Giraffe: The tallest animal, an African grazer with a very long neck.
+Panda: A black-and-white bear from China that eats mostly bamboo.
+
+@ 4 | Kitchen Drawer
+Fork: A pronged utensil for spearing and lifting food.
+Ladle: A deep, long-handled spoon for serving soup.
+Whisk: A looped-wire utensil for beating eggs or cream.
+Spatula: A flat, wide utensil for flipping or spreading food.
+Toaster: An electric appliance that browns slices of bread.
+Blender: An appliance with spinning blades that purees or mixes food.
+Oven: An enclosed appliance that heats food for baking and roasting.
+Microwave: An appliance that heats food quickly with microwave energy.
+Plate: A flat dish that food is served and eaten on.
+Bowl: A deep, round dish for soup, cereal, or salad.
+Mug: A sturdy cup with a handle, for hot drinks like coffee.
+Saucer: A small, shallow dish that sits under a cup.
+
+@ 5 | Colors & Shapes
+Purple: The color between red and blue, like grapes or violets.
+Teal: A deep blue-green color.
+Maroon: A dark brownish-red color.
+Beige: A pale, sandy tan color.
+Circle: A round shape whose edge is the same distance from the center all the way around.
+Oval: A rounded, egg-like shape, longer than it is wide.
+Hexagon: A flat shape with six straight sides, like a honeycomb cell.
+Triangle: A flat shape with three straight sides and three corners.
+
+@ 6 | Game Day
+Inning: One of the nine turns each team gets to bat in a baseball game.
+Bunt: A soft tap of the ball with the bat held level, often to move a runner up.
+Shortstop: The infielder who plays between second and third base.
+Dugout: The sunken bench area where a baseball team sits during the game.
+Dunk: A shot slammed down through the hoop from above the rim.
+Rebound: Grabbing the ball after a missed shot bounces off the rim or backboard.
+Free Throw: An unguarded shot from the foul line, awarded after a foul.
+Layup: A close-range shot banked gently off the backboard or dropped in.
+Header: Hitting the ball with the head to pass or score.
+Corner Kick: A kick from the corner, given when the defense sends the ball over its own goal line.
+Striker: The forward whose main job is scoring goals.
+Bicycle Kick: An overhead kick made in midair with the back to the goal.
+
+@ 7 | Music Room
+Violin: A small, high-pitched string instrument played with a bow under the chin.
+Cello: A large string instrument played with a bow, resting between the knees.
+Harp: A tall, triangular-framed instrument played by plucking its strings.
+Banjo: A plucked string instrument with a round, drum-like body.
+Trumpet: A high-pitched brass instrument with three valves.
+Tuba: The largest, lowest-pitched brass instrument.
+Trombone: A brass instrument that changes pitch with a sliding tube.
+Bugle: A simple brass horn without valves, used for military calls.
+Cymbal: A round brass plate that is struck or crashed for a ringing sound.
+Xylophone: A row of wooden bars struck with mallets to play notes.
+Bongo: One of a pair of small, joined hand drums from Cuba.
+Triangle: A steel rod bent into a triangle and struck with a metal beater.
+
+@ 8 | Hot or Cold
+Heat Wave: A stretch of unusually hot days.
+Sunburn: Red, sore skin from too much time in strong sun.
+Drought: A long spell with little or no rain.
+Humid: Describes hot, sticky air full of moisture.
+Blizzard: A heavy snowstorm with strong winds and low visibility.
+Frost: A thin coating of ice crystals that forms on cold surfaces overnight.
+Sleet: Rain that freezes into ice pellets as it falls.
+Icicle: A hanging spike of ice formed by dripping water that freezes.
+
+@ 9 | Stargazing
+Mars: The fourth planet from the Sun, known as the Red Planet.
+Venus: The second planet from the Sun, and the hottest, under thick clouds.
+Saturn: The sixth planet from the Sun, famous for its bright rings.
+Neptune: The eighth and farthest planet from the Sun, an icy blue giant.
+Alpha: The first letter of the Greek alphabet.
+Delta: The fourth letter of the Greek alphabet, shaped like a triangle.
+Omega: The last letter of the Greek alphabet.
+Sigma: The Greek letter for the "s" sound.
+Leo: The lion, the zodiac sign for late July to late August.
+Virgo: The maiden, the zodiac sign for late August to late September.
+Aries: The ram, the zodiac sign for late March to mid-April.
+Gemini: The twins, the zodiac sign for late May to late June.
+
+@ 10 | Garage Sale
+Hammer: A tool with a heavy head for driving nails.
+Wrench: A tool for gripping and turning nuts and bolts.
+Pliers: A hinged tool with jaws for gripping, bending, or cutting wire.
+Drill: A power tool that bores holes with a spinning bit.
+Bumper: The bar across a car's front or back that absorbs minor bumps.
+Muffler: The part of a car's exhaust system that quiets engine noise.
+Axle: The rod that a pair of wheels turns on.
+Wiper: A rubber blade that sweeps rain off a car's windshield.
+Tent: A fabric shelter held up by poles, for sleeping outdoors.
+Lantern: A portable light with a handle, for the campsite.
+Sleeping Bag: A padded, zip-up bag to sleep in outdoors.
+Canteen: A water bottle for carrying drinks on hikes and campouts.
+
+@ 73 | Shuffle the Letters
+Pots: Anagram of STOP. Deep, round pans for cooking.
+Tops: Anagram of STOP. Toys that spin on a point.
+Spot: Anagram of STOP. A small round mark or dot.
+Post: Anagram of STOP. An upright pole set in the ground.
+Team: Anagram of MEAT. A group that plays or works together.
+Mate: Anagram of MEAT. A partner, or one of a matched pair.
+Tame: Anagram of MEAT. Gentle and used to people; not wild.
+Meta: Anagram of MEAT. About itself, like a story about storytelling.
+Live: Anagram of EVIL. To be alive, or to make a home somewhere.
+Vile: Anagram of EVIL. Disgusting or very unpleasant.
+Veil: Anagram of EVIL. A thin cloth worn over the face or head.
+Levi: Anagram of EVIL. A boy's name from the Bible.
+
+@ 89 | Word Tricks
+Kayak: A narrow paddle boat. Reads the same backward.
+Radar: A system that finds objects with radio waves. Reads the same backward.
+Civic: Having to do with a city or its citizens. Reads the same backward.
+Level: Flat and even. Reads the same backward.
+Stressed: Reversed, it spells DESSERTS. Means tense and worried.
+Drawer: Reversed, it spells REWARD. A sliding box in a desk or dresser.
+Diaper: Reversed, it spells REPAID. A baby's absorbent underwear.
+Stops: Reversed, it spells SPOTS. Comes to a halt.
+Sequoia: A giant redwood tree. Uses A, E, I, O, and U.
+Education: Teaching and learning. Uses A, E, I, O, and U.
+Dialogue: A conversation between people. Uses A, E, I, O, and U.
+Euphoria: A feeling of intense happiness. Uses A, E, I, O, and U.
+
+@ 94 | Hidden Extras
+Often: Of[ten] | Many times; frequently. Hides TEN.
+Lone: L[one] | Single and by itself. Hides ONE.
+Weight: W[eight] | How heavy something is. Hides EIGHT.
+Canine: Ca[nine] | Having to do with dogs. Hides NINE.
+Bored: Bo[red] | Weary and uninterested. Hides RED.
+Tangent: [Tan]gent | A side topic that strays from the main point. Hides TAN.
+Scream: S[cream] | A loud, high cry. Hides CREAM.
+Stingray: Stin[gray] | A flat sea fish with a stinging tail. Hides GRAY.
+Shindig: [Shin]dig | A lively party. Hides SHIN.
+Charming: Ch[arm]ing | Pleasant and delightful. Hides ARM.
+Legacy: [Leg]acy | Something handed down from the past. Hides LEG.
+Shipshape: S[hip]shape | Neat and in good order. Hides HIP.

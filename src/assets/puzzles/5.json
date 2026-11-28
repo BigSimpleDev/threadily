@@ -991,7 +991,117 @@
      ]
     }
    ],
-   "note": "shin, arm, chin, knee / bear, ape, ram, bat / ten, ten, one, one"
+   "note": "shin, arm, chin, knee / bear, ape, ram, bat / ten, ten, one, one",
+   "defs": {
+    "Shine": {
+     "text": "SHIN + E. To glow brightly.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Army": {
+     "text": "ARM + Y. A large organized fighting force.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "China": {
+     "text": "CHIN + A. Fine porcelain dishes.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Kneel": {
+     "text": "KNEE + L. To rest on one or both knees.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Beard": {
+     "text": "BEAR + D. Hair growing on the chin and cheeks.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Apex": {
+     "text": "APE + X. The highest point or tip.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Ramp": {
+     "text": "RAM + P. A sloped surface joining two levels.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Bath": {
+     "text": "BAT + H. A soak in a tub of water.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tent": {
+     "text": "TEN + T. A fabric shelter for camping.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tend": {
+     "text": "TEN + D. To look after or care for.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "None": {
+     "text": "N + ONE. Not any at all.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Zone": {
+     "text": "Z + ONE. An area set apart for a purpose.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 430,

@@ -24,7 +24,33 @@
       "Pie"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pancake": {
+     "text": "A flat, round cake of batter cooked on a griddle."
+    },
+    "Waffle": {
+     "text": "A crisp batter cake baked in a grid-patterned iron."
+    },
+    "Omelet": {
+     "text": "Beaten eggs cooked flat in a pan, often folded over a filling."
+    },
+    "Cereal": {
+     "text": "Grain flakes or puffs, usually eaten from a bowl with milk."
+    },
+    "Brownie": {
+     "text": "A dense, fudgy chocolate square baked in a pan."
+    },
+    "Cupcake": {
+     "text": "A small, single-serving cake baked in a paper cup, often frosted."
+    },
+    "Sundae": {
+     "text": "Ice cream topped with syrup, whipped cream, and often a cherry."
+    },
+    "Pie": {
+     "text": "A baked pastry crust holding a sweet filling such as apple or cherry."
+    }
+   }
   },
   {
    "id": 2,
@@ -49,7 +75,33 @@
       "Jellyfish"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Cloud": {
+     "text": "A visible mass of tiny water droplets or ice crystals floating in the air."
+    },
+    "Rainbow": {
+     "text": "An arc of colors that appears when sunlight shines through raindrops."
+    },
+    "Comet": {
+     "text": "An icy body that grows a glowing tail as it nears the Sun."
+    },
+    "Kite": {
+     "text": "A light frame covered in fabric or paper, flown on a string in the wind."
+    },
+    "Coral": {
+     "text": "Rock-like reefs built by colonies of tiny sea animals."
+    },
+    "Wave": {
+     "text": "A moving ridge of water on the surface of the sea."
+    },
+    "Seaweed": {
+     "text": "Algae that grows in the ocean, such as kelp."
+    },
+    "Jellyfish": {
+     "text": "A soft, see-through sea animal with trailing, stinging tentacles."
+    }
+   }
   },
   {
    "id": 3,
@@ -74,7 +126,33 @@
       "Panda"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Cow": {
+     "text": "A large farm animal raised for milk and beef."
+    },
+    "Goat": {
+     "text": "A hardy, horned farm animal kept for milk and cheese."
+    },
+    "Pig": {
+     "text": "A stout farm animal with a flat snout, raised for pork."
+    },
+    "Hen": {
+     "text": "A female chicken, kept on farms for her eggs."
+    },
+    "Lion": {
+     "text": "A big cat of the African grasslands; the males have shaggy manes."
+    },
+    "Zebra": {
+     "text": "A wild African relative of the horse with black-and-white stripes."
+    },
+    "Giraffe": {
+     "text": "The tallest animal, an African grazer with a very long neck."
+    },
+    "Panda": {
+     "text": "A black-and-white bear from China that eats mostly bamboo."
+    }
+   }
   },
   {
    "id": 4,
@@ -108,7 +186,45 @@
       "Saucer"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Fork": {
+     "text": "A pronged utensil for spearing and lifting food."
+    },
+    "Ladle": {
+     "text": "A deep, long-handled spoon for serving soup."
+    },
+    "Whisk": {
+     "text": "A looped-wire utensil for beating eggs or cream."
+    },
+    "Spatula": {
+     "text": "A flat, wide utensil for flipping or spreading food."
+    },
+    "Toaster": {
+     "text": "An electric appliance that browns slices of bread."
+    },
+    "Blender": {
+     "text": "An appliance with spinning blades that purees or mixes food."
+    },
+    "Oven": {
+     "text": "An enclosed appliance that heats food for baking and roasting."
+    },
+    "Microwave": {
+     "text": "An appliance that heats food quickly with microwave energy."
+    },
+    "Plate": {
+     "text": "A flat dish that food is served and eaten on."
+    },
+    "Bowl": {
+     "text": "A deep, round dish for soup, cereal, or salad."
+    },
+    "Mug": {
+     "text": "A sturdy cup with a handle, for hot drinks like coffee."
+    },
+    "Saucer": {
+     "text": "A small, shallow dish that sits under a cup."
+    }
+   }
   },
   {
    "id": 5,
@@ -133,7 +249,33 @@
       "Triangle"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Purple": {
+     "text": "The color between red and blue, like grapes or violets."
+    },
+    "Teal": {
+     "text": "A deep blue-green color."
+    },
+    "Maroon": {
+     "text": "A dark brownish-red color."
+    },
+    "Beige": {
+     "text": "A pale, sandy tan color."
+    },
+    "Circle": {
+     "text": "A round shape whose edge is the same distance from the center all the way around."
+    },
+    "Oval": {
+     "text": "A rounded, egg-like shape, longer than it is wide."
+    },
+    "Hexagon": {
+     "text": "A flat shape with six straight sides, like a honeycomb cell."
+    },
+    "Triangle": {
+     "text": "A flat shape with three straight sides and three corners."
+    }
+   }
   },
   {
    "id": 6,
@@ -167,7 +309,45 @@
       "Bicycle Kick"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Inning": {
+     "text": "One of the nine turns each team gets to bat in a baseball game."
+    },
+    "Bunt": {
+     "text": "A soft tap of the ball with the bat held level, often to move a runner up."
+    },
+    "Shortstop": {
+     "text": "The infielder who plays between second and third base."
+    },
+    "Dugout": {
+     "text": "The sunken bench area where a baseball team sits during the game."
+    },
+    "Dunk": {
+     "text": "A shot slammed down through the hoop from above the rim."
+    },
+    "Rebound": {
+     "text": "Grabbing the ball after a missed shot bounces off the rim or backboard."
+    },
+    "Free Throw": {
+     "text": "An unguarded shot from the foul line, awarded after a foul."
+    },
+    "Layup": {
+     "text": "A close-range shot banked gently off the backboard or dropped in."
+    },
+    "Header": {
+     "text": "Hitting the ball with the head to pass or score."
+    },
+    "Corner Kick": {
+     "text": "A kick from the corner, given when the defense sends the ball over its own goal line."
+    },
+    "Striker": {
+     "text": "The forward whose main job is scoring goals."
+    },
+    "Bicycle Kick": {
+     "text": "An overhead kick made in midair with the back to the goal."
+    }
+   }
   },
   {
    "id": 7,
@@ -201,7 +381,45 @@
       "Triangle"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Violin": {
+     "text": "A small, high-pitched string instrument played with a bow under the chin."
+    },
+    "Cello": {
+     "text": "A large string instrument played with a bow, resting between the knees."
+    },
+    "Harp": {
+     "text": "A tall, triangular-framed instrument played by plucking its strings."
+    },
+    "Banjo": {
+     "text": "A plucked string instrument with a round, drum-like body."
+    },
+    "Trumpet": {
+     "text": "A high-pitched brass instrument with three valves."
+    },
+    "Tuba": {
+     "text": "The largest, lowest-pitched brass instrument."
+    },
+    "Trombone": {
+     "text": "A brass instrument that changes pitch with a sliding tube."
+    },
+    "Bugle": {
+     "text": "A simple brass horn without valves, used for military calls."
+    },
+    "Cymbal": {
+     "text": "A round brass plate that is struck or crashed for a ringing sound."
+    },
+    "Xylophone": {
+     "text": "A row of wooden bars struck with mallets to play notes."
+    },
+    "Bongo": {
+     "text": "One of a pair of small, joined hand drums from Cuba."
+    },
+    "Triangle": {
+     "text": "A steel rod bent into a triangle and struck with a metal beater."
+    }
+   }
   },
   {
    "id": 8,
@@ -226,7 +444,33 @@
       "Icicle"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Heat Wave": {
+     "text": "A stretch of unusually hot days."
+    },
+    "Sunburn": {
+     "text": "Red, sore skin from too much time in strong sun."
+    },
+    "Drought": {
+     "text": "A long spell with little or no rain."
+    },
+    "Humid": {
+     "text": "Describes hot, sticky air full of moisture."
+    },
+    "Blizzard": {
+     "text": "A heavy snowstorm with strong winds and low visibility."
+    },
+    "Frost": {
+     "text": "A thin coating of ice crystals that forms on cold surfaces overnight."
+    },
+    "Sleet": {
+     "text": "Rain that freezes into ice pellets as it falls."
+    },
+    "Icicle": {
+     "text": "A hanging spike of ice formed by dripping water that freezes."
+    }
+   }
   },
   {
    "id": 9,
@@ -260,7 +504,45 @@
       "Gemini"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Mars": {
+     "text": "The fourth planet from the Sun, known as the Red Planet."
+    },
+    "Venus": {
+     "text": "The second planet from the Sun, and the hottest, under thick clouds."
+    },
+    "Saturn": {
+     "text": "The sixth planet from the Sun, famous for its bright rings."
+    },
+    "Neptune": {
+     "text": "The eighth and farthest planet from the Sun, an icy blue giant."
+    },
+    "Alpha": {
+     "text": "The first letter of the Greek alphabet."
+    },
+    "Delta": {
+     "text": "The fourth letter of the Greek alphabet, shaped like a triangle."
+    },
+    "Omega": {
+     "text": "The last letter of the Greek alphabet."
+    },
+    "Sigma": {
+     "text": "The Greek letter for the \"s\" sound."
+    },
+    "Leo": {
+     "text": "The lion, the zodiac sign for late July to late August."
+    },
+    "Virgo": {
+     "text": "The maiden, the zodiac sign for late August to late September."
+    },
+    "Aries": {
+     "text": "The ram, the zodiac sign for late March to mid-April."
+    },
+    "Gemini": {
+     "text": "The twins, the zodiac sign for late May to late June."
+    }
+   }
   },
   {
    "id": 10,
@@ -294,7 +576,45 @@
       "Canteen"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Hammer": {
+     "text": "A tool with a heavy head for driving nails."
+    },
+    "Wrench": {
+     "text": "A tool for gripping and turning nuts and bolts."
+    },
+    "Pliers": {
+     "text": "A hinged tool with jaws for gripping, bending, or cutting wire."
+    },
+    "Drill": {
+     "text": "A power tool that bores holes with a spinning bit."
+    },
+    "Bumper": {
+     "text": "The bar across a car's front or back that absorbs minor bumps."
+    },
+    "Muffler": {
+     "text": "The part of a car's exhaust system that quiets engine noise."
+    },
+    "Axle": {
+     "text": "The rod that a pair of wheels turns on."
+    },
+    "Wiper": {
+     "text": "A rubber blade that sweeps rain off a car's windshield."
+    },
+    "Tent": {
+     "text": "A fabric shelter held up by poles, for sleeping outdoors."
+    },
+    "Lantern": {
+     "text": "A portable light with a handle, for the campsite."
+    },
+    "Sleeping Bag": {
+     "text": "A padded, zip-up bag to sleep in outdoors."
+    },
+    "Canteen": {
+     "text": "A water bottle for carrying drinks on hikes and campouts."
+    }
+   }
   },
   {
    "id": 11,
@@ -2605,7 +2925,45 @@
       "Levi"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pots": {
+     "text": "Anagram of STOP. Deep, round pans for cooking."
+    },
+    "Tops": {
+     "text": "Anagram of STOP. Toys that spin on a point."
+    },
+    "Spot": {
+     "text": "Anagram of STOP. A small round mark or dot."
+    },
+    "Post": {
+     "text": "Anagram of STOP. An upright pole set in the ground."
+    },
+    "Team": {
+     "text": "Anagram of MEAT. A group that plays or works together."
+    },
+    "Mate": {
+     "text": "Anagram of MEAT. A partner, or one of a matched pair."
+    },
+    "Tame": {
+     "text": "Anagram of MEAT. Gentle and used to people; not wild."
+    },
+    "Meta": {
+     "text": "Anagram of MEAT. About itself, like a story about storytelling."
+    },
+    "Live": {
+     "text": "Anagram of EVIL. To be alive, or to make a home somewhere."
+    },
+    "Vile": {
+     "text": "Anagram of EVIL. Disgusting or very unpleasant."
+    },
+    "Veil": {
+     "text": "Anagram of EVIL. A thin cloth worn over the face or head."
+    },
+    "Levi": {
+     "text": "Anagram of EVIL. A boy's name from the Bible."
+    }
+   }
   },
   {
    "id": 74,
@@ -3222,7 +3580,45 @@
      ]
     }
    ],
-   "note": "desserts, reward, repaid, spots"
+   "note": "desserts, reward, repaid, spots",
+   "defs": {
+    "Kayak": {
+     "text": "A narrow paddle boat. Reads the same backward."
+    },
+    "Radar": {
+     "text": "A system that finds objects with radio waves. Reads the same backward."
+    },
+    "Civic": {
+     "text": "Having to do with a city or its citizens. Reads the same backward."
+    },
+    "Level": {
+     "text": "Flat and even. Reads the same backward."
+    },
+    "Stressed": {
+     "text": "Reversed, it spells DESSERTS. Means tense and worried."
+    },
+    "Drawer": {
+     "text": "Reversed, it spells REWARD. A sliding box in a desk or dresser."
+    },
+    "Diaper": {
+     "text": "Reversed, it spells REPAID. A baby's absorbent underwear."
+    },
+    "Stops": {
+     "text": "Reversed, it spells SPOTS. Comes to a halt."
+    },
+    "Sequoia": {
+     "text": "A giant redwood tree. Uses A, E, I, O, and U."
+    },
+    "Education": {
+     "text": "Teaching and learning. Uses A, E, I, O, and U."
+    },
+    "Dialogue": {
+     "text": "A conversation between people. Uses A, E, I, O, and U."
+    },
+    "Euphoria": {
+     "text": "A feeling of intense happiness. Uses A, E, I, O, and U."
+    }
+   }
   },
   {
    "id": 90,
@@ -3410,7 +3806,117 @@
      ]
     }
    ],
-   "note": "ten, one, eight, nine / red, tan, cream, gray / shin, arm, leg, hip"
+   "note": "ten, one, eight, nine / red, tan, cream, gray / shin, arm, leg, hip",
+   "defs": {
+    "Often": {
+     "text": "Many times; frequently. Hides TEN.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Lone": {
+     "text": "Single and by itself. Hides ONE.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Weight": {
+     "text": "How heavy something is. Hides EIGHT.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Canine": {
+     "text": "Having to do with dogs. Hides NINE.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Bored": {
+     "text": "Weary and uninterested. Hides RED.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Tangent": {
+     "text": "A side topic that strays from the main point. Hides TAN.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Scream": {
+     "text": "A loud, high cry. Hides CREAM.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Stingray": {
+     "text": "A flat sea fish with a stinging tail. Hides GRAY.",
+     "mark": [
+      [
+       4,
+       8
+      ]
+     ]
+    },
+    "Shindig": {
+     "text": "A lively party. Hides SHIN.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Charming": {
+     "text": "Pleasant and delightful. Hides ARM.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Legacy": {
+     "text": "Something handed down from the past. Hides LEG.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Shipshape": {
+     "text": "Neat and in good order. Hides HIP.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 95,

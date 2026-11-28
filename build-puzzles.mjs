@@ -17,12 +17,19 @@
 // Each `Name: tile, tile, tile, tile` line is a category in authored order.
 // `~` lists deliberate red-herring tiles; `note=` / `warning=` may also sit on
 // their own lines. Lines starting with # are comments.
-import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'fs';
+//
+// Tile definitions live beside them in content/defs/packNN.txt (format and
+// checks in scripts/defs.mjs). When a pack has one, each block is merged into
+// its puzzle as "defs"; a defs error fails the build. Content agents run
+//   node build-puzzles.mjs NN && node validate-puzzles.mjs
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { parseDefs, checkDefs, defsFor } from './scripts/defs.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SRC = join(__dirname, 'content');
+const DEFS = join(SRC, 'defs');
 const OUT = join(__dirname, 'src/assets/puzzles');
 const PER_PACK = 100;
 
@@ -68,6 +75,18 @@ for (const f of files) {
         });
     });
 
+    // Tile definitions, when this pack has them. Missing entries never fail
+    // the build; validate-puzzles.mjs reports them.
+    let defs = null;
+    const defsFile = join(DEFS, f);
+    if (existsSync(defsFile)) {
+        const parsed = parseDefs(readFileSync(defsFile, 'utf8'), `defs/${f}`);
+        const r = checkDefs(puzzles, parsed, { file: `defs/${f}`, required: false });
+        r.errors.forEach(e => console.error(e));
+        if (r.errors.length) failed = true;
+        defs = r;
+    }
+
     // Stable key order in the JSON output.
     const ordered = puzzles.map(p => {
         const o = { id: p.id, rating: p.rating };
@@ -76,9 +95,12 @@ for (const f of files) {
         if (p.herrings) o.herrings = p.herrings;
         if (p.note) o.note = p.note;
         if (p.warning) o.warning = p.warning;
+        const d = defs && defsFor(p, defs.matched.get(p.id));
+        if (d) o.defs = d;
         return o;
     });
     writeFileSync(join(OUT, `${pack}.json`), JSON.stringify({ pack, puzzles: ordered }, null, 1) + '\n');
-    console.log(`${f} → src/assets/puzzles/${pack}.json (${ordered.length} puzzles)`);
+    const defsNote = defs ? `, defs for ${defs.stats.tilesWithDefs}/${defs.stats.tiles} tiles` : '';
+    console.log(`${f} → src/assets/puzzles/${pack}.json (${ordered.length} puzzles${defsNote})`);
 }
 if (failed) process.exit(1);

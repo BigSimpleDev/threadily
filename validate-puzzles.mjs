@@ -4,12 +4,18 @@
 //
 // Limits come from src/app/entities/constants.ts so the validator and the board
 // can never disagree about what fits.
+//
+// Tile definitions (content/defs/packNN.txt) are re-checked from source here
+// (scripts/defs.mjs), along with whether the JSON "defs" are up to date.
+// Missing defs warn until DEFS_REQUIRED is flipped in scripts/defs.mjs.
 import { readFileSync, readdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { DEFS_REQUIRED, parseDefs, checkDefs, defsFor, consistencyWarnings } from './scripts/defs.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PUZZLE_DIR = join(__dirname, 'src/assets/puzzles');
+const DEFS_DIR = join(__dirname, 'content/defs');
 const quiet = process.argv.includes('--quiet');
 
 const constantsSrc = readFileSync(join(__dirname, 'src/app/entities/constants.ts'), 'utf8');
@@ -34,6 +40,11 @@ const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 const files = existsSync(PUZZLE_DIR)
     ? readdirSync(PUZZLE_DIR).filter(f => /^\d+\.json$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b))
     : [];
+
+const defsFiles = existsSync(DEFS_DIR) ? readdirSync(DEFS_DIR).filter(f => /^pack\d+\.txt$/.test(f)) : [];
+const packsWithoutDefs = [];
+const defItems = [];
+const defStats = { packs: 0, tiles: 0, withDefs: 0 };
 
 const seenIds = new Map();        // id -> file
 const seenSignatures = new Map(); // board signature -> where
@@ -83,7 +94,7 @@ for (const file of files) {
         if (p.title !== undefined && (typeof p.title !== 'string' || !p.title.trim())) err(where, '"title" must be a non-empty string when present');
         if (p.note !== undefined && typeof p.note !== 'string') err(where, '"note" must be a string');
         if (p.warning !== undefined && (typeof p.warning !== 'string' || !p.warning.trim())) err(where, '"warning" must be a non-empty string when present');
-        const known = new Set(['id', 'rating', 'title', 'categories', 'herrings', 'note', 'warning']);
+        const known = new Set(['id', 'rating', 'title', 'categories', 'herrings', 'note', 'warning', 'defs']);
         Object.keys(p).filter(k => !known.has(k)).forEach(k => err(where, `unknown field "${k}"`));
 
         if (!Array.isArray(p.categories)) { err(where, '"categories" must be an array'); return; }
@@ -147,6 +158,45 @@ for (const file of files) {
             if (p.categories.length <= 3 && p.rating >= 4) stats.smallHard++;
         }
     });
+
+    checkPackDefs(file, packNo, data.puzzles);
+}
+
+// ── tile definitions ──
+function checkPackDefs(file, packNo, puzzles) {
+    // A malformed board already has its own errors above.
+    if (!puzzles.every(p => p && Array.isArray(p.categories) && p.categories.every(c => Array.isArray(c?.tiles)))) return;
+    const src = defsFiles.find(f => parseInt(f.slice(4)) === packNo);
+    if (!src) {
+        packsWithoutDefs.push(packNo);
+        puzzles.filter(p => p?.defs !== undefined).forEach(p =>
+            err(`${file} (id ${p.id})`, `has "defs" but content/defs has no file for pack ${packNo}; rebuild`));
+        return;
+    }
+    const label = `defs/${src}`;
+    const r = checkDefs(puzzles, parseDefs(readFileSync(join(DEFS_DIR, src), 'utf8'), label), { file: label });
+    r.errors.forEach(e => errors.push(e));
+    r.warnings.forEach(w => warnings.push(w));
+    defStats.tiles += r.stats.tiles;
+    defStats.withDefs += r.stats.tilesWithDefs;
+    defStats.packs++;
+    for (const p of puzzles) {
+        const want = defsFor(p, r.matched.get(p.id));
+        if (JSON.stringify(want) !== JSON.stringify(p.defs)) {
+            err(`${file} (id ${p.id})`, `"defs" out of date with ${label}; run node build-puzzles.mjs ${packNo}`);
+        }
+        for (const c of p.categories ?? []) {
+            for (const t of c.tiles ?? []) {
+                const d = want?.[t];
+                if (d) defItems.push({ tile: t, category: c.name, text: d.text, where: `id ${p.id}` });
+            }
+        }
+    }
+}
+
+consistencyWarnings(defItems).forEach(w => warn('defs', w));
+if (packsWithoutDefs.length) {
+    (DEFS_REQUIRED ? err : warn)('defs', `no content/defs file yet for pack(s) ${packsWithoutDefs.join(', ')}`);
 }
 
 if (!quiet && warnings.length) {
@@ -160,6 +210,8 @@ if (!quiet) {
         [1, 2, 3, 4, 5].map(r => `${r}★ ${stats.byRating[r]} (${pct(stats.byRating[r])})`).join(' · '));
     console.log('Grid sizes: ' + Object.entries(stats.bySize).sort().map(([k, v]) => `${k} ${v}`).join(' · '));
     console.log(`Small-but-hard (≤3 categories at ≥4★, target ≥100 overall): ${stats.smallHard}`);
+    console.log(`Defs: ${defStats.withDefs}/${defStats.tiles} tiles in ${defStats.packs} pack(s) with a defs file` +
+        ` (missing defs are ${DEFS_REQUIRED ? 'errors' : 'warnings'})`);
 }
 if (errors.length) {
     console.error(`\n${errors.length} error(s):`);

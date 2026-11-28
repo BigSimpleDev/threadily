@@ -1,0 +1,16 @@
+# Pack 5 definitions. Blocks follow content/pack05.txt order; the @ line repeats id + title as a check.
+# Format and rules: PUZZLES.md ("Tile definitions") and scripts/defs.mjs.
+
+@ 429 | Plus One
+Shine: [Shin]e | SHIN + E. To glow brightly.
+Army: [Arm]y | ARM + Y. A large organized fighting force.
+China: [Chin]a | CHIN + A. Fine porcelain dishes.
+Kneel: [Knee]l | KNEE + L. To rest on one or both knees.
+Beard: [Bear]d | BEAR + D. Hair growing on the chin and cheeks.
+Apex: [Ape]x | APE + X. The highest point or tip.
+Ramp: [Ram]p | RAM + P. A sloped surface joining two levels.
+Bath: [Bat]h | BAT + H. A soak in a tub of water.
+Tent: [Ten]t | TEN + T. A fabric shelter for camping.
+Tend: [Ten]d | TEN + D. To look after or care for.
+None: N[one] | N + ONE. Not any at all.
+Zone: Z[one] | Z + ONE. An area set apart for a purpose.
