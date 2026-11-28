@@ -1,6 +1,386 @@
 # Pack 5 definitions. Blocks follow content/pack05.txt order; the @ line repeats id + title as a check.
 # Format and rules: PUZZLES.md ("Tile definitions") and scripts/defs.mjs.
 
+@ 401 | Scoop or Slice
+Cookie dough: An ice cream flavor with chunks of cookie dough in a sweet base.
+Butter pecan: A rich ice cream flavor with buttery roasted pecans.
+Rum raisin: An ice cream flavor with raisins soaked in rum.
+Moose tracks: A vanilla ice cream with fudge swirls and peanut butter cups.
+Sausage: A seasoned ground-meat pizza topping, often crumbled or sliced.
+Bell pepper: A crunchy, mild pepper cut in strips or rings as a pizza topping.
+Mushroom: A sliced fungus that is a popular pizza topping.
+Spinach: A leafy green scattered on pizza, often with garlic or ricotta.
+
+@ 402 | Snow or Sand
+Snowflake: A single delicate ice crystal that falls from the sky in winter.
+Snow globe: A glass ball holding a tiny scene that swirls with fake snow when shaken.
+Snowshoe: A wide, racket-like frame strapped to a boot for walking on deep snow.
+Avalanche: A mass of snow sliding rapidly down a mountainside.
+Sand dune: A hill of wind-blown sand, as in a desert or beach.
+Sandbox: A play area filled with sand for digging and building.
+Hourglass: A timer with two glass bulbs that lets sand trickle from one to the other.
+Sandpaper: Paper coated with grit, used to rub wood or other surfaces smooth.
+
+@ 403 | Sauce Boss
+Marinara: A quick Italian tomato sauce flavored with garlic and herbs.
+Arrabbiata: A spicy Italian tomato sauce made with garlic and chili peppers.
+Amatriciana: A Roman pasta sauce of tomato, cured pork cheek, and pecorino cheese.
+Aglio e olio: An Italian pasta sauce of garlic and olive oil, often with chili flakes.
+Stock: A flavorful liquid made by simmering bones or vegetables, the base for soups.
+Consomme: A clear, strained, richly flavored broth.
+Dashi: A Japanese broth of kelp and dried fish flakes, the base of miso soup.
+Bouillon: A thin, clear broth made by simmering meat or vegetables.
+Ranch: A creamy, herby buttermilk salad dressing.
+Blue cheese: A tangy, creamy salad dressing made with crumbled veined cheese.
+Italian: A tangy oil-and-vinegar salad dressing flavored with herbs.
+Russian: A sweet, tangy, pinkish dressing of mayonnaise and ketchup or chili sauce.
+
+@ 404 | Real or Myth?
+Axolotl: A Mexican salamander that keeps its gills and can regrow lost limbs.
+Platypus: An egg-laying Australian mammal with a duck-like bill and webbed feet.
+Aye-aye: A Madagascan lemur with big ears and one long, thin finger for finding grubs.
+Blobfish: A soft, droopy deep-sea fish found off the coast of Australia.
+Basilisk: A legendary serpent said to kill with its gaze or breath.
+Manticore: A legendary beast with a human face, lion's body, and scorpion tail.
+Sphinx: A legendary creature with a human head and a lion's body, known for riddles.
+Pegasus: The winged horse of Greek myth.
+
+@ 405 | Uniform or Desk
+Firefighter: A person trained to put out fires and rescue people, wearing protective gear.
+Mail carrier: A worker in uniform who delivers letters and packages along a route.
+Sailor: A person who works on a ship, often in a naval uniform.
+Chef: A professional cook, who wears a white coat and hat in a kitchen.
+Accountant: A professional who keeps and checks financial records at a desk.
+Editor: A person who reviews and corrects text before it is published.
+Programmer: A person who writes computer code, usually seated at a computer.
+Translator: A person who converts written text from one language to another.
+
+@ 406 | Say Cheese
+Selfie: A photo you take of yourself, usually with a phone.
+Portrait: A photo that focuses on a person's face or pose.
+Panorama: A very wide photo showing a sweeping view.
+Candid: An unposed photo taken when the subject is not ready for it.
+Crop: To trim the edges of a photo to change its framing.
+Filter: An effect that changes a photo's color or mood.
+Rotate: To turn a photo to a new angle or orientation.
+Retouch: To fix flaws or blemishes in a photo.
+DSLR: A camera with a mirror system and interchangeable lenses; short for digital single-lens reflex.
+Instant: A camera that prints a photo within moments of the shot.
+Disposable: A cheap, single-use film camera meant to be turned in for developing.
+Mirrorless: A digital camera with interchangeable lenses and no flip-up mirror.
+
+@ 407 | Land, Sea, Air
+Whale: A huge ocean mammal that breathes air through a blowhole.
+Shark: A fish with a cartilage skeleton and sharp teeth.
+Crab: A sea creature with a hard shell and pincers that walks sideways.
+Squid: A sea animal with a long body and ten arms that swims by jet propulsion.
+Eagle: A large bird of prey with keen eyesight and a hooked beak.
+Crow: A smart, glossy black bird with a loud caw.
+Robin: A songbird with an orange-red breast.
+Owl: A night-hunting bird with big eyes and silent flight.
+Ant: A tiny social insect that lives in colonies.
+Beetle: An insect with hard wing covers over its flying wings.
+Fly: A two-winged insect, often buzzing around food.
+Ladybug: A small, round, spotted beetle that eats aphids.
+
+@ 408 | Blow or Strike
+Harmonica: A small mouth organ played by blowing and drawing air across metal reeds.
+Ocarina: An egg-shaped clay flute played by blowing across finger-holed openings.
+Fife: A small, high-pitched flute used in marching bands.
+Whistle: A small pipe or tube you blow through to make a high sound.
+Gong: A large hanging metal disc struck with a mallet for a deep, ringing sound.
+Marimba: A wooden-barred percussion instrument struck with mallets.
+Glockenspiel: A set of metal bars struck with small mallets for bell-like tones.
+Timpani: Large kettledrums struck with padded sticks, used in orchestras.
+
+@ 409 | Aisle Seven
+Fish sticks: Breaded strips of fish sold frozen and baked or fried.
+TV dinner: A frozen meal in a divided tray, ready to heat.
+Pot pie: A savory pie of meat and vegetables in gravy, sold frozen.
+Frozen pizza: A pizza sold frozen, ready to bake at home.
+Tuna: Pale, flaky fish packed in cans, often in water or oil.
+Chickpeas: Round, nutty beans sold in cans, used for hummus.
+Tomato paste: Thick, concentrated tomato puree sold in small cans.
+Sardines: Small oily fish packed in cans.
+Cheese puffs: Crunchy, orange, cheese-flavored corn snacks.
+Rice cakes: Flat discs of puffed rice sold as a light snack.
+Pork rinds: Crunchy fried pork skin eaten as a snack.
+Pita chips: Crisp snack triangles made from baked pita bread.
+
+@ 410 | Dog or Horse
+Kibble: Dry, crunchy pet food pellets.
+Collar: A band worn around a dog's neck to hold its tag or leash.
+Fire hydrant: A street water outlet that dogs famously sniff.
+Dog park: A fenced public area where dogs can run off the leash.
+Hay: Dried grass cut and stored as feed for horses.
+Stable: A building where horses are housed and fed.
+Saddle: A leather seat strapped on a horse's back for the rider.
+Mane: The long hair growing along a horse's neck.
+
+@ 411 | Writer's Desk
+Mystery: A story built around solving a puzzle or crime.
+Fantasy: A story set in a magical world, with elements like dragons and spells.
+Romance: A story centered on a love relationship.
+Memoir: A written account of the author's own life experiences.
+Alliteration: Repeating the same starting sound in nearby words, like "wild west wind."
+Assonance: Repeating a vowel sound in nearby words, like "fleet feet."
+Enjambment: Carrying a sentence past the end of a line of poetry with no pause.
+Refrain: A line or phrase repeated at intervals in a poem or song.
+Index: An alphabetical list at the back of a book showing where topics appear.
+Glossary: A short dictionary of key terms at the end of a book.
+Dedication: A note at the front of a book honoring a person.
+Blurb: A short promotional summary on a book's back cover.
+Manuscript: The author's original text, before it is printed.
+Galley: An early printed proof of a book, used for review before publication.
+Imprint: A brand name under which a publisher issues books.
+Royalty: A share of book sales paid to the author.
+
+@ 412 | Bug Collection
+Luna: A large, pale green North American moth with long tails on its hind wings.
+Atlas: An enormous Asian moth, among the largest in the world by wing area.
+Sphinx: A stout moth that hovers at flowers like a hummingbird.
+Hawk: A hawk moth, another name for the fast-flying, hovering sphinx moth family.
+Stag: A beetle whose males have big antler-like jaws.
+Dung: A beetle that rolls balls of animal waste for food and nests.
+Rhinoceros: A beetle with a large horn on its head, like the animal.
+Click: A beetle that flips itself into the air with a clicking sound.
+Admiral: A dark butterfly with white and red bands, such as the red admiral.
+Skipper: A small, stout butterfly with a quick, darting flight.
+Sulphur: A yellow butterfly, common in meadows.
+Fritillary: An orange butterfly with black spots, often silver-spotted underneath.
+
+@ 413 | Trail or Pool
+Hiking boots: Sturdy shoes with grippy soles for walking on trails.
+Trail map: A map showing paths and landmarks for a hike.
+Walking pole: A stick used for balance and support on a hike.
+Canteen: A portable container for carrying drinking water.
+Nose clip: A small clip that keeps water from entering a swimmer's nose.
+Swim fins: Flipper-like shoes that add power to a swimmer's kick.
+Ear plugs: Small inserts that keep water out of a swimmer's ears.
+Rash guard: A snug, stretchy shirt worn in the water to protect skin from sun and chafing.
+
+@ 414 | Getting Dressed
+Toggle: A short, rod-shaped button that slips through a loop, as on a duffle coat.
+Clasp: A hooked or pinching fastener that holds two ends together.
+Frog: A decorative cord loop and knotted button used to close a coat.
+Popper: A snap fastener of two metal pieces that press together.
+Cargo: Loose pants with large side pockets.
+Capri: Slim pants that end mid-calf.
+Chinos: Casual cotton twill pants.
+Joggers: Soft, tapered sweatpants with a cuffed ankle.
+Henley: A collarless pullover shirt with a short button placket at the neck.
+Oxford: A button-down dress shirt made from a sturdy woven cotton.
+Tunic: A long, loose top that hangs below the hips.
+Camp: A short-sleeved, loose-fitting button shirt with a flat collar.
+Shift: A simple, straight dress that hangs loose from the shoulders.
+Sheath: A fitted dress that follows the body's lines closely.
+Empire: A dress with a high waistline just under the bust and a flowing skirt.
+Slip: A thin, silky dress, like a slip worn under clothes.
+
+@ 415 | Colorful Language
+Moon: A rare second full moon in one month, as in "once in a ___."
+Cheese: A tangy cheese with blue-green veins, used in dressings and salads.
+Jay: A noisy North American bird with a bright blue crest.
+Print: A detailed plan or design, often on blue-tinted paper, as for a building.
+Carpet: The ceremonial floor covering rolled out for celebrities at premieres.
+Herring: A false clue that distracts from the truth.
+Tape: Bureaucratic rules and paperwork that slow things down.
+Handed: Caught in the act of doing something wrong.
+Lie: A small, harmless untruth told to be polite.
+Elephant: A costly item that is hard to use or get rid of.
+Noise: A steady, soft hiss-like sound covering many frequencies, used for sleep or masking.
+Out: A blizzard condition when blowing snow makes it hard to see.
+
+@ 416 | Ship or Plane
+Boom: The horizontal pole that holds the bottom edge of a sailboat's sail.
+Rigging: The ropes and wires that support and control a ship's masts and sails.
+Tiller: A lever used to steer a boat by moving the rudder.
+Cleat: A fitting on a boat where ropes are tied off.
+Cockpit: The compartment where the pilot sits.
+Fuselage: The main body of an aircraft.
+Aileron: A hinged flap on a wing that makes the plane roll.
+Landing gear: The wheels and supports an aircraft uses to take off and land.
+
+@ 417 | Curtain Up
+Carmen: Bizet's opera about a fiery cigarette-factory worker in Seville.
+Aida: Verdi's opera about an enslaved princess in ancient Egypt.
+Tosca: Puccini's opera about a singer in Rome caught up in political danger.
+Rigoletto: Verdi's opera about a court jester and his daughter.
+Giselle: A romantic ballet about a peasant girl who dies of a broken heart.
+Swan Lake: Tchaikovsky's ballet about a princess turned into a swan.
+Coppelia: A comic ballet about a lifelike doll that a young man falls for.
+Firebird: Stravinsky's ballet based on a Russian folk tale.
+Eroica: Beethoven's Symphony No. 3, the "Heroic."
+Jupiter: Mozart's final symphony, No. 41.
+Pastoral: Beethoven's Symphony No. 6, depicting country scenes.
+New World: Dvorak's Symphony No. 9, written during his time in America.
+Cats: Andrew Lloyd Webber's long-running musical about feline characters, based on T.S. Eliot's poems.
+Rent: A musical about young artists in New York City, inspired by La Boheme.
+Hair: A 1960s rock musical about hippies, with the song "Aquarius."
+Evita: A musical about Eva Peron of Argentina.
+
+@ 418 | Coffee or Tea
+Barista: A person who makes and serves coffee drinks at a cafe.
+Cold brew: Coffee steeped in cold water for many hours, giving a smooth taste.
+Frappe: A blended, iced coffee drink topped with froth.
+French roast: A very dark roast of coffee beans.
+Teabag: A small porous pouch of tea leaves steeped in hot water.
+Infuser: A mesh holder that keeps loose tea leaves in the cup or pot while they steep.
+Teacup: A small cup, often with a saucer, used for drinking tea.
+Matcha: A bright green powdered tea made from ground leaves, central to Japanese tea ceremony.
+
+@ 419 | Here Be Monsters
+Ogre: A big, brutish, man-eating giant in folk tales.
+Goblin: A small, mischievous or wicked creature in European folklore.
+Giant: A human-shaped being of enormous size in myths and fairy tales.
+Imp: A small, mischievous demon or sprite.
+Mermaid: A legendary sea being with a woman's upper body and a fish's tail.
+Siren: In Greek myth, a sea creature whose enchanting song lured sailors to wreck.
+Leviathan: A huge sea monster named in the Bible.
+Sea serpent: A legendary, snake-like monster of the deep.
+Harpy: In Greek myth, a bird-bodied creature with a woman's face.
+Wyvern: A winged, two-legged dragon in heraldry and legend.
+Garuda: A mythical giant bird in Hindu and Buddhist lore, mount of Vishnu.
+Simurgh: A giant, benevolent bird of Persian legend.
+
+@ 420 | Chore Chart
+Dusting: Wiping dust off furniture and shelves.
+Vacuuming: Cleaning floors with a suction machine.
+Mopping: Washing a floor with a wet mop.
+Ironing: Pressing wrinkles out of clothes with a hot iron.
+Raking: Gathering leaves or debris in the yard with a rake.
+Mowing: Cutting the grass with a mower.
+Weeding: Pulling unwanted plants out of a garden.
+Shoveling: Clearing snow or moving dirt with a shovel.
+
+@ 421 | Titles
+Tsar: The title of a former Russian emperor.
+Shah: The title of the former king of Iran.
+Kaiser: The German word for emperor, as in the German Empire.
+Pharaoh: The title of an ancient Egyptian king.
+Pope: The head of the Roman Catholic Church.
+Rabbi: A Jewish teacher and religious leader.
+Imam: A person who leads prayers in a mosque.
+Lama: A Tibetan Buddhist teacher or monk.
+Private: The lowest rank of soldier in an army.
+Corporal: A low army rank, just above private.
+Sergeant: A noncommissioned army officer who leads a small unit.
+Colonel: A senior army officer, ranking above a major.
+Dean: A university official in charge of a college or school.
+Provost: A senior academic administrator at a university.
+Lecturer: A teacher who gives talks or classes at a university.
+Registrar: A university official who keeps student records and enrollment.
+
+@ 422 | On the Move
+Stroll: To walk in a slow, relaxed way.
+Saunter: To walk in a casual, unhurried way.
+Trudge: To walk slowly and heavily, as if tired.
+Strut: To walk proudly with stiff, showy steps.
+Sprint: To run at top speed over a short distance.
+Jog: To run at a slow, steady pace.
+Dash: To run quickly for a short distance.
+Scamper: To run with quick, light steps, like a small animal.
+Mumble: To speak quietly and unclearly.
+Babble: To talk quickly and foolishly, or without sense.
+Chatter: To talk rapidly about unimportant things.
+Drawl: To speak slowly, stretching out the vowels.
+Peer: To look closely, as if with difficulty.
+Ogle: To stare at in a rude or improper way.
+Gawk: To stare openly in a rude, dazed way.
+Leer: To look with a sly, unpleasant smile.
+Nibble: To eat in small bites.
+Gobble: To eat quickly and greedily.
+Munch: To chew noisily and steadily.
+Devour: To eat up hungrily and completely.
+
+@ 423 | Plug It In
+Refrigerator: A large appliance that keeps food cold.
+Range: A large kitchen appliance with burners and an oven.
+Wall oven: An oven built into the wall at eye level.
+Wine fridge: A small refrigerator that stores bottles at a steady cool temperature.
+Juicer: A small appliance that extracts juice from fruit.
+Toaster oven: A countertop mini oven that toasts and bakes.
+Coffee maker: A countertop machine that brews coffee.
+Hand mixer: A handheld electric beater for batters and cream.
+Washer: A machine that cleans clothes with water and soap.
+Dryer: A machine that dries clothes with hot air.
+Steamer: A device that releases steam to smooth wrinkles from clothes.
+Iron: A heated tool that presses wrinkles out of fabric.
+
+@ 424 | Throw a Party
+Tea: An afternoon gathering where tea and snacks are served.
+Block: A neighborhood event held on a single street.
+Slumber: A sleepover where friends stay up late.
+Costume: A party where guests dress up as characters.
+Book: A group that meets to read and discuss the same book.
+Golf: An organization with a course and facilities for golfers.
+Night: A venue for late-hours music and dancing.
+Glee: A school singing group, often performing in harmony.
+Candy: A sweet snack bar made of chocolate or sugar.
+Snack: A small casual stand or counter for quick bites.
+Salad: A self-service counter where diners build their own salad.
+Sand: A raised ridge of sand, often underwater near a shore.
+
+@ 425 | Bed and Bath
+Comforter: A thick, quilted blanket for a bed.
+Bed skirt: A fabric ruffle that hides the space under a bed.
+Pillow sham: A decorative cover for a bed pillow.
+Fitted sheet: A bottom sheet with elastic corners that grips the mattress.
+Washcloth: A small cloth used to wash the face or body.
+Bath towel: A large towel for drying after bathing.
+Toilet brush: A long-handled scrubber for cleaning the toilet bowl.
+Soap dish: A small tray that holds a bar of soap.
+
+@ 426 | On the Edge
+Tire: A rubber wheel covering that has lost its air.
+Iron: A heated tool with two plates for straightening hair.
+Feet: A condition where the arches are low and the soles touch the ground.
+Bread: Unleavened bread baked thin, like pita or naan.
+Shooter: A person who aims with great accuracy.
+Cheddar: An aged cheese with a strong, tangy bite.
+Tongue: A harsh, cutting way of speaking.
+Turn: An abrupt bend in a road.
+Moment: A boring stretch of time when nothing happens.
+Roar: A low, muffled rumble.
+Thud: A heavy, muffled sound.
+Day: An uneventful, boring day.
+Operator: A person who handles things with polished ease.
+Sailing: Progress with no obstacles or problems.
+Talker: A persuasive speaker with an easy manner.
+Jazz: A mellow, relaxed style of jazz.
+
+@ 427 | Theme Park
+Loop: A full circle of track that turns riders upside down.
+Lift hill: The first steep climb that pulls a coaster train to the top.
+Corkscrew: A twisting coaster element that spirals riders upside down.
+Airtime: The weightless feeling of rising out of the seat on a coaster.
+Lazy river: A slow, circular water channel where guests float on tubes.
+Wave pool: A large pool with machine-made waves.
+Splash pad: A play area with sprinklers and fountains.
+Water slide: A slippery slope that sends riders splashing into a pool.
+Turkey leg: A big smoked drumstick, a famous theme park snack.
+Pretzel: A twisted, salted baked bread snack.
+Snow cone: Shaved ice flavored with syrup.
+Mini donuts: Small, freshly fried donuts dusted with sugar.
+
+@ 428 | First Responders
+Badge: A metal emblem that shows an officer's authority.
+Cruiser: A patrol car used by police.
+Radar gun: A handheld device that measures a vehicle's speed.
+Handcuffs: A pair of locking metal rings for restraining a person's wrists.
+Ladder: A tall, extendable frame firefighters climb to reach upper floors.
+Pole: A metal pole firefighters slide down to get to the truck fast.
+Turnout gear: A firefighter's heavy protective coat, pants, and boots.
+Dalmatian: A white, black-spotted dog long linked with firehouses.
+Flags: Colored banners that signal water conditions at a beach.
+Rescue tube: A flexible float a lifeguard carries to save a swimmer.
+Tall chair: A raised seat where a lifeguard watches the water.
+Zinc oxide: A thick white sunscreen that lifeguards put on noses.
+Stretcher: A frame for carrying a sick or injured person.
+Splint: A rigid support that keeps a broken limb still.
+Triage: Sorting patients by how urgently they need care.
+Gurney: A wheeled stretcher bed for moving patients.
+
 @ 429 | Plus One
 Shine: [Shin]e | SHIN + E. To glow brightly.
 Army: [Arm]y | ARM + Y. A large organized fighting force.
@@ -14,3 +394,1105 @@ Tent: [Ten]t | TEN + T. A fabric shelter for camping.
 Tend: [Ten]d | TEN + D. To look after or care for.
 None: N[one] | N + ONE. Not any at all.
 Zone: Z[one] | Z + ONE. An area set apart for a purpose.
+
+@ 430 | Office Hours
+Rubber band: A stretchy loop used to bundle papers.
+Thumbtack: A short pin with a flat head, pushed in by thumb to hold paper on a board.
+Binder clip: A spring-loaded metal clip that holds a stack of papers.
+Push pin: A pin with a plastic head used to post notes on a corkboard.
+Packing tape: Strong, wide tape used to seal boxes.
+Postage: The fee, or the stamp, for sending mail.
+Shipping box: A sturdy cardboard container for sending items.
+Scale: A device that weighs packages so the right postage can be set.
+Coffee pot: A pot that brews or holds coffee for the office.
+Mini fridge: A small refrigerator for drinks and lunches.
+Paper cups: Disposable cups for water or coffee.
+Microwave: An oven that quickly heats food with microwave energy.
+
+@ 431 | Divine Domains
+Poseidon: The Greek god of the sea.
+Njord: The Norse god of the sea and winds.
+Aegir: A Norse sea giant who hosts the gods at feasts.
+Tangaroa: The Polynesian and Maori god of the sea.
+Ares: The Greek god of war.
+Tyr: The Norse god of war and justice.
+Mars: The Roman god of war.
+Morrigan: A goddess of war and fate in Irish myth.
+Helios: The Greek god of the sun.
+Amaterasu: The Japanese sun goddess.
+Inti: The Inca sun god.
+Surya: The Hindu sun god.
+Aphrodite: The Greek goddess of love and beauty.
+Venus: The Roman goddess of love.
+Eros: The Greek god of love.
+Hathor: The Egyptian goddess of love, music, and joy.
+
+@ 432 | Which Way?
+Farer: Completes "wayfarer," a traveler, especially on foot.
+Lay: Completes "waylay," to lie in wait for and stop someone.
+Point: Completes "waypoint," a marked stopping place on a route.
+Ward: Completes "wayward," meaning willful and hard to control.
+Free: Completes "freeway," a highway with no cross traffic.
+Run: Completes "runway," the strip where airplanes take off and land.
+Stair: Completes "stairway," a set of steps from one level to another.
+Gang: Completes "gangway," a passage or a ramp for boarding a ship.
+Tow: Completes "towpath," a trail beside a canal once used by animals pulling boats.
+Psycho: Completes "psychopath," a person lacking empathy.
+War: Completes "warpath," the route taken to battle, as in "on the warpath."
+Socio: Completes "sociopath," a person with little regard for others.
+Block: Completes "roadblock," a barrier set across a road.
+Runner: Completes "Roadrunner," a fast, ground-dwelling bird of the desert Southwest.
+Kill: Completes "roadkill," an animal killed by traffic.
+Map: Completes "road map," a map showing highways and routes.
+
+@ 433 | Lake or Ocean
+Dock: A platform extending from the shore where boats tie up.
+Loon: A diving water bird with a haunting call, found on northern lakes.
+Cabin: A small rustic house, often rented for lakeside getaways.
+Pontoon: A flat-topped boat that floats on two or three tubes.
+Tide: The regular rise and fall of the sea.
+Reef: A ridge of coral or rock lying near the surface of the sea.
+Surf: Breaking waves near the shore.
+Lighthouse: A tall tower with a bright light that guides ships near the coast.
+
+@ 434 | Gear Up
+Shin guards: Padding worn on the lower legs for protection.
+Corner flag: A small flag marking each corner of a soccer field.
+Goal net: Netting hung behind the posts to catch the ball.
+Pinnie: A light mesh vest used to tell teams apart in practice.
+Mitt: A padded glove for catching a baseball.
+Batting cage: An enclosed area where hitters practice against pitched balls.
+Rosin bag: A small bag of powder a pitcher uses to improve grip.
+Home plate: The five-sided base a runner must touch to score.
+Tee: A small peg that holds a golf ball for the first shot of a hole.
+Golf cart: A small electric vehicle for riding around a course.
+Divot tool: A small fork used to repair ball marks on a green.
+Ball marker: A small disc that marks the spot of a ball on the green.
+
+@ 435 | Body Works
+Esophagus: The tube that carries food from the throat to the stomach.
+Gallbladder: A small organ under the liver that stores bile.
+Duodenum: The first section of the small intestine.
+Colon: The large intestine, which absorbs water from waste.
+Trachea: The windpipe, which carries air to the lungs.
+Bronchi: The two main airways that branch into the lungs.
+Alveoli: Tiny air sacs in the lungs where oxygen enters the blood.
+Diaphragm: The dome-shaped muscle under the lungs that powers breathing.
+Neuron: A nerve cell that carries signals.
+Spinal cord: The bundle of nerves running down the back from the brain.
+Synapse: The gap where a signal passes from one nerve cell to the next.
+Cerebrum: The large upper part of the brain that handles thought and memory.
+Artery: A vessel that carries blood away from the heart.
+Vein: A vessel that carries blood back to the heart.
+Capillary: A tiny blood vessel linking arteries and veins.
+Platelet: A tiny blood cell that helps blood clot.
+
+@ 436 | Idiom Grab Bag
+Code: To figure out a secret message or solve a hard puzzle.
+Joke: To tell something funny.
+Whip: To make a sharp snapping sound with a long lash.
+Smile: To briefly show a hint of a grin, as if forced.
+Beans: To reveal a secret by accident.
+Tea: To share the latest gossip.
+Milk: The classic example of a mishap you should not cry over once it is done.
+Guts: To tell everything you know, holding nothing back.
+Strings: To use influence to get something done.
+Leg: To tease someone with a playful, false story.
+Plug: To stop or end something, as if turning off power.
+Weight: To do your fair share of the work.
+
+@ 437 | Fix It
+Bolt: A threaded metal rod that is fastened with a nut.
+Nut: A small metal piece with a threaded hole that screws onto a bolt.
+Rivet: A metal pin hammered flat on both ends to join plates.
+Anchor: A plug set in a wall to hold a screw in place.
+Super glue: A fast-drying adhesive that bonds almost instantly.
+Epoxy: A strong two-part glue that hardens when mixed.
+Caulk: A flexible sealant that fills gaps and cracks.
+Wood glue: A glue made for joining wooden pieces.
+Matte: A flat, non-shiny paint finish.
+Gloss: A shiny, reflective paint finish.
+Semi-gloss: A paint finish with a medium shine, easy to wipe clean.
+Flat: A paint finish with no shine, ideal for hiding wall flaws.
+
+@ 438 | Silver Screen
+Chaplin: Charlie Chaplin, British comic actor famous for his Tramp character.
+Keaton: Buster Keaton, American comedian known for his stone face and stunts.
+Valentino: Rudolph Valentino, Italian-born romantic star of 1920s film.
+Pickford: Mary Pickford, Canadian-born film star nicknamed "America's Sweetheart."
+Hitchcock: Alfred Hitchcock, British director known for suspense films like Psycho.
+Kubrick: Stanley Kubrick, American director of 2001: A Space Odyssey.
+Spielberg: Steven Spielberg, American director of Jaws and E.T.
+Scorsese: Martin Scorsese, American director of Taxi Driver and Goodfellas.
+Disney: Walt Disney, American animator and creator of Mickey Mouse.
+Jones: Chuck Jones, animator who directed Looney Tunes shorts like Road Runner.
+Miyazaki: Hayao Miyazaki, Japanese animator and co-founder of Studio Ghibli.
+Fleischer: Max Fleischer, American animator who created Betty Boop.
+Oscar: The Academy Award statuette.
+Golden Globe: A film and television award given by journalists in Hollywood.
+BAFTA: The British Academy of Film and Television Arts award.
+Palme d'Or: The top prize at the Cannes Film Festival.
+
+@ 439 | Pet Breeds
+Lop: A rabbit breed with floppy, drooping ears.
+Dutch: A small rabbit with a white blaze and colored saddle markings.
+Lionhead: A small rabbit with a fluffy mane around its head.
+Harlequin: A rabbit with patchy, two-color markings.
+Maine Coon: A large, long-haired cat breed from the northeastern United States.
+Ragdoll: A large, docile cat that goes limp when held.
+Manx: A tailless cat breed from the Isle of Man.
+Abyssinian: A slender cat with a short, ticked coat.
+Appaloosa: A horse breed with spotted coat patterns.
+Morgan: A sturdy, versatile American horse breed.
+Lipizzaner: A white horse breed known from the Spanish Riding School of Vienna.
+Pinto: A horse with large patches of white and another color.
+Macaw: A large, colorful, long-tailed parrot.
+Conure: A small to medium, lively, long-tailed parrot.
+Lory: A bright, nectar-eating parrot from Australasia.
+Kea: An alpine parrot from New Zealand, known for its curiosity.
+Guppy: A tiny, colorful, live-bearing aquarium fish.
+Molly: A hardy, live-bearing aquarium fish.
+Tetra: A small, schooling aquarium fish, such as the neon tetra.
+Betta: A colorful aquarium fish with flowing fins, also called a Siamese fighting fish.
+
+@ 440 | Farm or Forest
+Squirrel: A bushy-tailed rodent that climbs trees and stores nuts.
+Porcupine: A rodent covered with sharp quills.
+Moose: The largest member of the deer family, with broad antlers.
+Badger: A stocky, burrowing mammal with a striped face.
+Alpaca: A woolly South American animal raised for its soft fleece.
+Duck: A web-footed bird kept on farms for eggs and meat.
+Turkey: A large farm bird raised for meat.
+Mule: A strong, hardy work animal from a horse and a donkey.
+
+@ 441 | Dungeon Crawl
+Wizard: A magic user who casts spells.
+Rogue: A sneaky character skilled at stealth and picking locks.
+Paladin: A holy knight who fights evil.
+Cleric: A priestly character who heals allies.
+Elf: A graceful, long-lived race with pointed ears.
+Dwarf: A short, sturdy race known for mining and smithing.
+Orc: A brutish, warlike race of fantasy.
+Halfling: A small, nimble race with a love of comfort and food.
+Staff: A long wooden rod carried by a wizard.
+Dagger: A short, pointed blade for close fights.
+Warhammer: A heavy hammer built for battle.
+Longsword: A large, straight sword held in one or two hands.
+Wraith: A ghostly creature that drains life.
+Specter: A ghost or phantom that haunts.
+Mimic: A monster that disguises itself as a treasure chest.
+Golem: A magical figure made of clay or stone that obeys commands.
+
+@ 442 | In Season
+Asparagus: A spring vegetable of tender green spears.
+Ramps: Wild spring onions with a strong garlicky flavor.
+Fiddleheads: Young, curled fern fronds eaten in spring.
+Rhubarb: A tart red stalk used in pies and jams.
+Sweet corn: Tender yellow kernels harvested on the cob in summer.
+Peaches: Juicy, fuzzy-skinned stone fruit that ripens in summer.
+Blueberries: Small, sweet, dark blue berries picked in summer.
+Okra: A green, finger-shaped pod grown in warm weather.
+Pumpkin: A large orange gourd harvested in fall.
+Apples: Crisp, round fruit picked in autumn.
+Cranberries: Tart red berries harvested in fall bogs.
+Parsnips: A pale, sweet root vegetable harvested in cool weather.
+
+@ 443 | In Orbit
+NASA: The United States space agency.
+ESA: The European Space Agency.
+JAXA: The Japan Aerospace Exploration Agency.
+ISRO: The Indian Space Research Organisation.
+Webb: A large infrared space telescope launched in 2021.
+Spitzer: An infrared space telescope that operated from 2003 to 2020.
+Chandra: A NASA space telescope that observes X-rays.
+Hubble: A space telescope launched in 1990 that took famous deep-space images.
+Curiosity: A NASA rover that has explored Mars's Gale Crater since 2012.
+Spirit: A NASA Mars rover that landed in 2004.
+Opportunity: A NASA Mars rover that landed in 2004 and worked for over a decade.
+Perseverance: A NASA rover that landed on Mars in 2021.
+Mir: A Soviet and later Russian space station that orbited from 1986 to 2001.
+Skylab: The first United States space station, launched in 1973.
+Tiangong: China's space station.
+Salyut: A series of Soviet space stations launched in the 1970s and 1980s.
+
+@ 444 | Round or Pointy
+Marble: A small glass ball used in games.
+Bubble: A thin film of soap filled with air.
+Donut: A ring-shaped, fried pastry.
+Globe: A ball-shaped model of the Earth.
+Thorn: A sharp, pointed growth on a plant stem.
+Needle: A thin, pointed tool for sewing.
+Arrow: A pointed shaft shot from a bow.
+Icicle: A pointed, hanging spike of ice.
+
+@ 445 | Produce Section
+Pearl: [Pear]l | Hides PEAR, a fruit.
+Plumber: [Plum]ber | Hides PLUM, a fruit.
+Slime: S[lime] | Hides LIME, a fruit.
+Figure: [Fig]ure | Hides FIG, a fruit.
+Peasant: [Pea]sant | Hides PEA, a vegetable.
+Beetle: [Beet]le | Hides BEET, a vegetable.
+Bookrack: Bo[okra]ck | Hides OKRA, a vegetable.
+Sleek: S[leek] | Hides LEEK, a vegetable.
+Price: P[rice] | Hides RICE, a grain.
+Boats: B[oats] | Hides OATS, a grain.
+Brand: [Bran]d | Hides BRAN, part of a grain.
+Goats: G[oats] | Hides OATS, a grain.
+
+@ 446 | Grooming
+Floss: A thin thread for cleaning between teeth.
+Toothpick: A small wooden stick for removing food between teeth.
+Mouthwash: A liquid rinse that freshens breath.
+Retainer: A plastic or wire device that holds teeth in position after braces.
+Clippers: A tool for trimming fingernails.
+Emery board: A thin cardboard file for smoothing nails.
+Orange stick: A small wooden stick for pushing back cuticles.
+Top coat: A clear polish layer that protects nail color.
+Comb: A toothed tool for untangling hair.
+Pomade: A greasy or waxy product for styling hair.
+Hairspray: A spray that holds a hairstyle in place.
+Detangler: A product that helps remove knots from hair.
+
+@ 447 | Butcher's Block
+Tenderloin: A long, lean, tender cut of pork from along the backbone.
+Belly: The fatty underside cut of pork, used for bacon.
+Spare ribs: Meaty pork ribs from the belly side.
+Ham hock: The joint just above a pig's foot, used to flavor soups.
+Rack: A section of ribs, often roasted whole.
+Shank: The lower leg cut of lamb, often braised.
+Saddle: A large cut of lamb from both sides of the back.
+Scrag: A cheap cut from the neck of lamb, often used in stews.
+Thigh: The upper leg of a chicken, with dark, juicy meat.
+Drumstick: The lower leg of a chicken.
+Wing: A chicken wing, often fried or grilled.
+Tender: A strip of white meat from under the chicken breast.
+Fillet: A boneless piece of fish.
+Steak: A thick cross-section slice of a large fish.
+Roe: The eggs of a fish.
+Tail: The rear end of a fish, often a firm cut.
+
+@ 448 | Common Ground
+Sense: Plain, practical good judgment.
+Cold: A mild viral infection with a sore throat and runny nose.
+Room: A shared lounge where students or staff relax.
+Law: Legal principles from past court decisions and custom.
+Game: Something that is open to being pursued or attacked.
+Share: A just and equal portion.
+Haired: Having light-colored hair.
+Weather: Pleasant, clear conditions, as in a friend who only helps when things go well.
+Fall: A drop with no parachute opening or air resistance.
+Lance: Working on your own, rather than for one employer.
+Style: A swimming race in which any stroke is allowed.
+Dom: The state of being free; the end of "freedom."
+Book: A kind of test where you may use your notes and texts.
+Season: The period when hunting or fishing of a species is allowed.
+House: An event where visitors may tour a home for sale.
+Mic: A night when audience members may perform on stage.
+Meal: A full, hearty meal.
+Dance: A folk dance in which couples form a square.
+Peg: A badly fitted person, from "a square peg in a round hole."
+One: The starting point, the original beginning.
+
+@ 449 | Upkeep
+Oil change: Replacing the engine's old oil with new.
+Car wash: Cleaning a car's exterior.
+Tune-up: Adjustments that keep an engine running well.
+Alignment: Setting the wheel angles so the car drives straight.
+Aerate: To poke holes in a lawn so air and water reach the roots.
+Fertilize: To feed a lawn with nutrients.
+Mulch: A layer of material spread over soil to hold moisture.
+Dethatch: To remove the layer of dead grass from a lawn.
+Chlorine: A chemical added to pool water to kill germs.
+Skimmer: A net or device that removes debris from a pool surface.
+Pool vacuum: A cleaner that sweeps dirt from the pool floor.
+Shock: A heavy dose of chlorine to clean pool water.
+
+@ 450 | Scrambled
+Silent: Anagram of LISTEN. Making no sound.
+Enlist: Anagram of LISTEN. To join the armed forces.
+Tinsel: Anagram of LISTEN. Shiny, glittering strands used as decoration.
+Inlets: Anagram of LISTEN. Narrow bays or openings in a shore.
+Steal: Anagram of STALE. To take without permission.
+Least: Anagram of STALE. The smallest amount.
+Slate: Anagram of STALE. A dark gray rock used for roofs and chalkboards.
+Tales: Anagram of STALE. Stories.
+Spare: Anagram of PEARS. Extra, or to hold back from harm.
+Reaps: Anagram of PEARS. Harvests a crop.
+Spear: Anagram of PEARS. A long pole with a pointed tip.
+Parse: Anagram of PEARS. To analyze a sentence into its parts.
+Stare: Anagram of RATES. To look fixedly.
+Tears: Anagram of RATES. Drops of liquid from the eyes.
+Aster: Anagram of RATES. A daisy-like fall flower.
+Tares: Anagram of RATES. Weeds, in a Bible story.
+
+@ 451 | Cookie or Cracker
+Florentine: A thin, lacy cookie of nuts and candied fruit, often coated with chocolate.
+Gingerbread: A spiced cookie or cake flavored with ginger and molasses.
+Shortbread: A buttery, crumbly Scottish cookie.
+Anzac: An oat and coconut cookie from Australia and New Zealand.
+Saltine: A thin, crisp, salted square cracker.
+Graham: A lightly sweet whole-wheat cracker, used for s'mores.
+Oyster: A small, round, salty cracker served with soup.
+Matzo: A flat, unleavened bread, eaten especially at Passover.
+
+@ 452 | All That Jazz
+Bebop: A fast, complex jazz style from the 1940s.
+Fusion: A style that blends jazz with rock and funk.
+Ragtime: An early style of syncopated piano music.
+Dixieland: An early jazz style from New Orleans with group improvisation.
+Armstrong: Louis Armstrong, trumpeter and singer.
+Ellington: Duke Ellington, pianist, composer, and bandleader.
+Coltrane: John Coltrane, a saxophonist.
+Monk: Thelonious Monk, a pianist and composer.
+Upright bass: A large, bowed or plucked string instrument that anchors jazz bands.
+Vibraphone: A percussion instrument with metal bars and a soft, shimmering sound.
+Clarinet: A woodwind instrument with a single reed.
+Trombone: A brass instrument played with a slide.
+Scat: Singing with nonsense syllables instead of words.
+Riff: A short, repeated musical phrase.
+Lick: A short, stylish musical phrase.
+Gig: A paid performance by musicians.
+
+@ 453 | Up, Up, and Away
+Buoy: A floating marker anchored in water.
+Lily pad: A broad, floating leaf of a water lily.
+Life jacket: A vest that keeps a person afloat.
+Iceberg: A huge chunk of ice floating in the sea.
+Paper plane: A folded sheet of paper that glides.
+Glider: An aircraft without an engine.
+Drone: An unmanned flying machine.
+Boomerang: A curved throwing stick that returns to the thrower.
+
+@ 454 | Fresh Start
+Paint: A coat that is still wet and may smear.
+Prince: The title character of a 1990s sitcom set in Bel-Air.
+Produce: Fruits and vegetables recently picked.
+Squeezed: Juice pressed from fruit just before drinking.
+Slate: A chance to begin again without past mistakes.
+Sweep: A complete victory in every game or contest.
+Energy: Power from sources like sun and wind that does not pollute.
+Shaven: Having a smooth face with no beard.
+Moon: The unlit phase of the moon at the start of its cycle.
+Year: The first day of January, when a new calendar year begins.
+Wave: A 1970s and 1980s rock style growing out of punk.
+Age: A spiritual movement focusing on mystical ideas and healing.
+
+@ 455 | Geometry Class
+Prism: A solid with two identical parallel ends and flat sides.
+Cylinder: A solid shaped like a can, with circular ends.
+Tetrahedron: A solid with four triangular faces.
+Torus: A doughnut-shaped surface.
+Parabola: A U-shaped curve, such as the path of a thrown ball.
+Ellipse: A stretched circle, or oval shape.
+Spiral: A curve that winds around a center point.
+Helix: A curve that winds around like a corkscrew or spring.
+Chord: A straight segment joining two points on a circle.
+Secant: A line that cuts a curve at two points.
+Diagonal: A line joining two nonadjacent corners of a shape.
+Asymptote: A line that a curve gets closer to but never reaches.
+Heptagon: A shape with seven sides.
+Decagon: A shape with ten sides.
+Nonagon: A shape with nine sides.
+Dodecagon: A shape with twelve sides.
+Centroid: The balance point where a triangle's medians meet.
+Incenter: The center of the largest circle that fits inside a triangle.
+Orthocenter: The point where a triangle's altitudes meet.
+Circumcenter: The center of the circle that passes through all three corners of a triangle.
+
+@ 456 | Sticky or Crunchy
+Molasses: A thick, dark syrup made during sugar refining.
+Sticky rice: Short-grain rice that clumps together when cooked.
+Jam: A sweet spread of cooked fruit and sugar.
+Taffy: A chewy candy pulled until soft and stretchy.
+Celery: A crisp, stringy green stalk.
+Granola: Baked oats and nuts mixed with honey into crunchy clusters.
+Croutons: Small toasted bread cubes added to salads and soups.
+Pretzel: A crisp, salty baked snack.
+
+@ 457 | Foreign Phrases
+Carpe diem: Latin for "seize the day."
+Et cetera: Latin for "and the rest," used to mean "and so on."
+Quid pro quo: Latin for "something for something," an even exchange.
+Ad hoc: Latin for "for this," meaning made for a specific purpose.
+Deja vu: French for "already seen," the feeling you have lived a moment before.
+Faux pas: French for "false step," a social blunder.
+Bon voyage: French for "good journey," said when someone leaves on a trip.
+Cul-de-sac: French for "bottom of the bag," a street closed at one end.
+Al dente: Italian for "to the tooth," pasta cooked firm.
+Dolce vita: Italian for "the sweet life."
+Fiasco: Italian word for a complete failure.
+Grazie: Italian for "thank you."
+Kindergarten: German for "children's garden," a school for young children.
+Angst: German word for deep anxiety.
+Wanderlust: German for a strong desire to travel.
+Kitsch: German word for tacky, overly sentimental art.
+
+@ 458 | Sound Choices
+Record: Stressed first for the noun, second for the verb, as in "to ___ a song."
+Object: Stressed first for the noun, second for the verb that means to protest.
+Permit: Stressed first for the official paper, second for the verb that means to allow.
+Conduct: Stressed first for behavior, second for the verb that means to lead.
+Lead: Said "led" when it is the heavy metal; "leed" when it means to guide.
+Wind: Said with a short "i" for moving air; with a long "i" when it means to turn or twist.
+Tear: Said "tare" for ripping; "teer" for a drop from the eye.
+Bow: Said "bow" to rhyme with "cow" for bending; "bo" for a ribbon or a violin stick.
+Psalm: A sacred song or poem; the P is silent.
+Gnat: A tiny biting insect; the G is silent.
+Knack: A natural talent for something; the K is silent.
+Wrap: To cover or fold around something; the W is silent.
+
+@ 459 | Color Translations
+Rojo: Spanish for red.
+Azul: Spanish for blue.
+Verde: Spanish for green.
+Amarillo: Spanish for yellow.
+Rouge: French for red.
+Bleu: French for blue.
+Vert: French for green.
+Noir: French for black.
+Rosso: Italian for red.
+Giallo: Italian for yellow.
+Nero: Italian for black.
+Bianco: Italian for white.
+
+@ 460 | Body Language
+Mano: Spanish for hand.
+Pie: Spanish for foot.
+Ojo: Spanish for eye.
+Boca: Spanish for mouth.
+Main: French for hand.
+Pied: French for foot.
+Nez: French for nose.
+Bras: French for arm.
+Kopf: German for head.
+Bein: German for leg.
+Auge: German for eye.
+Mund: German for mouth.
+Testa: Italian for head.
+Piede: Italian for foot.
+Bocca: Italian for mouth.
+Occhio: Italian for eye.
+
+@ 461 | City or Farm
+Skyscraper: A very tall building.
+Subway: An underground train system.
+Taxi: A car with a driver that you hire for a short trip.
+Traffic jam: A long line of slow or stopped cars.
+Hayloft: An upper storage area in a barn for hay.
+Pasture: A grassy field where livestock graze.
+Orchard: A planted area of fruit trees.
+Chicken coop: A small house where hens roost and lay eggs.
+
+@ 462 | Loanwords
+Raccoon: A masked, ringtailed mammal; the name comes from an Algonquian word.
+Moose: The largest deer, with the name taken from an Algonquian word.
+Skunk: A black-and-white mammal that sprays; the name is Algonquian in origin.
+Chipmunk: A small striped rodent; the name is Algonquian in origin.
+Cookie: A small sweet baked treat, from the Dutch word for "little cake."
+Yacht: A sleek boat for pleasure, from a Dutch word for a fast vessel.
+Boss: A person in charge, from the Dutch word "baas."
+Snack: A light bite to eat, from a Dutch word meaning "to bite."
+Canyon: A deep gorge with steep sides, from a Spanish word.
+Patio: A paved outdoor area beside a house, from Spanish.
+Mosquito: A small biting insect, from the Spanish for "little fly."
+Tornado: A violent, whirling windstorm, with a name from Spanish.
+Ketchup: A tomato-based condiment, with a name that came into English through Malay.
+Amok: Wildly out of control, from a Malay word.
+Orangutan: A red-haired ape, from the Malay for "person of the forest."
+Bamboo: A tall, hollow-stemmed grass, with a name from Malay.
+
+@ 463 | Garden Watch
+Lacewing: A delicate green insect whose larvae eat aphids.
+Hoverfly: A flower-visiting fly, often striped like a bee, with larvae that eat aphids.
+Ladybird: A small, spotted beetle that eats aphids.
+Mantis: A hunting insect that grabs prey with spiny front legs.
+Squash bug: A brownish insect that feeds on squash and pumpkin plants.
+Hornworm: A large green caterpillar that eats tomato leaves.
+Cabbage moth: A moth whose caterpillars chew cabbage and its relatives.
+Cutworm: A caterpillar that cuts young plants at the soil line.
+Toad: A warty amphibian that eats many garden insects.
+Bat: A flying mammal that eats night-flying insects.
+Garter snake: A small, harmless, striped snake that eats slugs and insects.
+Bluebird: A small, blue songbird that eats insects.
+
+@ 464 | Lab Notes
+Velocity: Speed in a given direction.
+Inertia: The tendency of an object to resist changes in its motion.
+Momentum: The mass of a moving object times its velocity.
+Friction: The force that resists sliding between surfaces.
+Molecule: Two or more atoms bonded together.
+Isotope: A form of an element with a different number of neutrons.
+Catalyst: A substance that speeds up a reaction without being used up.
+Valence: The combining power of an atom, tied to its outer electrons.
+Mitosis: The process by which a cell divides into two identical cells.
+Enzyme: A protein that speeds up chemical reactions in living things.
+Ribosome: A tiny cell structure that builds proteins.
+Chlorophyll: The green pigment that plants use to capture sunlight.
+Sediment: Particles of rock or soil that settle and pile up.
+Erosion: The gradual wearing away of rock and soil by wind or water.
+Strata: Layers of rock lying one above another.
+Tectonics: The study of how large plates of Earth's crust move.
+Quasar: An extremely bright, distant object powered by a black hole.
+Supernova: The explosion of a massive star at the end of its life.
+Redshift: The stretching of light from objects moving away from us.
+Pulsar: A fast-spinning neutron star that sends out regular pulses.
+
+@ 465 | Dentist or Doctor
+Drill: A tool that removes decay from a tooth.
+Filling: Material put into a tooth to repair a cavity.
+Crown: A cap placed over a damaged tooth.
+Cavity: A hole in a tooth caused by decay.
+Prescription: A written order for medicine from a doctor.
+Vaccine: A shot that trains the body to fight a disease.
+Stethoscope: A tool for listening to the heart and lungs.
+Exam table: A padded table where patients lie for a checkup.
+
+@ 466 | Mood Board
+Scared: Frightened or full of fear.
+Petrified: So frightened that you cannot move.
+Terrified: Extremely frightened.
+Jumpy: Nervous and easily startled.
+Stunned: Shocked into being unable to react.
+Amazed: Filled with great wonder.
+Startled: Suddenly surprised or alarmed.
+Agog: Wide-eyed with eager excitement.
+Weary: Worn out and tired of something.
+Jaded: Bored from having seen too much.
+Listless: Lacking energy or interest.
+Blase: Unimpressed, as if nothing is exciting.
+Smug: Annoyingly pleased with oneself.
+Vain: Overly proud of one's looks or abilities.
+Haughty: Arrogant and looking down on others.
+Boastful: Bragging about oneself.
+
+@ 467 | Sweater Weather
+Cardigan: A knitted sweater that buttons down the front.
+Turtleneck: A sweater with a high, folded collar.
+Pullover: A sweater you pull on over your head.
+Fisherman: A thick, cable-knit sweater in a traditional sailor style.
+Beanie: A snug, brimless knit cap.
+Toque: A Canadian name for a knit winter hat.
+Balaclava: A hood that covers the head and neck, leaving the face open.
+Bobble hat: A knit cap topped with a pom-pom.
+Infinity: A scarf sewn into a loop that wraps around the neck.
+Snood: A tube-shaped scarf or hood worn around the neck.
+Ascot: A wide, silky scarf tucked into the collar.
+Cowl: A loose, draped scarf that hangs at the neck.
+
+@ 468 | Command Line
+AND: A logic gate that outputs true only when both inputs are true.
+OR: A logic gate that outputs true when at least one input is true.
+NOT: A logic gate that flips its input to the opposite value.
+XOR: A logic gate that outputs true when exactly one input is true.
+C: A programming language from the 1970s used for operating systems.
+Go: A programming language created at Google.
+Rust: A programming language focused on memory safety and speed.
+Perl: A scripting language known for text processing.
+Commit: In Git, to save a snapshot of your changes.
+Push: In Git, to send your saved commits to a remote repository.
+Pull: In Git, to fetch and merge changes from a remote repository.
+Merge: In Git, to combine the changes from two branches.
+Copy: Shortcut that duplicates the selection to the clipboard, often Ctrl+C.
+Paste: Shortcut that inserts the clipboard contents, often Ctrl+V.
+Undo: Shortcut that reverses your last action, often Ctrl+Z.
+Redo: Shortcut that restores an action you undid, often Ctrl+Y.
+
+@ 469 | True Colors
+Royal: A deep, vivid blue.
+Navy: A very dark blue.
+Baby: A pale, soft blue.
+Powder: A light, chalky blue.
+Kelly: A bright, medium green.
+Forest: A deep, dark green.
+Hunter: A dark, muted green.
+Mint: A pale, cool green.
+Brick: A brownish red, like clay bricks.
+Blood: A deep, dark red.
+Fire engine: A bright, vivid red.
+Candy apple: A glossy, bright red.
+Butter: A pale, creamy yellow.
+Banana: A soft, warm yellow.
+Daffodil: A bright, spring yellow.
+Sunflower: A rich, golden yellow.
+
+@ 470 | Periodic Spelling
+Banana: Spelled with element symbols: Ba, Na, Na (barium and sodium).
+Bacon: Spelled with element symbols: Ba, C, O, N (barium, carbon, oxygen, nitrogen).
+Soup: Spelled with element symbols: S, O, U, P (sulfur, oxygen, uranium, phosphorus).
+Genius: Spelled with element symbols: Ge, N, I, U, S (germanium, nitrogen, iodine, uranium, sulfur).
+Game: Spelled with US state codes: GA, ME (Georgia, Maine).
+Deal: Spelled with US state codes: DE, AL (Delaware, Alabama).
+Mama: Spelled with US state codes: MA, MA (Massachusetts twice).
+Mega: Spelled with US state codes: ME, GA (Maine, Georgia).
+Civil: Every letter is a Roman numeral: C, I, V, I, L.
+Livid: Every letter is a Roman numeral: L, I, V, I, D.
+Vivid: Every letter is a Roman numeral: V, I, V, I, D.
+Mimic: Every letter is a Roman numeral: M, I, M, I, C.
+
+@ 471 | Pit Stop
+Pump: The fuel dispenser at a gas station.
+Air hose: A hose for inflating tires.
+Slushie: A flavored, icy frozen drink.
+Lottery: Tickets sold for a chance to win a prize.
+Menu board: A sign showing food and prices at a drive-through.
+Speaker: The talk box where you place your order.
+Window: The pickup spot where food is handed to your car.
+Combo: A meal bundled with a side and a drink.
+Hot rod: An older car modified for speed.
+Convertible: A car with a roof that folds down or away.
+Chrome: Shiny metal trim on a car.
+Trophy: An award for the best car in a show.
+
+@ 472 | Tropical
+Angelfish: A flat, graceful reef fish with trailing fins.
+Parrotfish: A colorful reef fish with a beak-like mouth.
+Damselfish: A small, bright reef fish.
+Triggerfish: A reef fish with a locking spine on its back.
+Durian: A spiky fruit famous for its strong smell and creamy flesh.
+Rambutan: A red, hairy-skinned fruit with sweet white flesh.
+Jackfruit: A huge, bumpy fruit of tropical trees.
+Mangosteen: A fruit with a thick purple rind and sweet white segments.
+Lorikeet: A small, brightly colored parrot that feeds on nectar.
+Hornbill: A bird with a huge curved bill.
+Quetzal: A green, long-tailed bird of Central America.
+Cassowary: A large, flightless bird of Australia and New Guinea.
+Plumeria: A fragrant flower often used in Hawaiian leis.
+Heliconia: A bright tropical flower shaped like a lobster claw.
+Ginger: A tropical plant with spicy roots and showy flowers.
+Protea: A large flower native to southern Africa.
+
+@ 473 | Do, Take, Make
+Business: To carry out commercial dealings, as in "to ___ with someone."
+Homework: To complete school assignments done at home.
+Justice: To treat someone fairly, as in "to ___ to a person."
+Laundry: To wash and fold clothes.
+Root: To begin to grow and become established.
+Cover: To find shelter from danger.
+Five: To rest for a short break.
+Heart: To gain courage or hope.
+Waves: To cause a stir or disturbance.
+Believe: To pretend, as in a child's game.
+Sense: To be logical or understandable.
+Haste: To hurry.
+
+@ 474 | Toy Chest
+Shovel: A small scoop for digging in sand.
+Pail: A small bucket for hauling sand.
+Sifter: A mesh tool that strains sand.
+Dump truck: A toy truck with a tipping bed.
+Rubber duck: A squeaky floating toy shaped like a duck.
+Bath crayons: Soft crayons that draw on tub walls.
+Foam letters: Floating letters that stick to wet surfaces.
+Squirt toy: A squeezable toy that sprays water.
+Mobile: A hanging toy with moving shapes above a crib.
+Rattle: A baby toy that shakes to make a noise.
+Teether: A safe toy for babies to chew on.
+Soft book: A cloth book with crinkly or soft pages for babies.
+
+@ 475 | Bake Shop
+Boule: A round French loaf of bread.
+Batard: A short, oval French loaf.
+Baguette: A long, thin French loaf with a crisp crust.
+Epi: A French loaf shaped like a stalk of wheat.
+Puff: A dough layered with butter that rises into flaky layers.
+Choux: A light dough used for eclairs and cream puffs.
+Phyllo: Paper-thin dough sheets used in baklava.
+Shortcrust: A crumbly, buttery dough for pies and tarts.
+Buttercream: A fluffy frosting of butter and sugar.
+Fondant: A smooth, rolled sugar covering for cakes.
+Royal icing: A hard-drying icing made of egg white and sugar.
+Ganache: A glossy mix of chocolate and cream.
+Drop: A method of dropping spoonfuls of dough onto the pan.
+Bar: A method of pressing dough into a pan and slicing it into squares.
+Rolled: A method of rolling out dough and cutting shapes.
+Icebox: A method of chilling a log of dough, then slicing it into rounds.
+
+@ 476 | Ball or No Ball
+Rugby: A team sport played with an oval ball, with tackling.
+Bowling: A game of rolling a heavy ball to knock down pins.
+Cricket: A bat-and-ball game with wickets, popular in Britain and India.
+Polo: A team sport played on horseback with mallets and a ball.
+Fencing: A sport of sword fighting with light blades.
+Archery: A sport of shooting arrows at a target.
+Rowing: A sport of propelling a boat with oars.
+Judo: A Japanese martial art based on throws and holds.
+
+@ 477 | Fabric Store
+Worsted: A smooth, tightly twisted wool yarn or its fabric.
+Boucle: A wool fabric with a nubby, looped texture.
+Melton: A dense, smooth, felted wool used for coats.
+Cashmere: A very soft wool from cashmere goats.
+Seersucker: A lightweight cotton with a puckered, striped texture.
+Poplin: A smooth, tightly woven cotton with fine ridges.
+Corduroy: A cotton fabric with soft vertical ridges.
+Chambray: A lightweight, plain-weave cotton that looks like denim.
+Dupioni: A crisp silk with a slightly bumpy texture.
+Shantung: A silk with a rough, slubby texture.
+Habotai: A light, smooth, plain-weave silk.
+Tussah: A coarse, golden silk from wild silkworms.
+Fleece: A soft, warm synthetic fabric.
+Microfiber: A fine, soft synthetic fabric.
+Vinyl: A shiny, waterproof plastic fabric.
+Neoprene: A stretchy synthetic rubber fabric used in wetsuits.
+Suede: A soft leather with a fuzzy surface.
+Nubuck: A leather buffed to a velvety finish on the outer side.
+Patent: A glossy, shiny leather.
+Shearling: A sheepskin with the wool left on.
+
+@ 478 | Recess
+Jungle gym: A playground frame of bars for climbing.
+Tetherball: A game where a ball on a rope is hit around a pole.
+Tire swing: A swing made from a hanging tire.
+Balance beam: A narrow beam for walking and balancing.
+Four square: A game of bouncing a ball among players in a four-part grid.
+Wall ball: A game of bouncing a ball off a wall.
+Hopscotch: A game of hopping on numbered squares.
+Jacks: A game of picking up small metal pieces while bouncing a ball.
+Line leader: The student who leads the class line.
+Door holder: The student who holds the door for the class.
+Board eraser: The student who cleans the chalkboard or whiteboard.
+Messenger: The student who carries notes to other rooms.
+
+@ 479 | Wild Places
+Zion: A national park in Utah known for red cliffs and deep canyons.
+Glacier: A national park in Montana known for mountains and lakes.
+Acadia: A national park on the coast of Maine.
+Arches: A national park in Utah with over 2,000 stone arches.
+Banff: A national park in Alberta, Canada, set in the Rocky Mountains.
+Jasper: A national park in Alberta, Canada, with mountains and wildlife.
+Yoho: A national park in British Columbia, Canada, with waterfalls and peaks.
+Kluane: A national park in Canada's Yukon, home to huge icefields.
+Serengeti: A Tanzanian park famous for the great wildebeest migration.
+Kruger: A South African park known for big game.
+Etosha: A Namibian park built around a vast salt pan.
+Chobe: A Botswana park known for large elephant herds.
+Fiordland: A New Zealand national park of fjords and rainforest.
+Kakadu: A national park in northern Australia with wetlands and rock art.
+Uluru: A giant red sandstone monolith in central Australia.
+Tongariro: A New Zealand national park with volcanic peaks.
+
+@ 480 | Hidden Geography
+Climate: C[lima]te | Hides LIMA, the capital of Peru.
+Comparison: Com[paris]on | Hides PARIS, the capital of France.
+Tabernacle: Ta[bern]acle | Hides BERN, the capital of Switzerland.
+Origami: O[riga]mi | Hides RIGA, the capital of Latvia.
+Senile: Se[nile] | Hides NILE, a river in Africa.
+Plenary: P[lena]ry | Hides LENA, a river in Siberia.
+Industry: [Indus]try | Hides INDUS, a river in Pakistan.
+Coder: C[oder] | Hides ODER, a river in central Europe.
+Vietnam: Vi[etna]m | Hides ETNA, a volcano in Sicily.
+Scalps: Sc[alps] | Hides ALPS, a mountain range in Europe.
+Childhood: Child[hood] | Hides HOOD, a mountain in Oregon.
+Cookie: [Cook]ie | Hides COOK, the tallest mountain in New Zealand.
+Incubate: In[cuba]te | Hides CUBA, a Caribbean island.
+Concrete: Con[crete] | Hides CRETE, a Greek island.
+Javelin: [Jav]elin | A light spear thrown in track and field.
+Capricorn: [Capri]corn | Hides CAPRI, an island in Italy.
+
+@ 481 | Inside or Out
+Bookshelf: A set of shelves for books.
+Rug: A floor covering woven from fabric or fibers.
+Lamp: A light fixture with a shade.
+Ceiling fan: A fan hung from the ceiling to circulate air.
+Mailbox: A box at the curb where letters are delivered.
+Porch swing: A bench swing hung on a porch.
+Garden hose: A flexible tube for watering plants.
+Birdfeeder: A holder that offers seed to wild birds.
+
+@ 482 | By the Numbers
+Musketeers: Heroes of a classic Dumas novel who say "all for one."
+Stooges: A trio of slapstick comedians in old films.
+Bears: Characters in a fairy tale who own porridge and beds that Goldilocks tries.
+Graces: Three goddesses of charm and beauty in Greek myth.
+Seas: A traditional phrase for all the world's oceans.
+Wonders: A list of remarkable ancient structures.
+Sins: A list of vices in Christian teaching, such as pride and greed.
+Dwarfs: Characters who live with Snow White.
+Apostles: The disciples chosen by Jesus.
+Tribes: The tribes of Israel in the Bible.
+Labors: The tasks of Hercules in Greek myth.
+Olympians: The principal gods of Greek myth who lived on Mount Olympus.
+
+@ 483 | Silent Treatment
+Sign: A word where the G is not pronounced.
+Gnaw: A word where the first G is not pronounced.
+Reign: A word where the G is not pronounced.
+Foreign: A word where the G is not pronounced.
+Honest: A word where the H is not pronounced.
+Ghost: A word where the H is not pronounced.
+Rhyme: A word where the H is not pronounced.
+Hour: A word where the H is not pronounced.
+Castle: A word where the T is not pronounced.
+Mortgage: A word where the T is not pronounced.
+Listen: A word where the T is not pronounced.
+Ballet: A word where the T is not pronounced.
+Pneumonia: A word where the P is not pronounced.
+Receipt: A word where the P is not pronounced.
+Raspberry: A word where the P is not pronounced.
+Cupboard: A word where the P is not pronounced.
+
+@ 484 | Backyard Visitors
+Chickadee: A small, black-capped songbird that visits feeders.
+Nuthatch: A small bird that climbs down tree trunks headfirst.
+Titmouse: A small, gray, crested songbird.
+Junco: A small gray sparrow with a white belly, often seen in winter.
+Groundhog: A burrowing rodent also called a woodchuck.
+Vole: A small, mouse-like rodent.
+Skunk: A black-and-white mammal that sprays a strong odor.
+Rabbit: A small, long-eared mammal that nibbles garden plants.
+June bug: A brown beetle that appears in early summer.
+Katydid: A green, grasshopper-like insect that makes loud night sounds.
+Stink bug: A shield-shaped insect that gives off a bad smell.
+Crane fly: A big, long-legged fly that looks like a giant mosquito.
+
+@ 485 | Rhyme and Reason
+Toe: Rhymes with "bow" as in the ribbon.
+Snow: Rhymes with "bow" as in the ribbon.
+Crow: Rhymes with "bow" as in the ribbon.
+Dough: Rhymes with "bow" as in the ribbon.
+Cow: Rhymes with "bow" as in bending forward.
+Plow: Rhymes with "bow" as in bending forward.
+Wow: Rhymes with "bow" as in bending forward.
+Vow: Rhymes with "bow" as in bending forward.
+Bed: Rhymes with "lead" the metal.
+Red: Rhymes with "lead" the metal.
+Head: Rhymes with "lead" the metal.
+Bread: Rhymes with "lead" the metal.
+Seed: Rhymes with "lead" as in to guide.
+Weed: Rhymes with "lead" as in to guide.
+Bead: Rhymes with "lead" as in to guide.
+Speed: Rhymes with "lead" as in to guide.
+
+@ 486 | Table for One
+PB&J: A peanut butter and jelly sandwich.
+Corn dog: A hot dog coated in cornmeal batter and fried on a stick.
+Apple juice: A sweet drink pressed from apples.
+Mini pizza: A small pizza sized for a child.
+Caviar: Salted fish eggs, a luxury delicacy.
+Foie gras: The fattened liver of a duck or goose, a French delicacy.
+Truffle oil: Oil flavored with a rare, aromatic fungus.
+Tasting menu: A multi-course meal of small portions chosen by the chef.
+
+@ 487 | Book Club
+Moby-Dick: Herman Melville's novel about a captain hunting a white whale.
+Dracula: Bram Stoker's gothic vampire novel.
+Ulysses: James Joyce's novel set in Dublin on a single day.
+Middlemarch: George Eliot's novel about life in a provincial English town.
+Frost: Robert Frost, American poet of "The Road Not Taken."
+Dickinson: Emily Dickinson, American poet known for short, dashing verses.
+Whitman: Walt Whitman, American poet of "Leaves of Grass."
+Keats: John Keats, English Romantic poet.
+Ibsen: Henrik Ibsen, Norwegian playwright of "A Doll's House."
+Chekhov: Anton Chekhov, Russian playwright of "The Cherry Orchard."
+Miller: Arthur Miller, American playwright of "Death of a Salesman."
+Wilde: Oscar Wilde, Irish playwright of "The Importance of Being Earnest."
+Bronte: A family of English sisters who wrote novels like Jane Eyre.
+Austen: Jane Austen, English author of Pride and Prejudice.
+Orwell: George Orwell, English author of 1984 and Animal Farm.
+Woolf: Virginia Woolf, English author of Mrs Dalloway.
+
+@ 488 | Hold Your Horses
+Shotgun: To claim the front passenger seat in a car.
+Coattails: To succeed thanks to someone else's success.
+Wave: To enjoy a surge of popularity or momentum.
+Herd: To supervise or keep control of a group.
+Bargain: To push hard for a better deal.
+Nail: To hit a nail into wood with a hammer.
+Wedge: To cause a split between people.
+Home: To stress a point so it is understood.
+Kite: To send a kite up into the wind.
+Coop: To escape or run away.
+Blind: To pilot an aircraft by instruments alone.
+Solo: To travel or perform by yourself.
+Torch: To keep feeling love for someone who does not return it.
+Tune: To sing on pitch.
+Day: To win the day, or succeed.
+Burden: To bear a heavy load or responsibility.
+Grudge: To keep resentment over a past wrong.
+Fort: To guard a place while others are away.
+Court: To preside over a gathering as the center of attention.
+Tongue: To stay silent.
+
+@ 489 | Safety First
+Fire drill: A practice of leaving a building quickly during an alarm.
+Extinguisher: A handheld canister that sprays to put out small fires.
+Fire exit: A marked door for escaping a burning building.
+Sprinkler: A ceiling device that sprays water when it detects fire.
+Crosswalk: A marked place for pedestrians to cross the street.
+Seat belt: A strap that holds you in a car seat.
+Speed bump: A raised ridge that forces cars to slow down.
+Guardrail: A barrier along a road that keeps cars from veering off.
+Lifeguard: A trained person who watches swimmers and rescues them.
+Swim buddy: A partner who stays with you when you swim.
+Life ring: A floating ring thrown to someone in the water.
+Swim lessons: Classes that teach how to swim safely.
+
+@ 490 | Animal Doubles
+Beetle: A famous small car from Volkswagen.
+Mustang: A sporty car from Ford.
+Impala: A car from Chevrolet.
+Bronco: An SUV from Ford.
+Weasel: A sly person, or a small, slender predator.
+Rat: A name for a sneaky or disloyal person.
+Pig: A name for someone greedy or messy.
+Toad: A name for an unpleasant person.
+Cobra: A yoga pose with the chest lifted like a hooded snake.
+Crow: A yoga pose balanced on the hands with the knees on the arms.
+Pigeon: A yoga pose with one leg folded forward and the other stretched back.
+Camel: A yoga pose with a deep backbend, kneeling.
+
+@ 491 | Check In
+Lobby: The entrance hall of a hotel.
+Concierge: A hotel staff member who arranges tours and reservations.
+Minibar: A small in-room fridge of drinks and snacks.
+Room service: Food brought to a hotel room.
+Lido deck: The pool and lounge deck of a cruise ship.
+Muster drill: A safety drill where cruise passengers gather at assigned stations.
+Porthole: A round window in a ship's side.
+Deck chair: A folding lounge chair used on a ship deck.
+Fire pit: A ring or bowl for a campfire.
+RV hookup: A spot with power, water, and sewer connections for a camper van.
+Tent pad: A flat area prepared for pitching a tent.
+Camp host: A volunteer or employee who helps campers.
+Locker: A small lockable cabinet for belongings.
+Common room: A shared lounge for guests.
+Dorm: A shared room with several beds.
+Backpacker: A budget traveler carrying a pack.
+
+@ 492 | On Ice
+Axel: A figure skating jump with a forward takeoff and an extra half turn.
+Lutz: A figure skating jump launched from the back outside edge with a toe pick.
+Salchow: A figure skating jump launched from a back inside edge.
+Toe loop: A figure skating jump that uses a toe pick for takeoff.
+Method: A snowboard grab where the back hand grabs the heel edge.
+Indy: A snowboard grab with the back hand on the toe edge between the feet.
+Shifty: A snowboard trick where the body twists while the board stays flat.
+Rodeo: A snowboard trick with an off-axis flip and spin.
+Bunny hill: A gentle slope for beginners.
+Moguls: A bumpy ski run with mounds of snow.
+Glades: Ski runs through spaced-out trees.
+Groomer: A smooth, machine-packed ski trail.
+
+@ 493 | Herp Life
+Anole: A small, agile lizard that can change color.
+Gila monster: A venomous lizard of the American Southwest.
+Horned toad: A flat, spiky lizard also called a horned lizard.
+Thorny devil: A spiky Australian desert lizard.
+Snapping: A turtle with a powerful bite and long neck.
+Box: A turtle with a hinged shell that can close up tightly.
+Leatherback: The largest sea turtle, with a leathery shell.
+Loggerhead: A sea turtle with a large head.
+Bullfrog: A big North American frog with a deep call.
+Poison dart: A small, brightly colored frog from Central and South America.
+Tomato: A plump, bright red frog from Madagascar.
+Pickerel: A North American frog with square spots.
+Hellbender: A giant, wrinkled salamander of eastern US streams.
+Mudpuppy: A salamander that keeps its feathery gills.
+Fire: A black salamander with yellow spots.
+Marbled: A salamander with a banded, marbled pattern.
+Copperhead: A venomous snake with copper-colored head and hourglass bands.
+Cottonmouth: A venomous water snake of the southeastern US.
+Sidewinder: A desert rattlesnake that moves in a sideways loop.
+Bushmaster: A large venomous snake of tropical Central and South America.
+
+@ 494 | Hamster or Goldfish
+Wheel: A spinning wheel a hamster runs on.
+Chew stick: A wooden treat that wears down a hamster's teeth.
+Bedding: Soft material that lines a hamster cage.
+Water bottle: A dispenser that holds drinking water for a small pet.
+Fish flakes: Thin food flakes sprinkled on the water for fish.
+Gravel: Small stones that line the bottom of a fish tank.
+Filter: A device that cleans aquarium water.
+Castle: A decoration in a fish tank for hiding.
+
+@ 495 | Grand Tour
+Tuscany: An Italian region known for Florence and rolling hills.
+Umbria: A green, hilly region of central Italy.
+Veneto: An Italian region around Venice.
+Lombardy: A northern Italian region around Milan.
+Provence: A sunny region of southern France known for lavender.
+Normandy: A region of northwest France with D-Day beaches.
+Brittany: A peninsula region of western France.
+Alsace: A region of northeast France on the German border.
+Andalusia: A southern region of Spain.
+Catalonia: A northeastern region of Spain centered on Barcelona.
+Galicia: A green region of northwest Spain.
+Castile: A central region of Spain.
+Bavaria: A southern German state with Munich.
+Saxony: An eastern German state with Dresden and Leipzig.
+Hesse: A central German state with Frankfurt.
+Thuringia: A central German state with forests.
+
+@ 496 | Wings and No Wings
+Bat: A flying mammal that uses its hand-wings.
+Sugar glider: A small marsupial that glides between trees.
+Flying fox: A large fruit bat.
+Colugo: A Southeast Asian mammal that glides between trees.
+Kakapo: A flightless, nocturnal parrot from New Zealand.
+Rhea: A large flightless bird of South America.
+Takahe: A flightless bird from New Zealand.
+Steamer duck: A heavy South American duck that cannot fly.
+
+@ 497 | National Treasures
+Delight: A soft, jelly-like sweet dusted with sugar.
+Bath: A steamy public bathhouse, or hammam.
+Coffee: Strong, finely ground coffee brewed in a small pot.
+Towel: A thin, lightweight cotton towel used in baths.
+Blue: A creamy blue-veined cheese from Denmark.
+Modern: A sleek, minimalist style of furniture design.
+Pastry: A flaky, buttery sweet pastry.
+Kringle: A flaky, ring-shaped pastry.
+Waffle: A deep-pocketed, crisp breakfast waffle.
+Chocolate: Smooth, rich chocolate famous in Belgium.
+Endive: A bitter, pale leafy vegetable.
+Malinois: A herding dog often used in police work.
+Omelet: A potato and egg omelet.
+Moss: A hanging plant draped from trees.
+Fly: A shiny green beetle once used in medicine.
+Rice: A savory rice dish like paella.
+
+@ 498 | Behind the Wheel
+Odometer: A gauge that shows total distance traveled.
+Speedometer: A gauge that shows how fast the car is moving.
+Fuel gauge: A gauge that shows how much gas is left.
+Tachometer: A gauge that shows engine speed in revolutions per minute.
+Horn: A device that makes a loud beep to warn others.
+Turn signal: A blinking light lever that shows which way you will turn.
+Ignition: The switch that starts the engine.
+Hazards: Flashing lights that warn other drivers of a problem.
+Cupholder: A recess for holding a drink.
+Gear shift: A lever for changing gears.
+Armrest: A padded rest for the driver's arm.
+Radio: A device for playing broadcast music and news.
+
+@ 499 | Color Coded
+Thumb: A knack for making plants grow well.
+Peace: An environmental activist group.
+Room: A backstage lounge where performers wait.
+House: A glass building where plants are grown.
+Sheep: A family member who stands out as the disgrace.
+Friday: The shopping day after Thanksgiving.
+Box: A flight recorder, usually bright orange, in an airplane.
+Hole: A region of space with gravity so strong that light cannot escape.
+Rush: A sudden stampede of prospectors to a gold find.
+Standard: A system tying a currency's value to gold.
+Medal: A top prize at the Olympics.
+Mine: A place where gold ore is dug up.
+Slip: A notice of being let go from a job.
+Panther: A cartoon cat, or a series of comic detective movies.
+Floyd: A British rock band known for The Dark Side of the Moon.
+Gin: A cocktail mixing gin with a splash of bitters.
+
+@ 500 | Spin a Yarn
+Wheel: A device that spins fibers into thread.
+Doctor: A person who shapes how news is presented to the public.
+Cycle: A washing machine stage that whirls clothes to remove water.
+Bowler: A cricket bowler who makes the ball curve after bouncing.
+Spell: To weave a magical charm, as in a fairy tale.
+Way: To move through a crowd by twisting and turning.
+Basket: To make a container by weaving reeds.
+Pattern: To create a design in cloth by weaving.
+Needle: A thin, pointed tool used to pull thread through fabric.
+Count: A measure of how many threads fit in a square inch of fabric.
+Bare: Worn so thin that the threads show.
+Worm: A tiny roundworm that infects pets and people.

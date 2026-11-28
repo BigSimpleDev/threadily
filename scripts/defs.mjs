@@ -145,7 +145,9 @@ export function parseDefs(src, file = 'defs') {
             return;
         }
         if (!cur) { errors.push(`${where}: entry outside a valid "@ id | title" block`); return; }
-        const colon = line.indexOf(':');
+        // Split on the first ": " so tiles that contain a bare colon ("11:11") still parse.
+        const spaced = line.indexOf(': ');
+        const colon = spaced >= 0 ? spaced : line.indexOf(':');
         if (colon <= 0) { errors.push(`${where}: expected "Tile: text"`); return; }
         const tile = line.slice(0, colon).trim();
         let text = line.slice(colon + 1).trim();
