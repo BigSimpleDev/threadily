@@ -24,7 +24,33 @@
       "Werewolf"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Sunrise": {
+     "text": "The moment each morning when the Sun first appears over the horizon."
+    },
+    "Daylight": {
+     "text": "The natural light of the Sun during the day."
+    },
+    "Sunflower": {
+     "text": "A tall plant with a big yellow flower that turns to follow the Sun."
+    },
+    "Sundress": {
+     "text": "A light, sleeveless dress made for warm, sunny weather."
+    },
+    "Crater": {
+     "text": "A bowl-shaped hollow on the Moon's surface, made by an impact."
+    },
+    "Moonwalk": {
+     "text": "Walking on the Moon, as the Apollo astronauts did."
+    },
+    "Full moon": {
+     "text": "The phase when the Moon looks like a complete bright circle."
+    },
+    "Werewolf": {
+     "text": "A legendary human who turns into a wolf when the Moon is full."
+    }
+   }
   },
   {
    "id": 1202,
@@ -58,7 +84,45 @@
       "Collage"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Checkers": {
+     "text": "A two-player game of jumping pieces on a checked board."
+    },
+    "Backgammon": {
+     "text": "An ancient board game of dice and racing pieces."
+    },
+    "Dominoes": {
+     "text": "Tiles marked with dots, played by matching ends."
+    },
+    "Mahjong": {
+     "text": "A tile game from China, played by four people."
+    },
+    "Galoshes": {
+     "text": "Waterproof overshoes worn in wet weather."
+    },
+    "Umbrella": {
+     "text": "A folding canopy held overhead to keep off rain."
+    },
+    "Slicker": {
+     "text": "A long, waterproof raincoat."
+    },
+    "Rain hat": {
+     "text": "A waterproof hat that keeps rain off the head."
+    },
+    "Coloring": {
+     "text": "Filling in drawings with crayons or markers."
+    },
+    "Origami": {
+     "text": "The Japanese art of folding paper."
+    },
+    "Finger paint": {
+     "text": "Thick, washable paint spread with the fingers."
+    },
+    "Collage": {
+     "text": "Art made by gluing bits of paper and other materials onto a surface."
+    }
+   }
   },
   {
    "id": 1203,
@@ -83,7 +147,33 @@
       "Comforter"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Stove": {
+     "text": "A kitchen appliance with burners for cooking."
+    },
+    "Blender": {
+     "text": "A kitchen appliance that mixes and purees food."
+    },
+    "Pantry": {
+     "text": "A small closet or room for storing food."
+    },
+    "Dish rack": {
+     "text": "A rack where washed dishes dry."
+    },
+    "Closet": {
+     "text": "A small room or cupboard for hanging clothes."
+    },
+    "Alarm clock": {
+     "text": "A clock that rings to wake you at a set time."
+    },
+    "Bunk bed": {
+     "text": "Two beds stacked one above the other."
+    },
+    "Comforter": {
+     "text": "A thick, quilted blanket for a bed."
+    }
+   }
   },
   {
    "id": 1204,
@@ -117,7 +207,45 @@
       "Meatloaf"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Peanuts": {
+     "text": "Salted nuts in the shell, a classic baseball snack."
+    },
+    "Hot dog": {
+     "text": "A sausage served in a long bun."
+    },
+    "Nachos": {
+     "text": "Tortilla chips topped with melted cheese."
+    },
+    "Pretzel": {
+     "text": "A twisted, salty baked bread snack."
+    },
+    "Funnel cake": {
+     "text": "Fried batter swirled into a tangle and dusted with powdered sugar."
+    },
+    "Corn dog": {
+     "text": "A hot dog coated in cornmeal batter and fried on a stick."
+    },
+    "Cotton candy": {
+     "text": "Spun sugar fluff served on a paper cone."
+    },
+    "Candy apple": {
+     "text": "An apple on a stick coated in hard red candy."
+    },
+    "Milkshake": {
+     "text": "Ice cream blended with milk into a thick drink."
+    },
+    "Patty melt": {
+     "text": "A burger with grilled onions and melted cheese on toasted rye."
+    },
+    "Hash browns": {
+     "text": "Shredded potatoes fried until crisp and golden."
+    },
+    "Meatloaf": {
+     "text": "Ground meat shaped like a loaf and baked."
+    }
+   }
   },
   {
    "id": 1205,
@@ -142,7 +270,33 @@
       "Intermission"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Mosh pit": {
+     "text": "A crowded, rowdy dance area in front of the stage."
+    },
+    "Amp": {
+     "text": "Short for amplifier, a device that makes an instrument louder."
+    },
+    "Drum solo": {
+     "text": "A stretch of a song where the drummer plays alone."
+    },
+    "Headbanging": {
+     "text": "Shaking your head hard to the beat of loud music."
+    },
+    "Symphony": {
+     "text": "A long piece for a full orchestra, or the orchestra itself."
+    },
+    "Tuxedo": {
+     "text": "A formal black jacket and trousers worn to fancy concerts."
+    },
+    "Baton": {
+     "text": "The thin stick a conductor waves to lead the musicians."
+    },
+    "Intermission": {
+     "text": "A short break between parts of a performance."
+    }
+   }
   },
   {
    "id": 1206,
@@ -180,7 +334,45 @@
    "herrings": [
     "Combine",
     "Stable"
-   ]
+   ],
+   "defs": {
+    "Barn": {
+     "text": "A large farm building for animals, hay, and equipment."
+    },
+    "Coop": {
+     "text": "A small house for chickens."
+    },
+    "Stable": {
+     "text": "A building where horses are kept."
+    },
+    "Granary": {
+     "text": "A building for storing grain."
+    },
+    "Combine": {
+     "text": "A machine that harvests and threshes grain in one pass."
+    },
+    "Baler": {
+     "text": "A machine that packs hay or straw into tight bundles."
+    },
+    "Plow": {
+     "text": "A farm tool that turns over soil in rows."
+    },
+    "Harrow": {
+     "text": "A farm tool with spikes or discs that breaks up plowed soil."
+    },
+    "Soybean": {
+     "text": "A bean crop grown for oil, tofu, and animal feed."
+    },
+    "Alfalfa": {
+     "text": "A leafy plant grown as feed for cattle and horses."
+    },
+    "Wheat": {
+     "text": "A grain crop ground into flour for bread."
+    },
+    "Oats": {
+     "text": "A grain crop used for oatmeal and feed."
+    }
+   }
   },
   {
    "id": 1207,
@@ -205,7 +397,33 @@
       "Duckweed"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Shark": {
+     "text": "A large predatory fish with a skeleton made of cartilage."
+    },
+    "Whale": {
+     "text": "A giant sea mammal that breathes air through a blowhole."
+    },
+    "Coral": {
+     "text": "Rock-like reefs built by colonies of tiny sea animals."
+    },
+    "Tide": {
+     "text": "The regular rise and fall of the sea level."
+    },
+    "Frog": {
+     "text": "A smooth-skinned, long-legged amphibian that lives near fresh water."
+    },
+    "Lily pad": {
+     "text": "A large floating leaf of a water lily."
+    },
+    "Tadpole": {
+     "text": "A young frog that lives in water and has a tail."
+    },
+    "Duckweed": {
+     "text": "A tiny green plant that floats on pond surfaces."
+    }
+   }
   },
   {
    "id": 1208,
@@ -243,7 +461,45 @@
    "herrings": [
     "Boom",
     "Tack"
-   ]
+   ],
+   "defs": {
+    "Deck": {
+     "text": "A flat floor on a ship that you can walk on."
+    },
+    "Cabin": {
+     "text": "A passenger's private room on a ship."
+    },
+    "Buffet": {
+     "text": "A meal where guests serve themselves from a spread of dishes."
+    },
+    "Shore leave": {
+     "text": "Time off when passengers or crew may leave the ship at port."
+    },
+    "Regulator": {
+     "text": "The scuba piece that delivers air from the tank to the diver's mouth."
+    },
+    "Wetsuit": {
+     "text": "A snug rubber suit that keeps a diver warm."
+    },
+    "Air tank": {
+     "text": "The cylinder of compressed air a diver carries."
+    },
+    "Dive mask": {
+     "text": "A glass-fronted mask that lets a diver see underwater."
+    },
+    "Tack": {
+     "text": "To turn a sailboat's bow through the wind to change direction."
+    },
+    "Jibe": {
+     "text": "To turn a sailboat so its stern passes through the wind."
+    },
+    "Halyard": {
+     "text": "A rope used to raise or lower a sail."
+    },
+    "Boom": {
+     "text": "The pole along the bottom edge of a sail."
+    }
+   }
   },
   {
    "id": 1209,
@@ -277,7 +533,45 @@
       "Seaweed"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Saloon": {
+     "text": "A bar in an old Western town."
+    },
+    "Tumbleweed": {
+     "text": "A dry plant that breaks loose and rolls across the prairie."
+    },
+    "Stagecoach": {
+     "text": "A horse-drawn carriage that carried passengers and mail across the West."
+    },
+    "Lasso": {
+     "text": "A looped rope used to catch cattle."
+    },
+    "Astronaut": {
+     "text": "A person trained to travel and work in space."
+    },
+    "Galaxy": {
+     "text": "A huge system of stars, gas, and dust, like the Milky Way."
+    },
+    "Rocket": {
+     "text": "A vehicle that blasts into space by burning fuel."
+    },
+    "Alien": {
+     "text": "A creature from another planet."
+    },
+    "Mermaid": {
+     "text": "A legendary sea being with a human body and a fish tail."
+    },
+    "Submarine": {
+     "text": "A ship that can travel underwater."
+    },
+    "Shipwreck": {
+     "text": "The remains of a ship that sank or ran aground."
+    },
+    "Seaweed": {
+     "text": "Plant-like algae that grows in the sea."
+    }
+   }
   },
   {
    "id": 1210,
@@ -314,7 +608,45 @@
    ],
    "herrings": [
     "Ruler"
-   ]
+   ],
+   "defs": {
+    "Protractor": {
+     "text": "A half-circle tool for measuring angles."
+    },
+    "Ruler": {
+     "text": "A flat, straight strip marked in units for measuring and drawing lines."
+    },
+    "Calculator": {
+     "text": "A device that does arithmetic quickly."
+    },
+    "Graph paper": {
+     "text": "Paper printed with small squares for plotting and drawing."
+    },
+    "Beaker": {
+     "text": "A wide glass cup with a spout, used in labs."
+    },
+    "Test tube": {
+     "text": "A thin glass tube for holding small samples."
+    },
+    "Pipette": {
+     "text": "A thin tube for measuring and moving small amounts of liquid."
+    },
+    "Petri dish": {
+     "text": "A shallow, flat dish for growing cultures in a lab."
+    },
+    "Crayon": {
+     "text": "A stick of colored wax for drawing."
+    },
+    "Glue stick": {
+     "text": "A solid tube of paste for sticking paper."
+    },
+    "Clay": {
+     "text": "Soft, moldable earth that hardens when dried or fired."
+    },
+    "Stencil": {
+     "text": "A cut-out sheet used to paint or draw the same shape repeatedly."
+    }
+   }
   },
   {
    "id": 1211,
@@ -339,7 +671,33 @@
       "Fireplace"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Sandals": {
+     "text": "Open shoes held on by straps."
+    },
+    "Fireflies": {
+     "text": "Beetles that blink with light on warm evenings."
+    },
+    "Popsicle": {
+     "text": "A frozen fruit treat on a stick."
+    },
+    "Sprinkler": {
+     "text": "A device that sprays water over a lawn."
+    },
+    "Mittens": {
+     "text": "Warm hand coverings with one pocket for the fingers."
+    },
+    "Hot cocoa": {
+     "text": "A warm chocolate drink."
+    },
+    "Snowball": {
+     "text": "A lump of snow packed into a ball for throwing."
+    },
+    "Fireplace": {
+     "text": "An opening in a wall where a fire is burned for warmth."
+    }
+   }
   },
   {
    "id": 1212,
@@ -364,7 +722,33 @@
       "Pickles"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Candy cane": {
+     "text": "A hooked peppermint stick with red and white stripes."
+    },
+    "Cupcake": {
+     "text": "A small cake baked in a paper cup and often frosted."
+    },
+    "Honey": {
+     "text": "A sweet golden syrup made by bees."
+    },
+    "Lollipop": {
+     "text": "Hard candy on a stick."
+    },
+    "Pretzels": {
+     "text": "Twisted, crunchy baked snacks sprinkled with salt."
+    },
+    "Potato chips": {
+     "text": "Thin, fried potato slices, usually salted."
+    },
+    "Olives": {
+     "text": "Small, salty, briny fruits eaten as a snack."
+    },
+    "Pickles": {
+     "text": "Cucumbers preserved in salty, sour brine."
+    }
+   }
   },
   {
    "id": 1213,
@@ -408,7 +792,147 @@
      ]
     }
    ],
-   "note": "pan, wok, cup, lid / crab, urchin, clam, cod / rain, mist, wind, gale / ring, pin, stud, band"
+   "note": "pan, wok, cup, lid / crab, urchin, clam, cod / rain, mist, wind, gale / ring, pin, stud, band",
+   "defs": {
+    "Company": {
+     "text": "A group of people, or a business. Hides PAN.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Awoke": {
+     "text": "Stopped sleeping. Hides WOK.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Occupy": {
+     "text": "To fill or take up space. Hides CUP.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Solid": {
+     "text": "Firm and hard, not liquid or gas. Hides LID.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Scrabble": {
+     "text": "To scratch or scramble about. Hides CRAB.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Lurching": {
+     "text": "Staggering or swaying suddenly. Hides URCHIN.",
+     "mark": [
+      [
+       1,
+       7
+      ]
+     ]
+    },
+    "Exclaim": {
+     "text": "To cry out suddenly. (Hides CLAIM, not a sea creature.)"
+    },
+    "Encode": {
+     "text": "To turn a message into a secret code. Hides COD.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Strain": {
+     "text": "To push hard, or to separate liquid from solids. Hides RAIN.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Chemist": {
+     "text": "A scientist who studies substances, or a pharmacist. Hides MIST.",
+     "mark": [
+      [
+       3,
+       7
+      ]
+     ]
+    },
+    "Window": {
+     "text": "An opening in a wall that lets in light and air. Hides WIND.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Nightingale": {
+     "text": "A small brown bird known for its beautiful night song. Hides GALE.",
+     "mark": [
+      [
+       7,
+       11
+      ]
+     ]
+    },
+    "Spring": {
+     "text": "The season after winter, or a coil of metal. Hides RING.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Opinion": {
+     "text": "A personal belief or view. Hides PIN.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Student": {
+     "text": "A person who is learning at school. Hides STUD.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Abandon": {
+     "text": "To leave behind for good. Hides BAND.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1214,
@@ -455,7 +979,57 @@
    "herrings": [
     "Glacier",
     "Assam"
-   ]
+   ],
+   "defs": {
+    "Zion": {
+     "text": "A national park in southwestern Utah known for tall red canyon walls."
+    },
+    "Acadia": {
+     "text": "A national park on the coast of Maine."
+    },
+    "Arches": {
+     "text": "A national park in Utah famous for natural sandstone arches."
+    },
+    "Glacier": {
+     "text": "A national park in Montana on the Canadian border."
+    },
+    "Alberta": {
+     "text": "A western Canadian province whose capital is Edmonton."
+    },
+    "Manitoba": {
+     "text": "A Canadian province with Winnipeg as its capital."
+    },
+    "Ontario": {
+     "text": "Canada's most populous province, home to Toronto and Ottawa."
+    },
+    "Quebec": {
+     "text": "A mostly French-speaking Canadian province."
+    },
+    "Sonora": {
+     "text": "A Mexican state that borders Arizona."
+    },
+    "Jalisco": {
+     "text": "A Mexican state, home of Guadalajara and tequila."
+    },
+    "Yucatan": {
+     "text": "A Mexican state on a peninsula, known for Maya ruins."
+    },
+    "Chiapas": {
+     "text": "Mexico's southernmost state, bordering Guatemala."
+    },
+    "Kerala": {
+     "text": "A southwestern Indian state on the coast, known for backwaters."
+    },
+    "Goa": {
+     "text": "A small Indian state on the western coast, known for beaches."
+    },
+    "Punjab": {
+     "text": "A northwestern Indian state with fertile farmland."
+    },
+    "Assam": {
+     "text": "A northeastern Indian state known for its tea."
+    }
+   }
   },
   {
    "id": 1215,
@@ -490,7 +1064,117 @@
      ]
     }
    ],
-   "note": "tan, pink, rust, plum / ten, ten, one, one / hare, cow, rat, boar"
+   "note": "tan, pink, rust, plum / ten, ten, one, one / hare, cow, rat, boar",
+   "defs": {
+    "Tank": {
+     "text": "TAN + K. A large container for liquid or gas.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Pinky": {
+     "text": "PINK + Y. The smallest finger.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Rusty": {
+     "text": "RUST + Y. Covered in reddish-brown corrosion.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Plumb": {
+     "text": "PLUM + B. Exactly vertical, straight up and down.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Tent": {
+     "text": "TEN + T. A portable fabric shelter for camping.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tend": {
+     "text": "TEN + D. To care for or look after.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tone": {
+     "text": "T + ONE. The quality of a sound.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Lone": {
+     "text": "L + ONE. Single and by itself.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Harem": {
+     "text": "HARE + M. A household of wives in some past cultures.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Cowl": {
+     "text": "COW + L. A hood or loose, draped neckline.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Rate": {
+     "text": "RAT + E. A measure of speed or price.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Board": {
+     "text": "BOAR + D. A flat piece of wood.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1216,
@@ -537,7 +1221,57 @@
    "herrings": [
     "Rabbet",
     "Plane"
-   ]
+   ],
+   "defs": {
+    "Dovetail": {
+     "text": "A joint of interlocking wedge-shaped pins and tails."
+    },
+    "Mortise": {
+     "text": "A rectangular hole cut into wood to receive a tenon in a joint."
+    },
+    "Dado": {
+     "text": "A groove cut across the grain to hold the edge of another board."
+    },
+    "Rabbet": {
+     "text": "A step-shaped groove cut along the edge of a board."
+    },
+    "Walnut": {
+     "text": "A hardwood tree with dark wood and edible nuts."
+    },
+    "Mahogany": {
+     "text": "A reddish-brown hardwood used for fine furniture."
+    },
+    "Teak": {
+     "text": "An oily golden-brown hardwood that resists water."
+    },
+    "Cherry": {
+     "text": "A reddish hardwood that darkens as it ages."
+    },
+    "Shellac": {
+     "text": "A glossy finish made from a resin secreted by lac bugs."
+    },
+    "Varnish": {
+     "text": "A clear, hard coating that protects wood."
+    },
+    "Lacquer": {
+     "text": "A fast-drying, glossy finish sprayed or brushed onto wood."
+    },
+    "Stain": {
+     "text": "A coloring brushed on wood to change its shade."
+    },
+    "Lathe": {
+     "text": "A machine that spins wood to be shaped with a cutting tool."
+    },
+    "Plane": {
+     "text": "A hand tool that shaves thin layers off wood to smooth it."
+    },
+    "Drawknife": {
+     "text": "A blade with a handle at each end, pulled to shave wood."
+    },
+    "Spokeshave": {
+     "text": "A small hand plane for shaping curved wood like chair legs."
+    }
+   }
   },
   {
    "id": 1217,
@@ -572,7 +1306,45 @@
      ]
     }
    ],
-   "note": "friar, maid, bard, seller / shoe, jeans, hose, clothes / mints, caramel, candy, sweet"
+   "note": "friar, maid, bard, seller / shoe, jeans, hose, clothes / mints, caramel, candy, sweet",
+   "defs": {
+    "Fryer": {
+     "text": "Sounds like FRIAR. A member of a religious order of men."
+    },
+    "Made": {
+     "text": "Sounds like MAID. A household cleaner or servant."
+    },
+    "Barred": {
+     "text": "Sounds like BARD. A poet or storyteller of old."
+    },
+    "Cellar": {
+     "text": "Sounds like SELLER. A person who sells things."
+    },
+    "Shoo": {
+     "text": "Sounds like SHOE. To wave something away."
+    },
+    "Genes": {
+     "text": "Sounds like JEANS. Units of heredity inside living cells."
+    },
+    "Hoes": {
+     "text": "Sounds like HOSE. Garden tools for digging weeds."
+    },
+    "Close": {
+     "text": "Sounds like CLOTHES. To shut, or to be near."
+    },
+    "Mince": {
+     "text": "Sounds like MINTS. To chop into tiny pieces."
+    },
+    "Carmel": {
+     "text": "Sounds like CARAMEL. A seaside city in California."
+    },
+    "Kandy": {
+     "text": "Sounds like CANDY. A city in Sri Lanka."
+    },
+    "Suite": {
+     "text": "Sounds like SWEET. A set of connected rooms."
+    }
+   }
   },
   {
    "id": 1218,
@@ -606,7 +1378,45 @@
       "Boulevard"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Skyscraper": {
+     "text": "A very tall building with many floors."
+    },
+    "Townhouse": {
+     "text": "A multi-story home sharing walls with its neighbors."
+    },
+    "Loft": {
+     "text": "A large, open apartment, often in a converted factory."
+    },
+    "Penthouse": {
+     "text": "A fancy apartment on the top floor of a tall building."
+    },
+    "Subway": {
+     "text": "An underground electric railway in a city."
+    },
+    "Taxi": {
+     "text": "A car and driver hired for short trips."
+    },
+    "Bus stop": {
+     "text": "A marked place where buses pick up passengers."
+    },
+    "Bike lane": {
+     "text": "A part of the road reserved for bicycles."
+    },
+    "Plaza": {
+     "text": "An open public square in a city."
+    },
+    "Alley": {
+     "text": "A narrow passage behind or between buildings."
+    },
+    "Park": {
+     "text": "A public green space for rest and play."
+    },
+    "Boulevard": {
+     "text": "A wide street, often lined with trees."
+    }
+   }
   },
   {
    "id": 1219,
@@ -649,7 +1459,57 @@
       "Grab"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Toilet": {
+     "text": "As in toilet paper. A soft bathroom tissue."
+    },
+    "Tissue": {
+     "text": "As in tissue paper. Thin, soft paper for wrapping and wiping."
+    },
+    "Term": {
+     "text": "As in term paper. A long school essay."
+    },
+    "News": {
+     "text": "As in newspaper. Printed daily reports of events."
+    },
+    "License": {
+     "text": "As in license plate. The metal tag on a vehicle."
+    },
+    "Hot": {
+     "text": "As in hot plate. A small portable burner."
+    },
+    "Home": {
+     "text": "As in home plate. The base a baseball runner must reach to score."
+    },
+    "Dinner": {
+     "text": "As in dinner plate. The large dish a meal is served on."
+    },
+    "Dart": {
+     "text": "As in dartboard. A target for throwing small pointed darts."
+    },
+    "Cutting": {
+     "text": "As in cutting board. A surface for chopping food."
+    },
+    "Chalk": {
+     "text": "Completes CHALKBOARD. A soft white stick for writing on a board."
+    },
+    "Card": {
+     "text": "Completes CARDBOARD. A small rectangle of stiff paper."
+    },
+    "Sleeping": {
+     "text": "As in sleeping bag. A padded sack for camping."
+    },
+    "Tea": {
+     "text": "As in tea bag. A small pouch of leaves steeped in hot water."
+    },
+    "Punching": {
+     "text": "As in punching bag. A heavy bag hit for boxing practice."
+    },
+    "Grab": {
+     "text": "As in grab bag. A bag of surprise items to pick from."
+    }
+   }
   },
   {
    "id": 1220,
@@ -696,7 +1556,57 @@
    "herrings": [
     "Tin",
     "Silver"
-   ]
+   ],
+   "defs": {
+    "Best man": {
+     "text": "The groom's chief attendant at a wedding."
+    },
+    "Ring bearer": {
+     "text": "A child who carries the rings down the aisle."
+    },
+    "Flower girl": {
+     "text": "A young girl who scatters petals as the bride walks in."
+    },
+    "Bridesmaid": {
+     "text": "A woman who attends the bride at a wedding."
+    },
+    "Bouquet toss": {
+     "text": "A tradition where the bride throws her flowers to guests."
+    },
+    "First dance": {
+     "text": "The newlyweds' first dance together as a married couple."
+    },
+    "Toast": {
+     "text": "A short speech, with raised glasses, honoring the couple."
+    },
+    "Vows": {
+     "text": "The promises the couple make to each other."
+    },
+    "Paper": {
+     "text": "The traditional gift for a first wedding anniversary."
+    },
+    "Tin": {
+     "text": "The traditional gift for a tenth wedding anniversary."
+    },
+    "Crystal": {
+     "text": "The traditional gift for a fifteenth wedding anniversary."
+    },
+    "Silver": {
+     "text": "The traditional gift for a twenty-fifth wedding anniversary."
+    },
+    "Bali": {
+     "text": "A tropical Indonesian island popular for honeymoons."
+    },
+    "Maldives": {
+     "text": "An island nation in the Indian Ocean known for beach resorts."
+    },
+    "Tahiti": {
+     "text": "The largest island of French Polynesia, in the South Pacific."
+    },
+    "Fiji": {
+     "text": "A South Pacific island nation of over 300 islands."
+    }
+   }
   },
   {
    "id": 1221,
@@ -740,7 +1650,57 @@
      ]
     }
    ],
-   "note": "Nepal, Oman, Yemen, China / Rome, Oslo, Paris, Seoul / reel, hora, tap, swing / iron, lead, silver, tin"
+   "note": "Nepal, Oman, Yemen, China / Rome, Oslo, Paris, Seoul / reel, hora, tap, swing / iron, lead, silver, tin",
+   "defs": {
+    "Panel": {
+     "text": "Anagram of NEPAL. A flat section of a wall or door."
+    },
+    "Moan": {
+     "text": "Anagram of OMAN, a country on the Arabian Peninsula."
+    },
+    "Enemy": {
+     "text": "Anagram of YEMEN, a country on the Arabian Peninsula."
+    },
+    "Chain": {
+     "text": "Anagram of CHINA. Linked metal rings."
+    },
+    "More": {
+     "text": "Anagram of ROME. A greater amount."
+    },
+    "Solo": {
+     "text": "Anagram of OSLO. Done alone, as in a single musician's piece."
+    },
+    "Pairs": {
+     "text": "Anagram of PARIS. Sets of two."
+    },
+    "Louse": {
+     "text": "Anagram of SEOUL. A tiny biting insect that lives on skin."
+    },
+    "Leer": {
+     "text": "Anagram of REEL. To look at with a sly or unpleasant grin."
+    },
+    "Hoar": {
+     "text": "Anagram of HORA. Gray-white, like frost."
+    },
+    "Pat": {
+     "text": "Anagram of TAP. To touch lightly with a flat hand."
+    },
+    "Wings": {
+     "text": "Anagram of SWING. Parts of a bird or plane used for flight."
+    },
+    "Noir": {
+     "text": "Anagram of IRON. A dark, moody style of crime film, in French meaning \"black\"."
+    },
+    "Deal": {
+     "text": "Anagram of LEAD. An agreement, or to hand out cards."
+    },
+    "Livers": {
+     "text": "Anagram of SILVER. Organs that clean the blood."
+    },
+    "Nit": {
+     "text": "Anagram of TIN. The egg of a louse."
+    }
+   }
   },
   {
    "id": 1222,
@@ -778,7 +1738,45 @@
    "herrings": [
     "Kaiser",
     "Turkey"
-   ]
+   ],
+   "defs": {
+    "Rye": {
+     "text": "A dense, dark bread made with rye flour."
+    },
+    "Kaiser": {
+     "text": "A round, crusty roll with a pinwheel pattern on top."
+    },
+    "Sub roll": {
+     "text": "A long roll used for submarine sandwiches."
+    },
+    "Croissant": {
+     "text": "A flaky, crescent-shaped buttery pastry."
+    },
+    "Pastrami": {
+     "text": "Seasoned, smoked beef, sliced thin."
+    },
+    "Turkey": {
+     "text": "Sliced roasted bird meat used in sandwiches."
+    },
+    "Salami": {
+     "text": "A cured, spiced sausage sliced for sandwiches."
+    },
+    "Roast beef": {
+     "text": "Thin slices of oven-cooked beef."
+    },
+    "Mayo": {
+     "text": "A creamy spread of oil and egg, short for mayonnaise."
+    },
+    "Mustard": {
+     "text": "A tangy yellow or brown paste made from seeds."
+    },
+    "Relish": {
+     "text": "A chopped, pickled topping for hot dogs."
+    },
+    "Aioli": {
+     "text": "A garlic-flavored sauce, similar to mayonnaise."
+    }
+   }
   },
   {
    "id": 1223,
@@ -830,7 +1828,69 @@
       "Taboon"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Naan": {
+     "text": "A soft, puffy Indian flatbread baked in a clay oven."
+    },
+    "Roti": {
+     "text": "A simple, round, unleavened Indian flatbread."
+    },
+    "Paratha": {
+     "text": "A flaky, layered Indian flatbread cooked with ghee."
+    },
+    "Puri": {
+     "text": "A small, puffy, deep-fried Indian bread."
+    },
+    "Tortilla": {
+     "text": "A thin, round flatbread, made of corn or wheat in Mexico."
+    },
+    "Concha": {
+     "text": "A sweet Mexican bread with a seashell-patterned sugar topping."
+    },
+    "Bolillo": {
+     "text": "A crusty white roll used for tortas in Mexico."
+    },
+    "Telera": {
+     "text": "A soft, flat Mexican roll used for sandwiches."
+    },
+    "Fougasse": {
+     "text": "A French flatbread slashed in a leaf pattern."
+    },
+    "Boule": {
+     "text": "A round loaf of French bread."
+    },
+    "Pain de mie": {
+     "text": "A soft, square French sandwich loaf."
+    },
+    "Ficelle": {
+     "text": "A very thin French baguette."
+    },
+    "Pumpernickel": {
+     "text": "A dense, dark German rye bread."
+    },
+    "Pretzel": {
+     "text": "A German knot of baked dough with a salty crust."
+    },
+    "Stollen": {
+     "text": "A German fruit bread, traditional at Christmas."
+    },
+    "Brotchen": {
+     "text": "A small German bread roll."
+    },
+    "Pita": {
+     "text": "A round Middle Eastern flatbread that puffs into a pocket."
+    },
+    "Lavash": {
+     "text": "A very thin, soft flatbread from the Middle East and Caucasus."
+    },
+    "Manakish": {
+     "text": "A Middle Eastern flatbread topped with herbs, cheese, or meat."
+    },
+    "Taboon": {
+     "text": "A Middle Eastern flatbread baked in a clay oven of the same name."
+    }
+   }
   },
   {
    "id": 1224,
@@ -877,7 +1937,57 @@
    "herrings": [
     "Bond",
     "Premium"
-   ]
+   ],
+   "defs": {
+    "Dividend": {
+     "text": "A share of a company's profits paid to its stockholders."
+    },
+    "Equity": {
+     "text": "Ownership value in a company, such as shares of stock."
+    },
+    "Futures": {
+     "text": "Contracts to buy or sell something at a set price on a later date."
+    },
+    "Bond": {
+     "text": "A loan to a government or company that pays interest."
+    },
+    "Deduction": {
+     "text": "An amount subtracted from taxable income."
+    },
+    "Audit": {
+     "text": "An official check of someone's tax records."
+    },
+    "Withholding": {
+     "text": "Tax taken out of each paycheck before you receive it."
+    },
+    "Exemption": {
+     "text": "An amount of income that isn't taxed."
+    },
+    "Doubloon": {
+     "text": "An old Spanish gold coin."
+    },
+    "Farthing": {
+     "text": "A small old British coin worth a quarter of a penny."
+    },
+    "Ducat": {
+     "text": "A gold coin once used in Venice and other parts of Europe."
+    },
+    "Groat": {
+     "text": "An old English silver coin worth four pennies."
+    },
+    "Premium": {
+     "text": "The regular payment you make to keep an insurance policy."
+    },
+    "Deductible": {
+     "text": "The amount you pay yourself before insurance starts covering costs."
+    },
+    "Claim": {
+     "text": "A request to an insurer to pay for a loss."
+    },
+    "Policy": {
+     "text": "The written insurance contract between you and your insurer."
+    }
+   }
   },
   {
    "id": 1225,
@@ -914,7 +2024,45 @@
    ],
    "herrings": [
     "Bonny"
-   ]
+   ],
+   "defs": {
+    "Blackbeard": {
+     "text": "A famous English pirate, Edward Teach, of the early 1700s."
+    },
+    "Kidd": {
+     "text": "William Kidd, a Scottish sea captain hanged for piracy in 1701."
+    },
+    "Morgan": {
+     "text": "Henry Morgan, a Welsh privateer who raided the Spanish Caribbean."
+    },
+    "Bonny": {
+     "text": "Anne Bonny, an Irish pirate of the early 1700s."
+    },
+    "Doubloons": {
+     "text": "Old Spanish gold coins."
+    },
+    "Booty": {
+     "text": "Treasure and goods taken by pirates."
+    },
+    "Bullion": {
+     "text": "Gold or silver in bars rather than coins."
+    },
+    "Jewels": {
+     "text": "Precious stones and fine jewelry."
+    },
+    "Ahoy": {
+     "text": "A sailor's call to greet a ship or get attention."
+    },
+    "Avast": {
+     "text": "A sailor's order to stop or hold on."
+    },
+    "Matey": {
+     "text": "A friendly pirate-style term for a pal."
+    },
+    "Scallywag": {
+     "text": "A mischievous rascal."
+    }
+   }
   },
   {
    "id": 1226,
@@ -958,7 +2106,153 @@
      ]
     }
    ],
-   "note": "red, tan, lime, plum / clam, seal, cod, ray / tag, snap, risk, pool / hut, inn, fort, mall"
+   "note": "red, tan, lime, plum / clam, seal, cod, ray / tag, snap, risk, pool / hut, inn, fort, mall",
+   "defs": {
+    "Redact": {
+     "text": "To blackout or remove parts of a text. Starts with RED.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tangent": {
+     "text": "A side topic that strays from the point. Starts with TAN.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Limerick": {
+     "text": "A funny five-line poem. Starts with LIME.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Plumber": {
+     "text": "A person who fixes pipes. Starts with PLUM.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Clamber": {
+     "text": "To climb awkwardly using hands and feet. Starts with CLAM.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Sealant": {
+     "text": "A material that fills gaps to stop leaks. Starts with SEAL.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Codeine": {
+     "text": "A pain-relieving medicine. Starts with COD.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Rayon": {
+     "text": "A soft fabric made from plant fibers. Starts with RAY.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Tagline": {
+     "text": "A catchy slogan. Starts with TAG.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Snapshot": {
+     "text": "A quick, casual photo. Starts with SNAP.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Riskier": {
+     "text": "More dangerous. Starts with RISK.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Pooling": {
+     "text": "Gathering together in one place. Starts with POOL.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Hutch": {
+     "text": "A cage for a rabbit, or a cabinet. Starts with HUT.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Innate": {
+     "text": "Natural and inborn. Starts with INN.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Forte": {
+     "text": "Something a person does best. Starts with FORT.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Mallard": {
+     "text": "A common wild duck. Starts with MALL.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1227,
@@ -1006,7 +2300,57 @@
     "Emperor",
     "Macaroni",
     "Barn"
-   ]
+   ],
+   "defs": {
+    "Macaw": {
+     "text": "A large, colorful, long-tailed parrot."
+    },
+    "Cockatoo": {
+     "text": "A parrot with a crest of feathers on its head."
+    },
+    "Budgie": {
+     "text": "A small parrot, also called a parakeet, kept as a pet."
+    },
+    "Kea": {
+     "text": "An alpine parrot from New Zealand, known for its curiosity."
+    },
+    "Barn": {
+     "text": "A pale owl with a heart-shaped face, as in barn owl."
+    },
+    "Snowy": {
+     "text": "A large white owl of the Arctic tundra."
+    },
+    "Tawny": {
+     "text": "A brown owl common in woodlands, known for its hoot."
+    },
+    "Screech": {
+     "text": "A small owl named for its eerie, trembling call."
+    },
+    "Pintail": {
+     "text": "A slim duck with a long, pointed tail."
+    },
+    "Eider": {
+     "text": "A large sea duck prized for its soft down."
+    },
+    "Wigeon": {
+     "text": "A medium duck with a rounded head and short bill."
+    },
+    "Canvasback": {
+     "text": "A large North American diving duck with a sloping profile."
+    },
+    "Emperor": {
+     "text": "The largest penguin species, standing about four feet tall."
+    },
+    "Gentoo": {
+     "text": "A penguin with a white patch above each eye and an orange beak."
+    },
+    "Adelie": {
+     "text": "A small black-and-white penguin of the Antarctic coast."
+    },
+    "Macaroni": {
+     "text": "A crested penguin with yellow head plumes. Not the pasta."
+    }
+   }
   },
   {
    "id": 1228,
@@ -1058,7 +2402,69 @@
       "Dimetrodon"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Allosaurus": {
+     "text": "A large meat-eating dinosaur of the Late Jurassic."
+    },
+    "Velociraptor": {
+     "text": "A small, feathered, meat-eating dinosaur with a sickle claw."
+    },
+    "Spinosaurus": {
+     "text": "A huge meat-eating dinosaur with a sail on its back."
+    },
+    "Carnotaurus": {
+     "text": "A meat-eating dinosaur with two small horns above its eyes."
+    },
+    "Diplodocus": {
+     "text": "A very long dinosaur with a whip-like tail and long neck."
+    },
+    "Apatosaurus": {
+     "text": "A heavy, long-necked plant-eating dinosaur."
+    },
+    "Brontosaurus": {
+     "text": "A massive long-necked plant-eating dinosaur of the Jurassic."
+    },
+    "Supersaurus": {
+     "text": "One of the longest dinosaurs, with a very long neck and tail."
+    },
+    "Ankylosaurus": {
+     "text": "A heavily armored dinosaur with a bony tail club."
+    },
+    "Stegosaurus": {
+     "text": "A dinosaur with large back plates and tail spikes."
+    },
+    "Nodosaurus": {
+     "text": "An armored, plant-eating dinosaur without a tail club."
+    },
+    "Kentrosaurus": {
+     "text": "A small stegosaur with spikes along its back and tail."
+    },
+    "Triceratops": {
+     "text": "A plant-eating dinosaur with three horns and a bony frill."
+    },
+    "Torosaurus": {
+     "text": "A horned dinosaur with a very large frill."
+    },
+    "Centrosaurus": {
+     "text": "A horned dinosaur with a large nose horn."
+    },
+    "Chasmosaurus": {
+     "text": "A horned dinosaur with a wide, frilled head."
+    },
+    "Pterodactyl": {
+     "text": "A flying reptile of the dinosaur age, but not a dinosaur."
+    },
+    "Plesiosaur": {
+     "text": "A long-necked marine reptile, not a dinosaur."
+    },
+    "Mosasaur": {
+     "text": "A giant sea reptile of the Cretaceous, not a dinosaur."
+    },
+    "Dimetrodon": {
+     "text": "A sail-backed reptile that lived before the dinosaurs."
+    }
+   }
   },
   {
    "id": 1229,
@@ -1105,7 +2511,57 @@
    "herrings": [
     "Florentine",
     "Ruby"
-   ]
+   ],
+   "defs": {
+    "Taffy": {
+     "text": "A chewy candy pulled until smooth."
+    },
+    "Fudge": {
+     "text": "A soft, rich chocolate candy."
+    },
+    "Nougat": {
+     "text": "A chewy candy made with nuts and honey."
+    },
+    "Brittle": {
+     "text": "A hard, crunchy candy with broken nuts."
+    },
+    "Florentine": {
+     "text": "A thin, lacy cookie of nuts and candied fruit, often coated with chocolate."
+    },
+    "Linzer": {
+     "text": "A jam-filled sandwich cookie with a cut-out top."
+    },
+    "Rugelach": {
+     "text": "A rolled pastry cookie with a sweet filling."
+    },
+    "Pizzelle": {
+     "text": "A thin, crisp Italian waffle cookie."
+    },
+    "Sundae": {
+     "text": "Ice cream topped with syrup and sprinkles or fruit."
+    },
+    "Float": {
+     "text": "A soda with a scoop of ice cream in it."
+    },
+    "Banana split": {
+     "text": "A sundae made with a split banana and three scoops of ice cream."
+    },
+    "Cone": {
+     "text": "A crisp, edible holder for ice cream."
+    },
+    "Milk": {
+     "text": "A sweet, creamy chocolate made with milk solids."
+    },
+    "Dark": {
+     "text": "A bittersweet chocolate with a high cocoa content."
+    },
+    "White": {
+     "text": "A sweet, ivory chocolate made without cocoa solids."
+    },
+    "Ruby": {
+     "text": "A pink chocolate made from specially treated ruby cocoa beans."
+    }
+   }
   },
   {
    "id": 1230,
@@ -1139,7 +2595,45 @@
       "Rouge"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Pirate": {
+     "text": "A costume of a sea robber, with an eye patch and hat."
+    },
+    "Witch": {
+     "text": "A costume of a spell-casting figure with a pointed hat."
+    },
+    "Ghost": {
+     "text": "A costume of a spooky spirit, often a sheet with eye holes."
+    },
+    "Robot": {
+     "text": "A costume of a machine person, often silver boxes."
+    },
+    "Tiara": {
+     "text": "A small jeweled crown worn on the head."
+    },
+    "Wand": {
+     "text": "A thin magic stick."
+    },
+    "Cape": {
+     "text": "A cloak that hangs from the shoulders."
+    },
+    "Mask": {
+     "text": "A covering worn over the face."
+    },
+    "Glitter": {
+     "text": "Tiny shiny flakes sprinkled on skin or crafts."
+    },
+    "Face paint": {
+     "text": "Washable colored paint for decorating the face."
+    },
+    "Lipstick": {
+     "text": "A stick of color for the lips."
+    },
+    "Rouge": {
+     "text": "A reddish makeup put on the cheeks."
+    }
+   }
   },
   {
    "id": 1231,
@@ -1183,7 +2677,57 @@
      ]
     }
    ],
-   "note": "Greece, Chile, Wales, Czech / Rome, Leeds, Seoul, Peking / Seine, Po, Rhone, Tyne / Skye, Wight, Rhodes, Kos"
+   "note": "Greece, Chile, Wales, Czech / Rome, Leeds, Seoul, Peking / Seine, Po, Rhone, Tyne / Skye, Wight, Rhodes, Kos",
+   "defs": {
+    "Grease": {
+     "text": "Sounds like GREECE. A thick, oily substance."
+    },
+    "Chilly": {
+     "text": "Sounds like CHILE. Rather cold."
+    },
+    "Wails": {
+     "text": "Sounds like WALES. Long, high cries."
+    },
+    "Check": {
+     "text": "Sounds like CZECH. A mark of approval, or a bank payment."
+    },
+    "Roam": {
+     "text": "Sounds like ROME. To wander freely."
+    },
+    "Leads": {
+     "text": "Sounds like LEEDS. Guides; goes in front."
+    },
+    "Soul": {
+     "text": "Sounds like SEOUL. The spirit of a person."
+    },
+    "Peeking": {
+     "text": "Sounds like PEKING. Looking quickly or secretly."
+    },
+    "Sane": {
+     "text": "Sounds like SEINE. Mentally healthy and reasonable."
+    },
+    "Poe": {
+     "text": "Sounds like PO. The American author of \"The Raven\"."
+    },
+    "Roan": {
+     "text": "Sounds like RHONE. A horse with a mixed-color coat."
+    },
+    "Tine": {
+     "text": "Sounds like TYNE. A prong on a fork."
+    },
+    "Sky": {
+     "text": "Sounds like SKYE. The space above the Earth."
+    },
+    "White": {
+     "text": "Sounds like WIGHT. The color of snow."
+    },
+    "Roads": {
+     "text": "Sounds like RHODES. Paved routes for vehicles."
+    },
+    "Cos": {
+     "text": "Sounds like KOS. Short for because, or a type of lettuce."
+    }
+   }
   },
   {
    "id": 1232,
@@ -1229,7 +2773,57 @@
    ],
    "herrings": [
     "Gondola"
-   ]
+   ],
+   "defs": {
+    "Subway": {
+     "text": "An underground train system in a city."
+    },
+    "Tram": {
+     "text": "A rail vehicle that runs along city streets."
+    },
+    "Ferry": {
+     "text": "A boat that carries people and cars across water."
+    },
+    "Light rail": {
+     "text": "A city train system lighter than a subway."
+    },
+    "Moped": {
+     "text": "A small motorbike with pedals and a small engine."
+    },
+    "Scooter": {
+     "text": "A light two-wheeled vehicle you stand on or sit on."
+    },
+    "Dirt bike": {
+     "text": "A motorcycle built for rough off-road trails."
+    },
+    "Tandem": {
+     "text": "A bicycle built for two riders, one behind the other."
+    },
+    "Camel": {
+     "text": "A desert animal with humps, ridden for travel."
+    },
+    "Elephant": {
+     "text": "A giant animal ridden in parts of Asia."
+    },
+    "Donkey": {
+     "text": "A small, sturdy animal used to carry riders and loads."
+    },
+    "Mule": {
+     "text": "A strong animal bred from a donkey and a horse."
+    },
+    "Kayak": {
+     "text": "A narrow boat paddled by one person sitting inside."
+    },
+    "Gondola": {
+     "text": "A flat-bottomed boat used on the canals of Venice."
+    },
+    "Pontoon": {
+     "text": "A flat boat on floats, popular on lakes."
+    },
+    "Jet ski": {
+     "text": "A small motorized watercraft that you ride like a scooter."
+    }
+   }
   },
   {
    "id": 1233,
@@ -1276,7 +2870,57 @@
    "herrings": [
     "Scarf",
     "Echo"
-   ]
+   ],
+   "defs": {
+    "Wolf": {
+     "text": "To eat food very fast and greedily."
+    },
+    "Hog": {
+     "text": "To take more than a fair share, greedily."
+    },
+    "Gobble": {
+     "text": "To eat quickly and noisily."
+    },
+    "Scarf": {
+     "text": "To eat something up very quickly."
+    },
+    "Ape": {
+     "text": "To copy someone's behavior."
+    },
+    "Parrot": {
+     "text": "To repeat what someone says without thinking."
+    },
+    "Mimic": {
+     "text": "To copy someone's voice or actions."
+    },
+    "Echo": {
+     "text": "To repeat or copy, like a sound that bounces back."
+    },
+    "Fox": {
+     "text": "To trick or confuse someone."
+    },
+    "Gull": {
+     "text": "To fool someone into believing something false."
+    },
+    "Con": {
+     "text": "To swindle or trick someone."
+    },
+    "Dupe": {
+     "text": "To trick someone into being fooled."
+    },
+    "Dart": {
+     "text": "To move suddenly and fast."
+    },
+    "Hare": {
+     "text": "To run or go very fast."
+    },
+    "Scurry": {
+     "text": "To hurry with short, quick steps."
+    },
+    "Zip": {
+     "text": "To move very quickly."
+    }
+   }
   },
   {
    "id": 1234,
@@ -1323,7 +2967,57 @@
    "herrings": [
     "Tea",
     "Damask"
-   ]
+   ],
+   "defs": {
+    "Floribunda": {
+     "text": "A type of rose that grows many flowers in clusters."
+    },
+    "Tea": {
+     "text": "A type of rose with a scent like fresh tea leaves."
+    },
+    "Climbing": {
+     "text": "A type of rose with long canes that grow up walls and fences."
+    },
+    "Damask": {
+     "text": "An old, fragrant type of rose used for perfume."
+    },
+    "Pothos": {
+     "text": "A trailing houseplant with heart-shaped leaves, easy to grow."
+    },
+    "Monstera": {
+     "text": "A houseplant with large, split leaves."
+    },
+    "Snake plant": {
+     "text": "A tough houseplant with tall, stiff, striped leaves."
+    },
+    "Peace lily": {
+     "text": "A houseplant with dark leaves and white, hood-like flowers."
+    },
+    "Dandelion": {
+     "text": "A common yellow-flowered lawn weed with a fluffy seed head."
+    },
+    "Thistle": {
+     "text": "A prickly weed with purple flowers."
+    },
+    "Crabgrass": {
+     "text": "A coarse, spreading weed that takes over lawns."
+    },
+    "Chickweed": {
+     "text": "A low, spreading weed with tiny white flowers."
+    },
+    "Morel": {
+     "text": "A mushroom with a honeycomb-patterned cap."
+    },
+    "Chanterelle": {
+     "text": "A golden, trumpet-shaped wild mushroom."
+    },
+    "Porcini": {
+     "text": "A thick-stemmed mushroom with a brown cap, prized in cooking."
+    },
+    "Shiitake": {
+     "text": "A mushroom with a brown cap, popular in Asian cooking."
+    }
+   }
   },
   {
    "id": 1235,
@@ -1360,7 +3054,45 @@
    ],
    "herrings": [
     "Bikini"
-   ]
+   ],
+   "defs": {
+    "Leggings": {
+     "text": "Stretchy, close-fitting pants."
+    },
+    "Tank top": {
+     "text": "A sleeveless shirt."
+    },
+    "Sports bra": {
+     "text": "A supportive top worn under or instead of a shirt for exercise."
+    },
+    "Hoodie": {
+     "text": "A sweatshirt with a hood."
+    },
+    "Bikini": {
+     "text": "A two-piece swimsuit."
+    },
+    "Trunks": {
+     "text": "Short swim shorts."
+    },
+    "Rash guard": {
+     "text": "A snug swim shirt that protects skin from the sun and rubbing."
+    },
+    "One-piece": {
+     "text": "A swimsuit that covers the torso in a single piece."
+    },
+    "Nightgown": {
+     "text": "A loose dress worn to bed."
+    },
+    "Onesie": {
+     "text": "A one-piece pajama suit, or a baby's snap-bottom shirt."
+    },
+    "Nightshirt": {
+     "text": "A long, loose shirt worn to bed."
+    },
+    "Slippers": {
+     "text": "Soft, light shoes worn indoors."
+    }
+   }
   },
   {
    "id": 1236,
@@ -1415,7 +3147,69 @@
    ],
    "herrings": [
     "Java"
-   ]
+   ],
+   "defs": {
+    "Corfu": {
+     "text": "A Greek island in the Ionian Sea."
+    },
+    "Kos": {
+     "text": "A Greek island in the Dodecanese, near Turkey."
+    },
+    "Lesbos": {
+     "text": "A large Greek island in the northeastern Aegean Sea."
+    },
+    "Naxos": {
+     "text": "The largest island of the Greek Cyclades."
+    },
+    "Capri": {
+     "text": "An Italian island in the Bay of Naples."
+    },
+    "Elba": {
+     "text": "An Italian island where Napoleon was once exiled."
+    },
+    "Ischia": {
+     "text": "A volcanic Italian island in the Bay of Naples."
+    },
+    "Sardinia": {
+     "text": "A large Italian island in the Mediterranean."
+    },
+    "Ibiza": {
+     "text": "A Spanish island in the Balearics."
+    },
+    "Menorca": {
+     "text": "A Spanish island in the Balearics, quieter than its neighbors."
+    },
+    "Tenerife": {
+     "text": "The largest of Spain's Canary Islands."
+    },
+    "Lanzarote": {
+     "text": "A volcanic Spanish island in the Canary Islands."
+    },
+    "Honshu": {
+     "text": "The largest and most populous island of Japan."
+    },
+    "Kyushu": {
+     "text": "A large island in southwestern Japan."
+    },
+    "Hokkaido": {
+     "text": "Japan's northernmost main island."
+    },
+    "Okinawa": {
+     "text": "A Japanese island chain in the East China Sea."
+    },
+    "Java": {
+     "text": "The most populous island of Indonesia."
+    },
+    "Sumatra": {
+     "text": "A large Indonesian island west of Java."
+    },
+    "Lombok": {
+     "text": "An Indonesian island east of Bali."
+    },
+    "Sulawesi": {
+     "text": "A large, K-shaped Indonesian island."
+    }
+   }
   },
   {
    "id": 1237,
@@ -1459,7 +3253,153 @@
      ]
     }
    ],
-   "note": "bud, mate, bro, pal / chief, exec, boss, master / cash, bread, coin, buck / spar, war, bout, fray"
+   "note": "bud, mate, bro, pal / chief, exec, boss, master / cash, bread, coin, buck / spar, war, bout, fray",
+   "defs": {
+    "Budget": {
+     "text": "A plan for spending money. Hides BUD.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Material": {
+     "text": "Cloth, or what something is made of. Hides MATE.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Broccoli": {
+     "text": "A green vegetable shaped like tiny trees. Hides BRO.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Impala": {
+     "text": "A graceful African antelope. Hides PAL.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Mischief": {
+     "text": "Playful troublemaking. Hides CHIEF.",
+     "mark": [
+      [
+       3,
+       8
+      ]
+     ]
+    },
+    "Execute": {
+     "text": "To carry out a plan. Hides EXEC.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Embossed": {
+     "text": "Marked with a raised design. Hides BOSS.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Mastery": {
+     "text": "Great skill in something. Hides MASTER.",
+     "mark": [
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    "Cashew": {
+     "text": "A curved, buttery nut. Hides CASH.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Breadth": {
+     "text": "The width of something. Hides BREAD.",
+     "mark": [
+      [
+       0,
+       5
+      ]
+     ]
+    },
+    "Coincide": {
+     "text": "To happen at the same time. Hides COIN.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Bucket": {
+     "text": "A round container with a handle. Hides BUCK.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Sparrow": {
+     "text": "A small brown songbird. Hides SPAR.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Swarm": {
+     "text": "A large group of insects moving together. Hides WAR.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "About": {
+     "text": "Roughly or concerning. Hides BOUT.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Defray": {
+     "text": "To pay the costs of something. Hides FRAY.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1238,
@@ -1506,7 +3446,57 @@
    "herrings": [
     "Turn",
     "Staff"
-   ]
+   ],
+   "defs": {
+    "Sonata": {
+     "text": "A piece of music, usually for one or two instruments, in several parts."
+    },
+    "Fugue": {
+     "text": "A piece where voices enter one after another repeating the same theme."
+    },
+    "Rondo": {
+     "text": "A piece in which the main theme keeps returning."
+    },
+    "Suite": {
+     "text": "A set of short musical pieces played in sequence."
+    },
+    "Trill": {
+     "text": "A rapid back-and-forth between two neighboring notes."
+    },
+    "Mordent": {
+     "text": "A quick ornament that flicks to a neighboring note and back."
+    },
+    "Turn": {
+     "text": "An ornament that circles around a main note."
+    },
+    "Grace note": {
+     "text": "A tiny extra note played quickly before a main note."
+    },
+    "Syncopation": {
+     "text": "Stressing the weak beats so the rhythm feels off the beat."
+    },
+    "Triplet": {
+     "text": "Three notes played in the time of two."
+    },
+    "Rubato": {
+     "text": "Speeding up and slowing down the tempo for expression."
+    },
+    "Downbeat": {
+     "text": "The first, strongest beat of a measure."
+    },
+    "Staff": {
+     "text": "The set of five lines on which notes are written."
+    },
+    "Fermata": {
+     "text": "A symbol telling a player to hold a note longer."
+    },
+    "Segno": {
+     "text": "A sign in sheet music marking a place to jump back to."
+    },
+    "Ledger line": {
+     "text": "A short extra line for notes above or below the staff."
+    }
+   }
   },
   {
    "id": 1239,
@@ -1549,7 +3539,57 @@
       "Barre"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Releve": {
+     "text": "A ballet step of rising up onto the toes or balls of the feet."
+    },
+    "Fouette": {
+     "text": "A ballet turn where the dancer whips one leg around."
+    },
+    "Glissade": {
+     "text": "A gliding ballet step that travels sideways."
+    },
+    "Entrechat": {
+     "text": "A leap in which the dancer crosses the feet in the air."
+    },
+    "Giselle": {
+     "text": "A romantic ballet about a peasant girl who dies of a broken heart."
+    },
+    "Coppelia": {
+     "text": "A comic ballet about a lifelike doll that a young man falls for."
+    },
+    "Swan Lake": {
+     "text": "Tchaikovsky's ballet about a princess turned into a swan."
+    },
+    "Nutcracker": {
+     "text": "Tchaikovsky's holiday ballet about a toy soldier and a girl named Clara."
+    },
+    "Odette": {
+     "text": "The swan queen in Swan Lake."
+    },
+    "Clara": {
+     "text": "The young girl in The Nutcracker."
+    },
+    "Albrecht": {
+     "text": "The nobleman who loves the title heroine in Giselle."
+    },
+    "Siegfried": {
+     "text": "The prince in Swan Lake."
+    },
+    "Tutu": {
+     "text": "A short, stiff, frilly ballet skirt."
+    },
+    "Pointe shoe": {
+     "text": "A ballet shoe with a stiff toe for dancing on tiptoe."
+    },
+    "Leotard": {
+     "text": "A snug one-piece garment worn for dance."
+    },
+    "Barre": {
+     "text": "The rail dancers hold for support during warm-ups."
+    }
+   }
   },
   {
    "id": 1240,
@@ -1583,7 +3623,45 @@
       "Date"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Marmalade": {
+     "text": "A jam made with citrus fruit, usually oranges."
+    },
+    "Preserves": {
+     "text": "Fruit cooked with sugar into a thick spread with chunks."
+    },
+    "Jelly": {
+     "text": "A smooth spread made from fruit juice and sugar."
+    },
+    "Compote": {
+     "text": "Fruit stewed in syrup, served as a sweet topping."
+    },
+    "Butter": {
+     "text": "A creamy spread churned from milk or cream."
+    },
+    "Cream cheese": {
+     "text": "A soft, mild, spreadable cheese."
+    },
+    "Ghee": {
+     "text": "Clarified butter used in Indian cooking."
+    },
+    "Margarine": {
+     "text": "A butter substitute made from vegetable oils."
+    },
+    "Maple": {
+     "text": "A sweet syrup boiled down from the sap of maple trees."
+    },
+    "Agave": {
+     "text": "A sweet syrup made from a desert plant."
+    },
+    "Corn": {
+     "text": "A thick, sweet syrup made from cornstarch."
+    },
+    "Date": {
+     "text": "A sweet syrup made from a dried palm fruit."
+    }
+   }
   },
   {
    "id": 1241,
@@ -1629,7 +3707,57 @@
    ],
    "herrings": [
     "Gunpowder"
-   ]
+   ],
+   "defs": {
+    "Sencha": {
+     "text": "The most common green tea in Japan."
+    },
+    "Gyokuro": {
+     "text": "A shaded, premium Japanese green tea."
+    },
+    "Gunpowder": {
+     "text": "A Chinese green tea rolled into small pellets."
+    },
+    "Longjing": {
+     "text": "A famous Chinese green tea, also called Dragon Well."
+    },
+    "Keemun": {
+     "text": "A smooth Chinese black tea."
+    },
+    "Lapsang": {
+     "text": "A smoky black tea from China."
+    },
+    "Yunnan": {
+     "text": "A rich black tea from southwestern China."
+    },
+    "Nilgiri": {
+     "text": "A black tea from the hills of southern India."
+    },
+    "Hibiscus": {
+     "text": "A flower that makes a tart, red tea."
+    },
+    "Peppermint": {
+     "text": "A minty herb brewed as a cool tea."
+    },
+    "Lemon balm": {
+     "text": "A lemony herb brewed as a calming tea."
+    },
+    "Rooibos": {
+     "text": "A caffeine-free red tea from South Africa."
+    },
+    "Kettle": {
+     "text": "A pot with a spout for boiling water."
+    },
+    "Infuser": {
+     "text": "A small mesh holder that steeps loose tea leaves."
+    },
+    "Tea cozy": {
+     "text": "A padded cover that keeps a teapot warm."
+    },
+    "Strainer": {
+     "text": "A small sieve that catches loose leaves when pouring tea."
+    }
+   }
   },
   {
    "id": 1242,
@@ -1672,7 +3800,57 @@
       "Tarte Tatin"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bechamel": {
+     "text": "A white sauce made with milk, butter, and flour."
+    },
+    "Veloute": {
+     "text": "A light sauce made with chicken, fish, or veal stock."
+    },
+    "Espagnole": {
+     "text": "A rich brown sauce made with beef stock."
+    },
+    "Hollandaise": {
+     "text": "A buttery sauce of egg yolks and lemon."
+    },
+    "Roux": {
+     "text": "A cooked mix of flour and fat used to thicken sauces."
+    },
+    "Mirepoix": {
+     "text": "A mix of diced onion, carrot, and celery used as a flavor base."
+    },
+    "Confit": {
+     "text": "Meat cooked slowly in its own fat."
+    },
+    "Gratin": {
+     "text": "A dish baked with a crisp, golden topping."
+    },
+    "Saucier": {
+     "text": "The cook who makes sauces."
+    },
+    "Garde manger": {
+     "text": "The chef in charge of cold dishes like salads."
+    },
+    "Commis": {
+     "text": "A junior cook learning in a kitchen."
+    },
+    "Patissier": {
+     "text": "The chef who makes pastries and desserts."
+    },
+    "Clafoutis": {
+     "text": "A French dessert of fruit baked in a custard-like batter."
+    },
+    "Souffle": {
+     "text": "A light, puffy French baked dish made with whipped egg whites."
+    },
+    "Profiterole": {
+     "text": "A small cream-filled puff pastry."
+    },
+    "Tarte Tatin": {
+     "text": "An upside-down caramelized apple tart."
+    }
+   }
   },
   {
    "id": 1243,
@@ -1715,7 +3893,57 @@
       "Kayak"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Typewriter": {
+     "text": "A word typed using only the top row of letters, QWERTYUIOP."
+    },
+    "Pottery": {
+     "text": "A word typed using only the top row of letters; ceramic dishes and vases."
+    },
+    "Pewter": {
+     "text": "A word typed using only the top row of letters; a gray metal alloy."
+    },
+    "Quote": {
+     "text": "A word typed using only the top row of letters; words repeated from another source."
+    },
+    "Sweater": {
+     "text": "A word typed with only the left hand; a knitted top."
+    },
+    "Garage": {
+     "text": "A word typed with only the left hand; a building for a car."
+    },
+    "Watercress": {
+     "text": "A word typed with only the left hand; a peppery green plant."
+    },
+    "Barbed": {
+     "text": "A word typed with only the left hand; having sharp points."
+    },
+    "Balloon": {
+     "text": "A word with back-to-back double letters, LL and OO; a rubber bag filled with air."
+    },
+    "Coffee": {
+     "text": "A word with back-to-back double letters, FF and EE; a hot drink."
+    },
+    "Raccoon": {
+     "text": "A word with back-to-back double letters, CC and OO; a masked, ringtailed animal."
+    },
+    "Bookkeeper": {
+     "text": "A word with back-to-back double letters, OO, KK, and EE; keeps financial records."
+    },
+    "Tarot": {
+     "text": "A word that begins and ends with the same letter; a deck of fortune-telling cards."
+    },
+    "Yearly": {
+     "text": "A word that begins and ends with the same letter; once a year."
+    },
+    "Hutch": {
+     "text": "A word that begins and ends with the same letter; a small cage or cabinet."
+    },
+    "Kayak": {
+     "text": "A word that begins and ends with the same letter; a narrow paddled boat."
+    }
+   }
   },
   {
    "id": 1244,
@@ -1761,7 +3989,57 @@
    ],
    "herrings": [
     "Hammer"
-   ]
+   ],
+   "defs": {
+    "Discus": {
+     "text": "A heavy disc thrown for distance."
+    },
+    "Shot put": {
+     "text": "A throw of a heavy metal ball, pushed from the shoulder."
+    },
+    "Hammer": {
+     "text": "A metal ball on a wire, swung and thrown."
+    },
+    "Javelin": {
+     "text": "A long spear-like pole thrown for distance."
+    },
+    "High jump": {
+     "text": "A leap over a raised bar."
+    },
+    "Long jump": {
+     "text": "A jump for distance from a running start."
+    },
+    "Triple jump": {
+     "text": "A hop, step, and jump for distance."
+    },
+    "Pole vault": {
+     "text": "A leap over a high bar using a long flexible pole."
+    },
+    "Sprint": {
+     "text": "A short, all-out race."
+    },
+    "Hurdles": {
+     "text": "A race with barriers to leap over."
+    },
+    "Steeplechase": {
+     "text": "A long race with barriers and a water jump."
+    },
+    "Relay": {
+     "text": "A race where teammates pass a baton."
+    },
+    "Decathlon": {
+     "text": "A ten-event competition."
+    },
+    "Heptathlon": {
+     "text": "A seven-event competition."
+    },
+    "Pentathlon": {
+     "text": "A five-event competition."
+    },
+    "Triathlon": {
+     "text": "A three-sport race of swimming, cycling, and running."
+    }
+   }
   },
   {
    "id": 1245,
@@ -1795,7 +4073,45 @@
       "Mirror"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Rapunzel": {
+     "text": "A fairy tale heroine with very long hair, kept in a tower."
+    },
+    "Cinderella": {
+     "text": "A fairy tale heroine who loses a glass slipper at a ball."
+    },
+    "Gretel": {
+     "text": "The sister who pushes a witch into an oven, in Hansel and Gretel."
+    },
+    "Snow White": {
+     "text": "A fairy tale princess who eats a poisoned apple."
+    },
+    "Troll": {
+     "text": "A creature that lives under bridges in fairy tales."
+    },
+    "Ogre": {
+     "text": "A large, fierce man-eating giant in fairy tales."
+    },
+    "Giant": {
+     "text": "A very large, tall person in stories."
+    },
+    "Dragon": {
+     "text": "A fire-breathing, scaly beast in legends."
+    },
+    "Slipper": {
+     "text": "The glass shoe in Cinderella."
+    },
+    "Beanstalk": {
+     "text": "The huge plant climbed in Jack and the Beanstalk."
+    },
+    "Spindle": {
+     "text": "The tool that pricks Sleeping Beauty's finger."
+    },
+    "Mirror": {
+     "text": "The magic looking glass that speaks to the queen in Snow White."
+    }
+   }
   },
   {
    "id": 1246,
@@ -1843,7 +4159,57 @@
     "Private",
     "Major",
     "Cardinal"
-   ]
+   ],
+   "defs": {
+    "Colonel": {
+     "text": "A senior army officer, ranking above a major."
+    },
+    "Private": {
+     "text": "The lowest rank of soldier in an army."
+    },
+    "Major": {
+     "text": "An army officer above a captain."
+    },
+    "Brigadier": {
+     "text": "A senior army officer, in some countries ranked above a colonel."
+    },
+    "Ensign": {
+     "text": "The lowest-ranking commissioned officer in the US Navy."
+    },
+    "Commodore": {
+     "text": "A naval rank above captain."
+    },
+    "Admiral": {
+     "text": "A top-ranking officer in the navy."
+    },
+    "Rear admiral": {
+     "text": "A flag officer rank in the navy."
+    },
+    "Constable": {
+     "text": "A police officer in some countries."
+    },
+    "Detective": {
+     "text": "A police officer who investigates crimes."
+    },
+    "Inspector": {
+     "text": "A police officer ranked above a sergeant in some forces."
+    },
+    "Sheriff": {
+     "text": "The chief law officer of a county."
+    },
+    "Deacon": {
+     "text": "A church officer who helps the clergy."
+    },
+    "Bishop": {
+     "text": "A senior clergyman in charge of a diocese."
+    },
+    "Cardinal": {
+     "text": "A high official of the Catholic Church who helps elect the pope."
+    },
+    "Vicar": {
+     "text": "A priest in charge of a parish in the Church of England."
+    }
+   }
   },
   {
    "id": 1247,
@@ -1886,7 +4252,57 @@
       "Leaf blower"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Dryer": {
+     "text": "A machine that dries clothes with hot air."
+    },
+    "Detergent": {
+     "text": "Soap for washing clothes."
+    },
+    "Lint trap": {
+     "text": "A screen that catches fluff from a dryer."
+    },
+    "Clothespin": {
+     "text": "A small clip that holds laundry on a line."
+    },
+    "Sofa": {
+     "text": "A long, cushioned seat for several people in a living room."
+    },
+    "Recliner": {
+     "text": "An armchair with a back that tilts and a footrest."
+    },
+    "Coffee table": {
+     "text": "A low table in front of the sofa."
+    },
+    "Mantel": {
+     "text": "The shelf above a fireplace."
+    },
+    "Dresser": {
+     "text": "A chest of drawers for storing clothes."
+    },
+    "Nightstand": {
+     "text": "A small table beside a bed."
+    },
+    "Headboard": {
+     "text": "An upright panel at the head of a bed."
+    },
+    "Duvet": {
+     "text": "A soft quilt filled with feathers or fiber."
+    },
+    "Workbench": {
+     "text": "A sturdy table for building and fixing things."
+    },
+    "Car jack": {
+     "text": "A tool that lifts a car off the ground to change a tire."
+    },
+    "Oil pan": {
+     "text": "A tray that holds a car's engine oil."
+    },
+    "Leaf blower": {
+     "text": "A machine that blows leaves into piles."
+    }
+   }
   },
   {
    "id": 1248,
@@ -1930,7 +4346,153 @@
      ]
     }
    ],
-   "note": "Thor, Odin, Ares, Isis / cot, table, crib, bed / lace, cord, toile, lame / urn, vat, jug, ewer"
+   "note": "Thor, Odin, Ares, Isis / cot, table, crib, bed / lace, cord, toile, lame / urn, vat, jug, ewer",
+   "defs": {
+    "Author": {
+     "text": "Hides THOR. A person who writes a book.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Coding": {
+     "text": "Hides ODIN. Writing computer instructions.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Squares": {
+     "text": "Hides ARES. Shapes with four equal sides.",
+     "mark": [
+      [
+       3,
+       7
+      ]
+     ]
+    },
+    "Crisis": {
+     "text": "Hides ISIS. A time of great danger or trouble.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Mascot": {
+     "text": "Hides COT. A person or animal that represents a team.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Stable": {
+     "text": "Hides TABLE. Steady and not likely to change.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Scribe": {
+     "text": "Hides CRIB. A person who copies documents by hand.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Embed": {
+     "text": "Hides BED. To set firmly into something.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Palace": {
+     "text": "Hides LACE. A grand home of a king or queen.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Accord": {
+     "text": "Hides CORD. An agreement.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Toilet": {
+     "text": "Hides TOILE. A bathroom fixture.",
+     "mark": [
+      [
+       0,
+       5
+      ]
+     ]
+    },
+    "Blame": {
+     "text": "Hides LAME. To say someone is at fault.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Turnip": {
+     "text": "Hides URN. A round root vegetable.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Elevator": {
+     "text": "Hides VAT. A lift that carries people between floors.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Jugular": {
+     "text": "Hides JUG. A large vein in the neck.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Fewer": {
+     "text": "Hides EWER. Not as many.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1249,
@@ -1964,7 +4526,45 @@
       "Curb"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Yield": {
+     "text": "A sign telling drivers to let other traffic go first."
+    },
+    "Merge": {
+     "text": "A sign telling drivers that two lanes are joining into one."
+    },
+    "Detour": {
+     "text": "A sign marking an alternate route around a closed road."
+    },
+    "Slow": {
+     "text": "A sign telling drivers to reduce speed."
+    },
+    "Oil change": {
+     "text": "Replacing the engine's old oil with new."
+    },
+    "Alignment": {
+     "text": "Setting the wheel angles so the car drives straight."
+    },
+    "Tune-up": {
+     "text": "Adjustments that keep an engine running well."
+    },
+    "Car wash": {
+     "text": "Cleaning a car's exterior."
+    },
+    "Meter": {
+     "text": "A device that charges coins or card payment for a parking spot."
+    },
+    "Valet": {
+     "text": "A worker who parks your car for you."
+    },
+    "Garage": {
+     "text": "A building or structure for parking cars."
+    },
+    "Curb": {
+     "text": "The edge of a sidewalk where it meets the street."
+    }
+   }
   },
   {
    "id": 1250,
@@ -2007,7 +4607,57 @@
       "Drizzle"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Barometer": {
+     "text": "An instrument that measures air pressure."
+    },
+    "Anemometer": {
+     "text": "An instrument that measures wind speed."
+    },
+    "Hygrometer": {
+     "text": "An instrument that measures humidity."
+    },
+    "Rain gauge": {
+     "text": "A container that measures how much rain has fallen."
+    },
+    "Beaufort": {
+     "text": "A scale of wind force."
+    },
+    "Fujita": {
+     "text": "A scale that rates tornado strength."
+    },
+    "Richter": {
+     "text": "A scale once used to measure earthquake size."
+    },
+    "Mercalli": {
+     "text": "A scale that rates earthquake effects felt by people."
+    },
+    "Monsoon": {
+     "text": "A seasonal wind that brings heavy rains."
+    },
+    "El Nino": {
+     "text": "A warm ocean pattern in the Pacific that shifts weather worldwide."
+    },
+    "Jet stream": {
+     "text": "A fast river of wind high in the atmosphere."
+    },
+    "Derecho": {
+     "text": "A long, widespread line of straight-line thunderstorm winds."
+    },
+    "Sleet": {
+     "text": "Frozen raindrops that bounce when they hit the ground."
+    },
+    "Graupel": {
+     "text": "Soft, small pellets of snow."
+    },
+    "Hail": {
+     "text": "Balls of ice that fall from thunderstorm clouds."
+    },
+    "Drizzle": {
+     "text": "Very light, fine rain."
+    }
+   }
   },
   {
    "id": 1251,
@@ -2053,7 +4703,57 @@
    ],
    "herrings": [
     "Barrel"
-   ]
+   ],
+   "defs": {
+    "Fennec": {
+     "text": "A small desert fox with huge ears."
+    },
+    "Roadrunner": {
+     "text": "A fast, long-tailed bird of the American Southwest."
+    },
+    "Gila monster": {
+     "text": "A venomous, slow-moving lizard of the American Southwest."
+    },
+    "Camel": {
+     "text": "A desert animal with humps that stores fat and can go long without water."
+    },
+    "Saguaro": {
+     "text": "A tall, branching cactus of the Sonoran Desert."
+    },
+    "Cholla": {
+     "text": "A cactus with jointed, spiny stems."
+    },
+    "Prickly pear": {
+     "text": "A cactus with flat, paddle-shaped pads and edible fruit."
+    },
+    "Barrel": {
+     "text": "A round, ribbed cactus."
+    },
+    "Mesa": {
+     "text": "A flat-topped hill with steep sides."
+    },
+    "Butte": {
+     "text": "A steep-sided, flat-topped hill that stands alone."
+    },
+    "Arroyo": {
+     "text": "A dry stream bed that fills only after rain."
+    },
+    "Wadi": {
+     "text": "A dry river valley in North Africa and Arabia."
+    },
+    "Bedouin": {
+     "text": "A nomadic Arab people of the desert."
+    },
+    "Tuareg": {
+     "text": "A nomadic people of the Sahara."
+    },
+    "Berber": {
+     "text": "An indigenous people of North Africa."
+    },
+    "San": {
+     "text": "An indigenous people of southern Africa, including the Kalahari."
+    }
+   }
   },
   {
    "id": 1252,
@@ -2090,7 +4790,45 @@
    ],
    "herrings": [
     "Sugar"
-   ]
+   ],
+   "defs": {
+    "Vanilla": {
+     "text": "A classic mild, creamy ice cream flavor."
+    },
+    "Butter pecan": {
+     "text": "Ice cream flavored with buttery roasted nuts."
+    },
+    "Spumoni": {
+     "text": "An Italian ice cream with layers of fruit and nuts."
+    },
+    "Rum raisin": {
+     "text": "Ice cream flavored with rum-soaked raisins."
+    },
+    "Waffle": {
+     "text": "A crisp, grid-patterned cone."
+    },
+    "Sugar": {
+     "text": "A flat-bottomed, sweet cone."
+    },
+    "Cake": {
+     "text": "A flat-bottomed, light cone."
+    },
+    "Pretzel": {
+     "text": "A salty, crunchy cone."
+    },
+    "Sundae": {
+     "text": "Ice cream with toppings in a dish."
+    },
+    "Float": {
+     "text": "A drink with ice cream floating in soda."
+    },
+    "Malt": {
+     "text": "A thick shake flavored with malted milk powder."
+    },
+    "Banana split": {
+     "text": "A dessert of ice cream served on a split banana."
+    }
+   }
   },
   {
    "id": 1253,
@@ -2134,7 +4872,57 @@
      ]
     }
    ],
-   "note": "Mars, Venus, Pluto, moon / iron, lead, argon, carbon / ruby, agate, garnet, amber / perch, tuna, carp, shad"
+   "note": "Mars, Venus, Pluto, moon / iron, lead, argon, carbon / ruby, agate, garnet, amber / perch, tuna, carp, shad",
+   "defs": {
+    "Mare": {
+     "text": "One letter off from MARS. A female horse."
+    },
+    "Venue": {
+     "text": "One letter off from VENUS. A place where an event happens."
+    },
+    "Plato": {
+     "text": "One letter off from PLUTO. An ancient Greek philosopher."
+    },
+    "Moan": {
+     "text": "One letter off from MOON. A low sound of pain."
+    },
+    "Icon": {
+     "text": "One letter off from IRON. A small picture or symbol."
+    },
+    "Bead": {
+     "text": "One letter off from LEAD. A small ball with a hole for stringing."
+    },
+    "Argot": {
+     "text": "One letter off from ARGON. Slang used by a particular group."
+    },
+    "Carton": {
+     "text": "One letter off from CARBON. A cardboard box for food or drink."
+    },
+    "Rube": {
+     "text": "One letter off from RUBY. A country bumpkin."
+    },
+    "Abate": {
+     "text": "One letter off from AGATE. To lessen."
+    },
+    "Garret": {
+     "text": "One letter off from GARNET. An attic room."
+    },
+    "Ember": {
+     "text": "One letter off from AMBER. A glowing piece of a dying fire."
+    },
+    "Porch": {
+     "text": "One letter off from PERCH. A covered entrance of a house."
+    },
+    "Tuba": {
+     "text": "One letter off from TUNA. A very large brass horn."
+    },
+    "Harp": {
+     "text": "One letter off from CARP. A stringed instrument you pluck."
+    },
+    "Shed": {
+     "text": "One letter off from SHAD. A small outdoor storage building."
+    }
+   }
   },
   {
    "id": 1254,
@@ -2168,7 +4956,45 @@
       "Porpoise"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Squid": {
+     "text": "A sea animal with ten arms and a streamlined body."
+    },
+    "Octopus": {
+     "text": "A cephalopod with eight arms and no shell."
+    },
+    "Nautilus": {
+     "text": "A cephalopod with a spiral, chambered shell."
+    },
+    "Argonaut": {
+     "text": "A cephalopod whose female makes a thin paper-like shell case."
+    },
+    "Cockle": {
+     "text": "A small clam with a ribbed shell."
+    },
+    "Geoduck": {
+     "text": "A very large clam with a long neck."
+    },
+    "Quahog": {
+     "text": "A large, hard-shelled clam of the American Atlantic coast."
+    },
+    "Razor clam": {
+     "text": "A long, narrow clam shaped like an old razor."
+    },
+    "Manatee": {
+     "text": "A slow, gentle sea mammal also called a sea cow."
+    },
+    "Dugong": {
+     "text": "A sea mammal related to manatees."
+    },
+    "Sea otter": {
+     "text": "A furry marine mammal that floats on its back."
+    },
+    "Porpoise": {
+     "text": "A small, toothed sea mammal related to dolphins."
+    }
+   }
   },
   {
    "id": 1255,
@@ -2220,7 +5046,69 @@
       "Window"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Algebra": {
+     "text": "From Arabic, a branch of mathematics."
+    },
+    "Alcohol": {
+     "text": "A word from Arabic for a liquid from fermenting or distilling."
+    },
+    "Sofa": {
+     "text": "From Arabic, a long, cushioned seat."
+    },
+    "Magazine": {
+     "text": "A word from Arabic for a storehouse, now a periodical."
+    },
+    "Shampoo": {
+     "text": "Hair soap, from a Hindi word for \"to press\" or \"massage.\""
+    },
+    "Bungalow": {
+     "text": "A one-story house, from a Hindi word for \"of Bengal.\""
+    },
+    "Jungle": {
+     "text": "A thick tropical forest, from a Hindi word."
+    },
+    "Pajamas": {
+     "text": "Loose sleepwear, from a Hindi word for loose trousers."
+    },
+    "Tycoon": {
+     "text": "A powerful businessperson, from a Japanese word for \"great lord.\""
+    },
+    "Emoji": {
+     "text": "A small picture used in messages, from a Japanese word."
+    },
+    "Karaoke": {
+     "text": "Singing along to recorded music, from a Japanese word."
+    },
+    "Honcho": {
+     "text": "A word from Japanese for a boss or leader."
+    },
+    "Chocolate": {
+     "text": "A word that came from Nahuatl, the Aztec language."
+    },
+    "Tomato": {
+     "text": "A word that came from Nahuatl."
+    },
+    "Avocado": {
+     "text": "A word that came from Nahuatl."
+    },
+    "Coyote": {
+     "text": "A word that came from Nahuatl."
+    },
+    "Ransack": {
+     "text": "A word from Old Norse for searching and plundering."
+    },
+    "Berserk": {
+     "text": "A word from Old Norse for wild with rage."
+    },
+    "Skull": {
+     "text": "A word from Old Norse for the bones of the head."
+    },
+    "Window": {
+     "text": "A word from Old Norse meaning wind eye, an opening in a wall."
+    }
+   }
   },
   {
    "id": 1256,
@@ -2254,7 +5142,45 @@
       "December"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Tuesday": {
+     "text": "Named for the Norse god Tyr."
+    },
+    "Wednesday": {
+     "text": "Named for the Norse god Odin."
+    },
+    "Thursday": {
+     "text": "Named for the Norse god Thor."
+    },
+    "Friday": {
+     "text": "Named for the Norse goddess Frigg."
+    },
+    "January": {
+     "text": "Named for Janus, the Roman god of doors and beginnings."
+    },
+    "March": {
+     "text": "Named for Mars, the Roman god of war."
+    },
+    "May": {
+     "text": "Named for Maia, a Roman goddess of growth."
+    },
+    "June": {
+     "text": "Named for Juno, the Roman queen of the gods."
+    },
+    "September": {
+     "text": "Its name comes from the Latin word for seven."
+    },
+    "October": {
+     "text": "Its name comes from the Latin word for eight."
+    },
+    "November": {
+     "text": "Its name comes from the Latin word for nine."
+    },
+    "December": {
+     "text": "Its name comes from the Latin word for ten."
+    }
+   }
   },
   {
    "id": 1257,
@@ -2288,7 +5214,45 @@
       "Forty winks"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bat": {
+     "text": "A flying mammal that is active at night."
+    },
+    "Raccoon": {
+     "text": "A masked, nimble mammal that forages at night."
+    },
+    "Hedgehog": {
+     "text": "A small spiny animal that feeds at night."
+    },
+    "Firefly": {
+     "text": "A beetle that flashes light at night."
+    },
+    "Milky Way": {
+     "text": "The band of stars from our galaxy seen across the night sky."
+    },
+    "Crescent": {
+     "text": "A thin, curved sliver of the Moon."
+    },
+    "Nebula": {
+     "text": "A glowing cloud of gas and dust in space."
+    },
+    "Polaris": {
+     "text": "The North Star."
+    },
+    "Snooze": {
+     "text": "A short, light sleep."
+    },
+    "Doze": {
+     "text": "To sleep lightly for a short time."
+    },
+    "Siesta": {
+     "text": "An afternoon rest, a Spanish custom."
+    },
+    "Forty winks": {
+     "text": "A short nap."
+    }
+   }
   },
   {
    "id": 1258,
@@ -2322,7 +5286,45 @@
       "Johannesburg"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Kyoto": {
+     "text": "Japan's capital until 1868."
+    },
+    "Bonn": {
+     "text": "The capital of West Germany before reunification."
+    },
+    "Rio": {
+     "text": "Brazil's capital until 1960, short for Rio de Janeiro."
+    },
+    "Philadelphia": {
+     "text": "A U.S. capital for part of the 1790s."
+    },
+    "Ottawa": {
+     "text": "The capital of Canada."
+    },
+    "Canberra": {
+     "text": "The capital of Australia."
+    },
+    "Brasilia": {
+     "text": "The capital of Brazil."
+    },
+    "Abuja": {
+     "text": "The capital of Nigeria."
+    },
+    "Sydney": {
+     "text": "Australia's largest city, but not its capital."
+    },
+    "Zurich": {
+     "text": "Switzerland's largest city, but not its capital."
+    },
+    "Casablanca": {
+     "text": "Morocco's largest city, but not its capital."
+    },
+    "Johannesburg": {
+     "text": "South Africa's largest city, but not its capital."
+    }
+   }
   },
   {
    "id": 1259,
@@ -2368,7 +5370,57 @@
    ],
    "herrings": [
     "Cataract"
-   ]
+   ],
+   "defs": {
+    "Telescope": {
+     "text": "A tube with lenses for viewing distant objects."
+    },
+    "Microscope": {
+     "text": "A device with lenses for viewing tiny things."
+    },
+    "Periscope": {
+     "text": "A tube with mirrors for seeing over obstacles."
+    },
+    "Binoculars": {
+     "text": "A pair of small telescopes used with both eyes."
+    },
+    "Myopia": {
+     "text": "Nearsightedness, trouble seeing far away."
+    },
+    "Glaucoma": {
+     "text": "An eye disease with pressure that can damage the optic nerve."
+    },
+    "Cataract": {
+     "text": "A cloudy area in the eye's lens."
+    },
+    "Astigmatism": {
+     "text": "Blurry vision from an unevenly curved eye."
+    },
+    "Convex": {
+     "text": "A lens that bulges outward and brings light rays together."
+    },
+    "Concave": {
+     "text": "A lens that curves inward and spreads light rays apart."
+    },
+    "Bifocal": {
+     "text": "A lens with two zones for near and far vision."
+    },
+    "Fisheye": {
+     "text": "An extreme wide-angle lens that gives a curved, bubble-like view."
+    },
+    "Mascara": {
+     "text": "Makeup that darkens and thickens eyelashes."
+    },
+    "Kohl": {
+     "text": "A dark powder or pencil traditionally used to outline the eyes."
+    },
+    "Eyeshadow": {
+     "text": "Colored makeup for the eyelids."
+    },
+    "Lash glue": {
+     "text": "An adhesive for attaching false eyelashes."
+    }
+   }
   },
   {
    "id": 1260,
@@ -2415,7 +5467,57 @@
    "herrings": [
     "Green",
     "Paint"
-   ]
+   ],
+   "defs": {
+    "Fairway": {
+     "text": "The closely mown grass between the tee and the green."
+    },
+    "Green": {
+     "text": "The smooth, short grass area surrounding the hole."
+    },
+    "Rough": {
+     "text": "The long grass beside the fairway."
+    },
+    "Bunker": {
+     "text": "A sand-filled hazard on a golf course."
+    },
+    "Alley": {
+     "text": "The extra strip on each side of a doubles court."
+    },
+    "Service line": {
+     "text": "The line behind which a tennis serve must land."
+    },
+    "Net": {
+     "text": "The mesh barrier across the middle of a tennis court."
+    },
+    "Deuce court": {
+     "text": "The right side of a tennis court from which the first point is served."
+    },
+    "Dugout": {
+     "text": "The sunken bench area where a baseball team sits."
+    },
+    "Bullpen": {
+     "text": "The area where relief pitchers warm up."
+    },
+    "Infield": {
+     "text": "The diamond area of a baseball field."
+    },
+    "Batter's box": {
+     "text": "The marked area where a hitter stands."
+    },
+    "Paint": {
+     "text": "The painted area under the basket in basketball."
+    },
+    "Key": {
+     "text": "Another name for the lane in front of the basket."
+    },
+    "Backcourt": {
+     "text": "The half of a basketball court a team defends."
+    },
+    "Low post": {
+     "text": "The area close to the basket."
+    }
+   }
   },
   {
    "id": 1261,
@@ -2458,7 +5560,57 @@
       "Bolognese"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bucatini": {
+     "text": "Long, thick pasta strands with a hole through the middle."
+    },
+    "Pappardelle": {
+     "text": "A very wide, flat ribbon pasta."
+    },
+    "Tagliatelle": {
+     "text": "A long, flat ribbon pasta, narrower than pappardelle."
+    },
+    "Capellini": {
+     "text": "Very thin, long \"angel hair\" pasta strands."
+    },
+    "Gemelli": {
+     "text": "A short pasta made of two strands twisted together."
+    },
+    "Rotini": {
+     "text": "A short, tight spiral pasta."
+    },
+    "Cavatappi": {
+     "text": "A short, corkscrew-shaped hollow pasta."
+    },
+    "Radiatori": {
+     "text": "A short, ruffled pasta shaped like a radiator."
+    },
+    "Ravioli": {
+     "text": "Square pasta pillows with a filling."
+    },
+    "Tortellini": {
+     "text": "Small, ring-shaped stuffed pasta."
+    },
+    "Agnolotti": {
+     "text": "A stuffed pasta from Piedmont, shaped like small pockets."
+    },
+    "Cappelletti": {
+     "text": "Small, hat-shaped stuffed pasta."
+    },
+    "Carbonara": {
+     "text": "A creamy sauce of eggs, cheese, and cured pork."
+    },
+    "Puttanesca": {
+     "text": "A tangy tomato sauce with olives, capers, and anchovies."
+    },
+    "Amatriciana": {
+     "text": "A Roman pasta sauce of tomato, cured pork cheek, and pecorino cheese."
+    },
+    "Bolognese": {
+     "text": "A meat-based tomato sauce from Bologna, Italy."
+    }
+   }
   },
   {
    "id": 1262,
@@ -2496,7 +5648,45 @@
    "herrings": [
     "Driver",
     "Iron"
-   ]
+   ],
+   "defs": {
+    "Driver": {
+     "text": "A golf club for long shots from the tee."
+    },
+    "Putter": {
+     "text": "A golf club used on the green."
+    },
+    "Iron": {
+     "text": "A golf club with a flat metal face."
+    },
+    "Tee": {
+     "text": "A small peg that holds a golf ball for the first shot."
+    },
+    "Racket": {
+     "text": "A tennis tool with strings for hitting the ball."
+    },
+    "Grip tape": {
+     "text": "Tape wrapped on a racket handle for a firmer hold."
+    },
+    "Wristband": {
+     "text": "A sweat-absorbing band worn on the wrist."
+    },
+    "Visor": {
+     "text": "A brim worn on the head to shade the eyes."
+    },
+    "Lane": {
+     "text": "The long wooden track a bowling ball rolls down."
+    },
+    "Gutter": {
+     "text": "The channel beside a lane where a ball falls off."
+    },
+    "Strike": {
+     "text": "Knocking down all ten pins with the first ball."
+    },
+    "Spare": {
+     "text": "Knocking down all ten pins with two balls."
+    }
+   }
   },
   {
    "id": 1263,
@@ -2531,7 +5721,117 @@
      ]
     }
    ],
-   "note": "Bach, Berg, Ives, Verdi / Pope, Shaw, Pound, Poe / Hopper, Arp, Cole, Gris"
+   "note": "Bach, Berg, Ives, Verdi / Pope, Shaw, Pound, Poe / Hopper, Arp, Cole, Gris",
+   "defs": {
+    "Bachelor": {
+     "text": "An unmarried man. Hides BACH.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Iceberg": {
+     "text": "A huge floating chunk of ice. Hides BERG.",
+     "mark": [
+      [
+       3,
+       7
+      ]
+     ]
+    },
+    "Knives": {
+     "text": "Blades for cutting. Hides IVES.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Verdict": {
+     "text": "A jury's final decision. Hides VERDI.",
+     "mark": [
+      [
+       0,
+       5
+      ]
+     ]
+    },
+    "Popeye": {
+     "text": "A cartoon sailor who loves spinach. Hides POPE.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Shawl": {
+     "text": "A wrap worn over the shoulders. Hides SHAW.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Compound": {
+     "text": "A mixture of parts, or a fenced area. Hides POUND.",
+     "mark": [
+      [
+       3,
+       8
+      ]
+     ]
+    },
+    "Poetry": {
+     "text": "Writing in verse. Hides POE.",
+     "mark": [
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    "Grasshopper": {
+     "text": "A jumping insect with strong back legs. Hides HOPPER.",
+     "mark": [
+      [
+       5,
+       11
+      ]
+     ]
+    },
+    "Sharp": {
+     "text": "Having a fine edge or point. Hides ARP.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Coleslaw": {
+     "text": "A salad of shredded cabbage in dressing. Hides COLE.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Grist": {
+     "text": "Grain that is ready to be ground. Hides GRIS.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1264,
@@ -2578,7 +5878,57 @@
    "herrings": [
     "Cinnamon",
     "Antigua"
-   ]
+   ],
+   "defs": {
+    "Kona": {
+     "text": "Coffee grown on the Big Island of Hawaii."
+    },
+    "Sumatra": {
+     "text": "An Indonesian island whose coffee is earthy and bold."
+    },
+    "Yirgacheffe": {
+     "text": "A fruity, floral coffee from Ethiopia."
+    },
+    "Antigua": {
+     "text": "Coffee grown in the highlands of Guatemala."
+    },
+    "Pour-over": {
+     "text": "Brewing by pouring hot water slowly over grounds in a filter."
+    },
+    "French press": {
+     "text": "Brewing by steeping grounds in a pot then pressing a plunger down."
+    },
+    "Moka pot": {
+     "text": "A stovetop pot that brews strong coffee using steam pressure."
+    },
+    "Siphon": {
+     "text": "Brewing with vapor and vacuum in a glass apparatus."
+    },
+    "Cinnamon": {
+     "text": "A very light roast level."
+    },
+    "City": {
+     "text": "A medium roast level."
+    },
+    "Vienna": {
+     "text": "A medium-dark roast level."
+    },
+    "Italian": {
+     "text": "A very dark roast level."
+    },
+    "Lungo": {
+     "text": "A longer espresso shot made with extra water."
+    },
+    "Ristretto": {
+     "text": "A short, concentrated espresso shot."
+    },
+    "Doppio": {
+     "text": "A double shot of espresso."
+    },
+    "Red eye": {
+     "text": "Drip coffee with a shot of espresso added."
+    }
+   }
   },
   {
    "id": 1265,
@@ -2625,7 +5975,57 @@
    "herrings": [
     "Squash",
     "Cricket"
-   ]
+   ],
+   "defs": {
+    "Squash": {
+     "text": "A racquet sport played against the walls of an enclosed court."
+    },
+    "Badminton": {
+     "text": "A racquet sport played with a shuttlecock over a high net."
+    },
+    "Padel": {
+     "text": "A racquet sport played in an enclosed court with solid paddles."
+    },
+    "Racquetball": {
+     "text": "A racquet sport played with a rubber ball in a walled court."
+    },
+    "Cricket": {
+     "text": "A bat-and-ball sport of wickets and runs."
+    },
+    "Baseball": {
+     "text": "A bat-and-ball sport played on a diamond."
+    },
+    "Rounders": {
+     "text": "A British bat-and-ball game that is a cousin of baseball."
+    },
+    "Softball": {
+     "text": "A bat-and-ball sport like baseball, with a larger ball."
+    },
+    "Hockey": {
+     "text": "A sport where players use sticks to hit a puck or ball into a goal."
+    },
+    "Lacrosse": {
+     "text": "A sport where players carry a ball in a netted stick."
+    },
+    "Hurling": {
+     "text": "An Irish sport played with a stick and a small ball."
+    },
+    "Polo": {
+     "text": "A sport played on horseback with long mallets."
+    },
+    "Archery": {
+     "text": "Shooting arrows at a target."
+    },
+    "Darts": {
+     "text": "Throwing small pointed missiles at a round board."
+    },
+    "Curling": {
+     "text": "Sliding stones on ice toward a target."
+    },
+    "Bowls": {
+     "text": "A game of rolling weighted balls toward a small target ball."
+    }
+   }
   },
   {
    "id": 1266,
@@ -2663,7 +6063,45 @@
    "herrings": [
     "Castle",
     "Perch"
-   ]
+   ],
+   "defs": {
+    "Leash": {
+     "text": "A strap used to lead a dog."
+    },
+    "Chew toy": {
+     "text": "A toy for a dog to gnaw on."
+    },
+    "Kibble": {
+     "text": "Dry pet food in small pieces."
+    },
+    "Muzzle": {
+     "text": "A covering over a dog's snout to prevent biting."
+    },
+    "Gravel": {
+     "text": "Small stones for the bottom of a fish tank."
+    },
+    "Filter": {
+     "text": "A device that keeps aquarium water clean."
+    },
+    "Heater": {
+     "text": "A device that warms aquarium water."
+    },
+    "Castle": {
+     "text": "A small decoration fish can hide in."
+    },
+    "Perch": {
+     "text": "A bar for a bird to sit on."
+    },
+    "Cuttlebone": {
+     "text": "A chalky bone that gives birds calcium."
+    },
+    "Seed": {
+     "text": "Small grains that birds eat."
+    },
+    "Swing": {
+     "text": "A small hanging seat for a pet bird to play on."
+    }
+   }
   },
   {
    "id": 1267,
@@ -2710,7 +6148,57 @@
    "herrings": [
     "Polish",
     "Cornish"
-   ]
+   ],
+   "defs": {
+    "Catalan": {
+     "text": "A Romance language of Catalonia in northeastern Spain."
+    },
+    "Romanian": {
+     "text": "The Romance language of Romania."
+    },
+    "Galician": {
+     "text": "A Romance language of northwestern Spain."
+    },
+    "Portuguese": {
+     "text": "A Romance language spoken in Portugal and Brazil."
+    },
+    "Dutch": {
+     "text": "A Germanic language spoken in the Netherlands."
+    },
+    "Icelandic": {
+     "text": "The Germanic language of Iceland."
+    },
+    "Afrikaans": {
+     "text": "A Germanic language of South Africa, developed from Dutch."
+    },
+    "Frisian": {
+     "text": "A Germanic language of the northern Netherlands."
+    },
+    "Polish": {
+     "text": "The Slavic language of Poland."
+    },
+    "Czech": {
+     "text": "The Slavic language of the Czech Republic."
+    },
+    "Slovak": {
+     "text": "The Slavic language of Slovakia."
+    },
+    "Serbian": {
+     "text": "The Slavic language of Serbia."
+    },
+    "Welsh": {
+     "text": "A Celtic language spoken in Wales."
+    },
+    "Breton": {
+     "text": "A Celtic language of Brittany in France."
+    },
+    "Gaelic": {
+     "text": "A Celtic language of Scotland and Ireland."
+    },
+    "Cornish": {
+     "text": "A Celtic language of Cornwall in England."
+    }
+   }
   },
   {
    "id": 1268,
@@ -2757,7 +6245,57 @@
    "herrings": [
     "Slip",
     "Quilling"
-   ]
+   ],
+   "defs": {
+    "Kiln": {
+     "text": "A hot oven that hardens clay and pottery."
+    },
+    "Glaze": {
+     "text": "A glassy coating melted onto pottery."
+    },
+    "Slip": {
+     "text": "Clay thinned with water, used to join or decorate pieces."
+    },
+    "Bisque": {
+     "text": "Clay that has been fired once but not yet glazed."
+    },
+    "Jump ring": {
+     "text": "A small metal loop used to connect pieces of jewelry."
+    },
+    "Clasp": {
+     "text": "A fastener that holds a necklace or bracelet closed."
+    },
+    "Bail": {
+     "text": "A small loop that lets a pendant hang from a chain."
+    },
+    "Bead cap": {
+     "text": "A small decorative cup that fits at the end of a bead."
+    },
+    "Origami": {
+     "text": "The Japanese art of folding paper into shapes."
+    },
+    "Decoupage": {
+     "text": "Decorating an object by gluing on cut paper."
+    },
+    "Quilling": {
+     "text": "Rolling and shaping thin paper strips into designs."
+    },
+    "Papier-mache": {
+     "text": "Strips of paper dipped in paste and molded into shapes."
+    },
+    "Wick": {
+     "text": "The string in a candle that burns."
+    },
+    "Wax": {
+     "text": "The material that melts to fuel a candle flame."
+    },
+    "Mold": {
+     "text": "A hollow form that shapes a candle."
+    },
+    "Votive": {
+     "text": "A small candle that burns in a holder."
+    }
+   }
   },
   {
    "id": 1269,
@@ -2800,7 +6338,57 @@
       "Bocce"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Qatar": {
+     "text": "A country in the Middle East; Q is not followed by U."
+    },
+    "Iraqi": {
+     "text": "A person or thing from Iraq; Q is not followed by U."
+    },
+    "Burqa": {
+     "text": "A full-body covering worn by some women; a Q with no U after it."
+    },
+    "Qigong": {
+     "text": "A Chinese practice of breathing and movement; a Q with no U after it."
+    },
+    "Xylophone": {
+     "text": "A musical instrument with wooden bars struck with mallets; starts with an X that sounds like Z."
+    },
+    "Xenon": {
+     "text": "A colorless gas; starts with an X that sounds like Z."
+    },
+    "Xanadu": {
+     "text": "A place of great beauty and luxury; starts with an X that sounds like Z."
+    },
+    "Xerxes": {
+     "text": "An ancient king of Persia; starts with an X that sounds like Z."
+    },
+    "Jalapeno": {
+     "text": "A medium-hot green pepper; the J sounds like H."
+    },
+    "Fajita": {
+     "text": "Grilled strips of meat and vegetables in a tortilla; the J sounds like H."
+    },
+    "Navajo": {
+     "text": "A Native American nation of the Southwest; the J sounds like H."
+    },
+    "Jojoba": {
+     "text": "A desert shrub whose seeds yield an oil; the J sounds like H."
+    },
+    "Cello": {
+     "text": "A large stringed instrument played sitting down; the C sounds like CH."
+    },
+    "Ciao": {
+     "text": "An Italian word for hello and goodbye; the C sounds like CH."
+    },
+    "Concerto": {
+     "text": "A piece for a solo instrument and orchestra; the C sounds like CH in the Italian pronunciation."
+    },
+    "Bocce": {
+     "text": "An Italian ball game; the C sounds like CH."
+    }
+   }
   },
   {
    "id": 1270,
@@ -2855,7 +6443,69 @@
    ],
    "herrings": [
     "Gherkin"
-   ]
+   ],
+   "defs": {
+    "Louvre": {
+     "text": "A huge art museum in Paris that houses the Mona Lisa."
+    },
+    "Sacre-Coeur": {
+     "text": "A white-domed basilica on a hill in Paris."
+    },
+    "Orsay": {
+     "text": "A Paris museum in a former train station."
+    },
+    "Notre-Dame": {
+     "text": "A famous Gothic cathedral in Paris."
+    },
+    "Colosseum": {
+     "text": "An ancient stadium in Rome."
+    },
+    "Palatine": {
+     "text": "One of the seven hills of Rome."
+    },
+    "Trevi": {
+     "text": "A famous fountain in Rome where visitors toss coins."
+    },
+    "Forum": {
+     "text": "The ruined center of public life in ancient Rome."
+    },
+    "Big Ben": {
+     "text": "The famous bell in the clock tower at Parliament in London."
+    },
+    "Shard": {
+     "text": "A tall, glass skyscraper in London."
+    },
+    "Gherkin": {
+     "text": "A London skyscraper shaped like a pickle."
+    },
+    "Tower Bridge": {
+     "text": "A famous bridge over the River Thames in London."
+    },
+    "Flatiron": {
+     "text": "A triangular-shaped skyscraper in New York City."
+    },
+    "High Line": {
+     "text": "A park built on an old elevated railway in New York."
+    },
+    "Empire State": {
+     "text": "A famous skyscraper in midtown Manhattan."
+    },
+    "Wall Street": {
+     "text": "The financial district of New York City."
+    },
+    "Sagrada": {
+     "text": "A grand church in Barcelona designed by Gaudi."
+    },
+    "Park Guell": {
+     "text": "A colorful hilltop park in Barcelona designed by Gaudi."
+    },
+    "Casa Mila": {
+     "text": "A wavy-fronted apartment building in Barcelona designed by Gaudi."
+    },
+    "La Rambla": {
+     "text": "A busy, tree-lined walking street in Barcelona."
+    }
+   }
   },
   {
    "id": 1271,
@@ -2903,7 +6553,57 @@
     "Garter",
     "Cable",
     "Aran"
-   ]
+   ],
+   "defs": {
+    "Merino": {
+     "text": "Soft wool from merino sheep."
+    },
+    "Alpaca": {
+     "text": "A soft, warm fiber from the alpaca, a South American animal."
+    },
+    "Mohair": {
+     "text": "A silky, fuzzy fiber from angora goats."
+    },
+    "Angora": {
+     "text": "A fluffy fiber from angora rabbits."
+    },
+    "Garter": {
+     "text": "A knit stitch pattern made by knitting every row."
+    },
+    "Seed": {
+     "text": "A knit stitch pattern with a bumpy, pebbled texture."
+    },
+    "Moss": {
+     "text": "A knit stitch pattern with a textured, mossy look."
+    },
+    "Cable": {
+     "text": "A twisted rope-like knit pattern."
+    },
+    "Lace": {
+     "text": "The thinnest yarn weight, used for delicate shawls."
+    },
+    "Fingering": {
+     "text": "A thin yarn weight, used for socks."
+    },
+    "Worsted": {
+     "text": "A medium yarn weight, used for sweaters."
+    },
+    "Bulky": {
+     "text": "A thick yarn weight that knits up quickly."
+    },
+    "Cardigan": {
+     "text": "A knitted sweater that opens down the front."
+    },
+    "Fair Isle": {
+     "text": "A sweater style with colorful patterned bands."
+    },
+    "Aran": {
+     "text": "A sweater style with cable patterns, from Ireland."
+    },
+    "Guernsey": {
+     "text": "A close-knit, sturdy sweater style from the Channel Islands."
+    }
+   }
   },
   {
    "id": 1272,
@@ -2937,7 +6637,45 @@
       "Brownie"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Rolling pin": {
+     "text": "A cylinder used to flatten dough."
+    },
+    "Sifter": {
+     "text": "A mesh tool that breaks up and aerates flour."
+    },
+    "Pastry brush": {
+     "text": "A small brush for spreading butter or glaze."
+    },
+    "Cookie sheet": {
+     "text": "A flat metal pan for baking cookies."
+    },
+    "Yeast": {
+     "text": "A living ingredient that makes bread dough rise."
+    },
+    "Baking soda": {
+     "text": "A powder that makes baked goods rise."
+    },
+    "Cornstarch": {
+     "text": "A fine powder used to thicken liquids."
+    },
+    "Vanilla": {
+     "text": "A flavoring from a vanilla bean."
+    },
+    "Muffin": {
+     "text": "A small, round quick bread baked in a cup."
+    },
+    "Biscuit": {
+     "text": "A small, soft, flaky baked bread."
+    },
+    "Popover": {
+     "text": "A light, hollow, puffed bread."
+    },
+    "Brownie": {
+     "text": "A dense, fudgy chocolate square baked in a pan."
+    }
+   }
   },
   {
    "id": 1273,
@@ -2994,7 +6732,69 @@
     "Hemlock",
     "Hazel",
     "Date"
-   ]
+   ],
+   "defs": {
+    "Spruce": {
+     "text": "A cone-bearing evergreen with short needles."
+    },
+    "Hemlock": {
+     "text": "An evergreen with flat needles and small cones."
+    },
+    "Larch": {
+     "text": "A cone-bearing tree that loses its needles in winter."
+    },
+    "Juniper": {
+     "text": "A cone-bearing shrub or tree with blue berry-like cones."
+    },
+    "Quince": {
+     "text": "A tree with hard, yellow fruit used in jelly."
+    },
+    "Persimmon": {
+     "text": "A tree with orange fruit that is sweet when soft."
+    },
+    "Medlar": {
+     "text": "A fruit tree whose fruit is eaten when very ripe."
+    },
+    "Loquat": {
+     "text": "A fruit tree with small yellow fruit."
+    },
+    "Hazel": {
+     "text": "A nut tree that grows hazelnuts."
+    },
+    "Chestnut": {
+     "text": "A nut tree whose nuts are roasted."
+    },
+    "Hickory": {
+     "text": "A hardwood tree whose nuts include pecans."
+    },
+    "Macadamia": {
+     "text": "A nut tree grown in Australia and Hawaii."
+    },
+    "Date": {
+     "text": "A palm tree with sweet fruit."
+    },
+    "Coconut": {
+     "text": "A palm with large, hard-shelled fruit."
+    },
+    "Sago": {
+     "text": "A palm whose trunk yields starch."
+    },
+    "Raffia": {
+     "text": "A palm whose leaf fibers are used for weaving."
+    },
+    "Magnolia": {
+     "text": "A tree with large, fragrant flowers."
+    },
+    "Dogwood": {
+     "text": "A tree with showy white or pink flowers in spring."
+    },
+    "Jacaranda": {
+     "text": "A tree with purple-blue trumpet flowers."
+    },
+    "Redbud": {
+     "text": "A small tree with pink-purple blossoms in early spring."
+    }
+   }
   },
   {
    "id": 1274,
@@ -3041,7 +6841,57 @@
    "herrings": [
     "Flute",
     "Charger"
-   ]
+   ],
+   "defs": {
+    "Antipasto": {
+     "text": "The Italian appetizer course."
+    },
+    "Entree": {
+     "text": "The main dish of a meal."
+    },
+    "Digestif": {
+     "text": "A drink served after a meal."
+    },
+    "Sorbet": {
+     "text": "A frozen, fruity dessert without milk."
+    },
+    "Charger": {
+     "text": "A large plate set under the dinner plate."
+    },
+    "Napkin ring": {
+     "text": "A band that holds a cloth napkin."
+    },
+    "Place card": {
+     "text": "A card showing where a guest sits."
+    },
+    "Salad fork": {
+     "text": "A small fork for eating salad."
+    },
+    "Flute": {
+     "text": "A tall, slim glass for sparkling wine."
+    },
+    "Snifter": {
+     "text": "A short, wide glass for brandy."
+    },
+    "Goblet": {
+     "text": "A large, stemmed glass."
+    },
+    "Coupe": {
+     "text": "A shallow, wide-bowled stemmed glass."
+    },
+    "Tureen": {
+     "text": "A deep, covered bowl for soup."
+    },
+    "Platter": {
+     "text": "A large flat dish for serving food."
+    },
+    "Gravy boat": {
+     "text": "A small pitcher for gravy."
+    },
+    "Ramekin": {
+     "text": "A small dish for baking and serving."
+    }
+   }
   },
   {
    "id": 1275,
@@ -3089,7 +6939,57 @@
     "Wings",
     "Apron",
     "Cue"
-   ]
+   ],
+   "defs": {
+    "Wings": {
+     "text": "The hidden side areas of a stage."
+    },
+    "Apron": {
+     "text": "The part of the stage that extends in front of the curtain."
+    },
+    "Proscenium": {
+     "text": "The arch that frames the stage opening."
+    },
+    "Fly loft": {
+     "text": "The space above the stage where scenery hangs."
+    },
+    "Stagehand": {
+     "text": "A person who moves scenery and props."
+    },
+    "Dramaturg": {
+     "text": "A person who researches and advises on a play's meaning."
+    },
+    "Usher": {
+     "text": "A person who seats the audience."
+    },
+    "Prompter": {
+     "text": "A person who feeds lines to actors who forget them."
+    },
+    "Blocking": {
+     "text": "Planning where actors stand and move on stage."
+    },
+    "Cue": {
+     "text": "A signal for an actor to speak or move, or for a light or sound change."
+    },
+    "Curtain call": {
+     "text": "When performers return to bow at the end."
+    },
+    "Ad lib": {
+     "text": "To improvise lines."
+    },
+    "Farce": {
+     "text": "A comedy of silly situations and mix-ups."
+    },
+    "Kabuki": {
+     "text": "A traditional Japanese theater with bold makeup and costumes."
+    },
+    "Vaudeville": {
+     "text": "A variety show of short acts, popular in the early 1900s."
+    },
+    "Mime": {
+     "text": "Acting without words, using gestures."
+    }
+   }
   },
   {
    "id": 1276,
@@ -3123,7 +7023,45 @@
       "Whiteout"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Sledding": {
+     "text": "Sliding down a snowy hill on a sled."
+    },
+    "Skiing": {
+     "text": "Gliding over snow on long, narrow boards attached to boots."
+    },
+    "Snowshoeing": {
+     "text": "Walking over deep snow on wide frames strapped to the feet."
+    },
+    "Ice fishing": {
+     "text": "Fishing through a hole cut in frozen water."
+    },
+    "Parka": {
+     "text": "A heavy, hooded winter coat."
+    },
+    "Earmuffs": {
+     "text": "Padded covers that keep ears warm."
+    },
+    "Scarf": {
+     "text": "A long strip of cloth wrapped around the neck for warmth in winter."
+    },
+    "Long johns": {
+     "text": "Warm, snug underwear covering the legs, worn under winter clothes."
+    },
+    "Frost": {
+     "text": "A thin coat of ice crystals on cold surfaces."
+    },
+    "Sleet": {
+     "text": "Frozen raindrops that bounce when they land."
+    },
+    "Flurry": {
+     "text": "A brief, light snowfall."
+    },
+    "Whiteout": {
+     "text": "A snowstorm so thick you cannot see."
+    }
+   }
   },
   {
    "id": 1277,
@@ -3162,7 +7100,45 @@
     "Cooper",
     "Fletcher",
     "Chandler"
-   ]
+   ],
+   "defs": {
+    "Cooper": {
+     "text": "A craftsman who makes barrels."
+    },
+    "Fletcher": {
+     "text": "A craftsman who makes arrows."
+    },
+    "Chandler": {
+     "text": "A person who makes or sells candles."
+    },
+    "Wainwright": {
+     "text": "A craftsman who builds wagons."
+    },
+    "Deckhand": {
+     "text": "A sailor who does basic work on a ship's deck."
+    },
+    "Navigator": {
+     "text": "The crew member who plots the ship's course."
+    },
+    "Helmsman": {
+     "text": "The sailor who steers the ship."
+    },
+    "Stoker": {
+     "text": "A crew member who tends a ship's furnace."
+    },
+    "Paramedic": {
+     "text": "A trained worker who gives emergency care."
+    },
+    "Midwife": {
+     "text": "A person trained to help with childbirth."
+    },
+    "Orderly": {
+     "text": "A hospital worker who helps move and care for patients."
+    },
+    "Phlebotomist": {
+     "text": "A health worker who draws blood."
+    }
+   }
   },
   {
    "id": 1278,
@@ -3219,7 +7195,69 @@
     "Hurricane",
     "Screwdriver",
     "Manhattan"
-   ]
+   ],
+   "defs": {
+    "Tom Collins": {
+     "text": "A tall gin drink with lemon juice, sugar, and soda water."
+    },
+    "Bramble": {
+     "text": "A gin cocktail with blackberry liqueur and lemon."
+    },
+    "French 75": {
+     "text": "A gin and champagne cocktail with lemon."
+    },
+    "Gin fizz": {
+     "text": "A gin cocktail with lemon, sugar, and soda."
+    },
+    "Daiquiri": {
+     "text": "A rum cocktail with lime juice and sugar."
+    },
+    "Mai tai": {
+     "text": "A rum cocktail with lime and orange flavors."
+    },
+    "Painkiller": {
+     "text": "A rum cocktail with pineapple, orange, and coconut cream."
+    },
+    "Hurricane": {
+     "text": "A fruity rum cocktail from New Orleans."
+    },
+    "Margarita": {
+     "text": "A tequila cocktail with lime and orange liqueur."
+    },
+    "Paloma": {
+     "text": "A tequila drink with grapefruit soda."
+    },
+    "Batanga": {
+     "text": "A tequila cocktail with cola and lime."
+    },
+    "El Diablo": {
+     "text": "A tequila cocktail with ginger beer and cassis."
+    },
+    "Manhattan": {
+     "text": "A whiskey cocktail with sweet vermouth and bitters."
+    },
+    "Boulevardier": {
+     "text": "A whiskey cocktail with sweet vermouth and Campari."
+    },
+    "Rob Roy": {
+     "text": "A Scotch whisky cocktail with sweet vermouth."
+    },
+    "Sazerac": {
+     "text": "A whiskey cocktail from New Orleans."
+    },
+    "Moscow mule": {
+     "text": "A vodka cocktail with ginger beer and lime."
+    },
+    "Cosmopolitan": {
+     "text": "A pink vodka cocktail with cranberry and lime."
+    },
+    "Screwdriver": {
+     "text": "A vodka and orange juice drink."
+    },
+    "Bloody Mary": {
+     "text": "A vodka cocktail with tomato juice and spices."
+    }
+   }
   },
   {
    "id": 1279,
@@ -3253,7 +7291,45 @@
       "Loop"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Moon": {
+     "text": "As in over the moon. Extremely happy."
+    },
+    "Hill": {
+     "text": "As in over the hill. Past one's prime."
+    },
+    "Top": {
+     "text": "As in over the top. Excessive or too much."
+    },
+    "Rainbow": {
+     "text": "As in over the rainbow, a dreamy faraway place in a song."
+    },
+    "Weather": {
+     "text": "As in \"under the ___\", feeling sick."
+    },
+    "Radar": {
+     "text": "As in \"under the ___\", going unnoticed."
+    },
+    "Table": {
+     "text": "As in under the table. Done secretly."
+    },
+    "Knife": {
+     "text": "As in \"under the ___\", having surgery."
+    },
+    "Blue": {
+     "text": "As in \"out of the ___\", unexpectedly."
+    },
+    "Woods": {
+     "text": "As in \"out of the ___\", no longer in danger."
+    },
+    "Question": {
+     "text": "As in out of the question. Impossible."
+    },
+    "Loop": {
+     "text": "As in \"out of the ___\", not informed about what is happening."
+    }
+   }
   },
   {
    "id": 1280,
@@ -3296,7 +7372,57 @@
       "Ground"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Nose": {
+     "text": "A body part that drips when you have a cold."
+    },
+    "Mascara": {
+     "text": "Makeup that runs when it smears."
+    },
+    "Tights": {
+     "text": "Stockings that run when they get a long snag."
+    },
+    "Errand": {
+     "text": "A task you run to do a small job."
+    },
+    "Balloon": {
+     "text": "A thing you pop so it bursts."
+    },
+    "Question": {
+     "text": "A thing you pop by asking it suddenly."
+    },
+    "Collar": {
+     "text": "A thing you pop by turning it up."
+    },
+    "Cork": {
+     "text": "A thing you pop to open a bottle."
+    },
+    "Joke": {
+     "text": "A thing you crack by telling it."
+    },
+    "Knuckles": {
+     "text": "Finger joints you crack by pressing."
+    },
+    "Whip": {
+     "text": "A thing you crack to make a loud snap."
+    },
+    "Smile": {
+     "text": "A thing you crack by briefly grinning."
+    },
+    "Leg": {
+     "text": "A thing you break when a bone snaps."
+    },
+    "Ranks": {
+     "text": "A thing you break by leaving a group's line-up."
+    },
+    "Silence": {
+     "text": "A thing you break by speaking up."
+    },
+    "Ground": {
+     "text": "A thing you break to begin a building project."
+    }
+   }
   },
   {
    "id": 1281,
@@ -3339,7 +7465,57 @@
       "Jaggery"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Garam masala": {
+     "text": "An Indian blend of warming ground spices."
+    },
+    "Za'atar": {
+     "text": "A Middle Eastern blend of thyme, sumac, and sesame."
+    },
+    "Berbere": {
+     "text": "An Ethiopian spice blend with chili."
+    },
+    "Five spice": {
+     "text": "A Chinese blend of five warm spices."
+    },
+    "Green": {
+     "text": "Peppercorns picked unripe and soft."
+    },
+    "White": {
+     "text": "Peppercorns with the dark skin removed."
+    },
+    "Szechuan": {
+     "text": "A numbing, citrusy peppercorn."
+    },
+    "Long": {
+     "text": "A spicy peppercorn from a vine, shaped like a catkin."
+    },
+    "Kosher": {
+     "text": "A coarse-grained salt used in cooking."
+    },
+    "Sea": {
+     "text": "Salt made by drying seawater."
+    },
+    "Himalayan": {
+     "text": "A pink salt mined near the Himalayas."
+    },
+    "Fleur de sel": {
+     "text": "A delicate French sea salt used to finish dishes."
+    },
+    "Turbinado": {
+     "text": "A raw sugar with pale gold crystals."
+    },
+    "Demerara": {
+     "text": "A light brown sugar with large, golden crystals."
+    },
+    "Muscovado": {
+     "text": "A dark, sticky, unrefined sugar."
+    },
+    "Jaggery": {
+     "text": "A brown sugar from sugarcane juice or palm sap in South Asia."
+    }
+   }
   },
   {
    "id": 1282,
@@ -3396,7 +7572,69 @@
     "Princess",
     "Emerald",
     "Chuck"
-   ]
+   ],
+   "defs": {
+    "Princess": {
+     "text": "A square diamond cut."
+    },
+    "Cushion": {
+     "text": "A diamond cut with rounded corners, like a pillow."
+    },
+    "Emerald": {
+     "text": "A rectangular diamond cut with step-like sides."
+    },
+    "Marquise": {
+     "text": "A diamond cut with pointed ends, like a boat."
+    },
+    "Brisket": {
+     "text": "A beef cut from the chest."
+    },
+    "Flank": {
+     "text": "A lean, flat beef cut from the belly."
+    },
+    "Chuck": {
+     "text": "A beef cut from the shoulder area."
+    },
+    "Sirloin": {
+     "text": "A tender cut of beef from the back."
+    },
+    "Buzz": {
+     "text": "A very short haircut with clippers."
+    },
+    "Crew": {
+     "text": "A short haircut with tapered sides."
+    },
+    "Pompadour": {
+     "text": "A haircut with the hair swept up high at the front."
+    },
+    "Undercut": {
+     "text": "A haircut with short sides and longer hair on top."
+    },
+    "Ham": {
+     "text": "A pork cut from the hind leg."
+    },
+    "Hock": {
+     "text": "A pork cut from the lower leg joint."
+    },
+    "Belly": {
+     "text": "The fatty underside cut of pork, used for bacon."
+    },
+    "Jowl": {
+     "text": "A pork cut from the cheek."
+    },
+    "Quarter-sawn": {
+     "text": "A way of cutting lumber for straight grain."
+    },
+    "Rift": {
+     "text": "A way of cutting lumber to give straight, tight grain."
+    },
+    "Plain-sawn": {
+     "text": "The most common cut of lumber, with cathedral-shaped grain."
+    },
+    "Live edge": {
+     "text": "A lumber cut that keeps the tree's natural edge."
+    }
+   }
   },
   {
    "id": 1283,
@@ -3442,7 +7680,57 @@
    ],
    "herrings": [
     "Noodle"
-   ]
+   ],
+   "defs": {
+    "Charcoal": {
+     "text": "A grill that burns solid black fuel."
+    },
+    "Kamado": {
+     "text": "A ceramic egg-shaped cooker."
+    },
+    "Smoker": {
+     "text": "A cooker that slowly cooks food in smoke."
+    },
+    "Hibachi": {
+     "text": "A small, portable Japanese charcoal grill."
+    },
+    "Noodle": {
+     "text": "A long foam tube used for floating in a pool."
+    },
+    "Diving board": {
+     "text": "A springy board for jumping into a pool."
+    },
+    "Ladder": {
+     "text": "Steps for climbing out of a pool."
+    },
+    "Skimmer": {
+     "text": "A net or basket that removes leaves from pool water."
+    },
+    "Cornhole": {
+     "text": "A yard game of tossing bean bags at a slanted board with a hole."
+    },
+    "Horseshoes": {
+     "text": "A game of tossing metal U-shapes at a stake."
+    },
+    "Croquet": {
+     "text": "A lawn game of hitting balls through hoops with mallets."
+    },
+    "Bocce": {
+     "text": "An Italian lawn game of rolling balls toward a small target ball."
+    },
+    "Gnome": {
+     "text": "A small statue of a bearded little man placed in gardens."
+    },
+    "Birdbath": {
+     "text": "A shallow basin of water for birds."
+    },
+    "Trellis": {
+     "text": "A lattice frame for climbing plants."
+    },
+    "Wind chime": {
+     "text": "A set of hanging tubes that ring in the breeze."
+    }
+   }
   },
   {
    "id": 1284,
@@ -3477,7 +7765,45 @@
      ]
     }
    ],
-   "note": "swan, duck, donkey, cat / swan, donkey, fox, pig / alpaca, hare, hawk, kangaroo"
+   "note": "swan, duck, donkey, cat / swan, donkey, fox, pig / alpaca, hare, hawk, kangaroo",
+   "defs": {
+    "Cob": {
+     "text": "A male swan."
+    },
+    "Drake": {
+     "text": "A male duck."
+    },
+    "Jack": {
+     "text": "A male donkey."
+    },
+    "Tom": {
+     "text": "A male cat or turkey."
+    },
+    "Pen": {
+     "text": "A female swan."
+    },
+    "Jenny": {
+     "text": "A female donkey."
+    },
+    "Vixen": {
+     "text": "A female fox."
+    },
+    "Sow": {
+     "text": "A female pig."
+    },
+    "Cria": {
+     "text": "A baby llama or alpaca."
+    },
+    "Leveret": {
+     "text": "A young hare."
+    },
+    "Eyas": {
+     "text": "A young hawk or falcon."
+    },
+    "Joey": {
+     "text": "A baby kangaroo."
+    }
+   }
   },
   {
    "id": 1285,
@@ -3515,7 +7841,45 @@
    "herrings": [
     "Mammoth",
     "Fleet"
-   ]
+   ],
+   "defs": {
+    "Vast": {
+     "text": "Very wide in extent, like an ocean."
+    },
+    "Hefty": {
+     "text": "Large and heavy."
+    },
+    "Jumbo": {
+     "text": "Very large, bigger than usual."
+    },
+    "Mammoth": {
+     "text": "Huge, like the extinct elephant."
+    },
+    "Petite": {
+     "text": "Small and slight in size."
+    },
+    "Wee": {
+     "text": "Very small, in a cute way."
+    },
+    "Puny": {
+     "text": "Small and weak."
+    },
+    "Minuscule": {
+     "text": "Extremely tiny."
+    },
+    "Brisk": {
+     "text": "Quick and energetic."
+    },
+    "Fleet": {
+     "text": "Swift."
+    },
+    "Nimble": {
+     "text": "Quick and light on one's feet."
+    },
+    "Rapid": {
+     "text": "Happening in a short time."
+    }
+   }
   },
   {
    "id": 1286,
@@ -3552,7 +7916,45 @@
    ],
    "herrings": [
     "Tang"
-   ]
+   ],
+   "defs": {
+    "Victorian": {
+     "text": "The period of Queen Victoria's reign in the 1800s."
+    },
+    "Edwardian": {
+     "text": "The period of King Edward VII's reign in the early 1900s."
+    },
+    "Regency": {
+     "text": "A period in early 1800s Britain when the Prince of Wales ruled for his father."
+    },
+    "Georgian": {
+     "text": "The period of the first four King Georges in Britain."
+    },
+    "Ming": {
+     "text": "A Chinese dynasty known for its porcelain and the Forbidden City."
+    },
+    "Tang": {
+     "text": "A Chinese dynasty known as a golden age of poetry and art."
+    },
+    "Qing": {
+     "text": "The last Chinese dynasty, which ended in 1912."
+    },
+    "Han": {
+     "text": "A Chinese dynasty that ruled from 206 BC to AD 220."
+    },
+    "Edo": {
+     "text": "A Japanese era when the Tokugawa shoguns ruled from Edo."
+    },
+    "Meiji": {
+     "text": "A Japanese era when the country modernized, from 1868."
+    },
+    "Heian": {
+     "text": "A Japanese era noted for court culture, with its capital at Kyoto."
+    },
+    "Showa": {
+     "text": "The Japanese era of Emperor Hirohito's reign."
+    }
+   }
   },
   {
    "id": 1287,
@@ -3599,7 +8001,57 @@
    "herrings": [
     "Kitten",
     "Chelsea"
-   ]
+   ],
+   "defs": {
+    "Chelsea": {
+     "text": "An ankle boot with elastic side panels."
+    },
+    "Wellington": {
+     "text": "A waterproof rubber boot that reaches the knee."
+    },
+    "Cowboy": {
+     "text": "A boot with a pointed toe and a raised heel, western style."
+    },
+    "Combat": {
+     "text": "A sturdy lace-up boot that originated with soldiers."
+    },
+    "Gladiator": {
+     "text": "A sandal with straps that wrap up the leg."
+    },
+    "Huarache": {
+     "text": "A woven leather sandal from Mexico."
+    },
+    "Slide": {
+     "text": "A backless sandal with a wide strap across the foot."
+    },
+    "Thong": {
+     "text": "A flat sandal held on by a strap between the toes."
+    },
+    "Stiletto": {
+     "text": "A very high heel with a thin, sharp spike."
+    },
+    "Kitten": {
+     "text": "A short, slim heel about one to two inches tall."
+    },
+    "Wedge": {
+     "text": "A heel that forms one solid piece with the sole."
+    },
+    "Block": {
+     "text": "A thick, chunky square heel."
+    },
+    "Insole": {
+     "text": "The inside bottom of a shoe."
+    },
+    "Eyelet": {
+     "text": "A small hole in a shoe through which the lace passes."
+    },
+    "Welt": {
+     "text": "A strip of leather stitched between a shoe's upper and sole."
+    },
+    "Vamp": {
+     "text": "The front part of a shoe covering the toes and instep."
+    }
+   }
   },
   {
    "id": 1288,
@@ -3643,7 +8095,147 @@
      ]
     }
    ],
-   "note": "cape, isle, peak, vale / oven, range, hob, iron / earl, dame, sultan, king / rho, tau, delta, xi"
+   "note": "cape, isle, peak, vale / oven, range, hob, iron / earl, dame, sultan, king / rho, tau, delta, xi",
+   "defs": {
+    "Escape": {
+     "text": "To get free. Hides CAPE.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Aisle": {
+     "text": "A passage between rows of seats or shelves. Hides ISLE.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Speak": {
+     "text": "To talk. Hides PEAK.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Valet": {
+     "text": "A person who parks cars or helps with clothing. Hides VALE.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Woven": {
+     "text": "Made by crossing threads. Hides OVEN.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Orange": {
+     "text": "A round, juicy citrus fruit. Hides RANGE.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Hobby": {
+     "text": "An activity done for fun. Hides HOB.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Ironic": {
+     "text": "Marked by a surprising twist. Hides IRON.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Pearl": {
+     "text": "A round gem made by an oyster. Hides EARL.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Madame": {
+     "text": "A French title for a woman. Hides DAME.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Sultana": {
+     "text": "A kind of raisin. Hides SULTAN.",
+     "mark": [
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    "Smirking": {
+     "text": "Smiling in a smug way. Hides KING.",
+     "mark": [
+      [
+       4,
+       8
+      ]
+     ]
+    },
+    "Rhombus": {
+     "text": "A diamond-shaped figure with four equal sides. Hides RHO.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Restaurant": {
+     "text": "A place to eat out. Hides TAU.",
+     "mark": [
+      [
+       3,
+       6
+      ]
+     ]
+    },
+    "Deltoid": {
+     "text": "Relating to a triangular shoulder muscle. (No Greek letter hides inside.)"
+    },
+    "Taxing": {
+     "text": "Very demanding. Hides XI.",
+     "mark": [
+      [
+       2,
+       4
+      ]
+     ]
+    }
+   }
   },
   {
    "id": 1289,
@@ -3686,7 +8278,57 @@
       "Mushroom"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Hoisin": {
+     "text": "A sweet, thick Chinese sauce made from soybeans."
+    },
+    "Oyster": {
+     "text": "A savory Asian sauce made from oyster extract."
+    },
+    "Teriyaki": {
+     "text": "A sweet Japanese soy glaze."
+    },
+    "Ponzu": {
+     "text": "A tangy Japanese sauce of citrus and soy."
+    },
+    "Carolina": {
+     "text": "A barbecue style with vinegar or mustard sauces."
+    },
+    "Memphis": {
+     "text": "A barbecue style known for dry-rubbed ribs."
+    },
+    "Kansas City": {
+     "text": "A barbecue style with a thick, sweet, tomato-based sauce."
+    },
+    "Texas": {
+     "text": "A barbecue style centered on slow-smoked beef brisket."
+    },
+    "Ranch": {
+     "text": "A creamy, herby buttermilk salad dressing."
+    },
+    "Vinaigrette": {
+     "text": "A dressing of oil and vinegar."
+    },
+    "Blue cheese": {
+     "text": "A tangy, creamy salad dressing made with crumbled veined cheese."
+    },
+    "Italian": {
+     "text": "A tangy oil-and-vinegar salad dressing flavored with herbs."
+    },
+    "Giblet": {
+     "text": "A gravy made with bird organ meats."
+    },
+    "Sausage": {
+     "text": "A creamy gravy with crumbled pork, served on biscuits."
+    },
+    "Brown": {
+     "text": "A gravy made from meat drippings."
+    },
+    "Mushroom": {
+     "text": "A gravy with sliced mushrooms."
+    }
+   }
   },
   {
    "id": 1290,
@@ -3720,7 +8362,45 @@
       "Stroke"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Bow": {
+     "text": "Completes RAINBOW, an arc of colors in the sky."
+    },
+    "Coat": {
+     "text": "Completes RAINCOAT, a waterproof jacket."
+    },
+    "Check": {
+     "text": "Completes RAIN CHECK, a promise to do something later."
+    },
+    "Forest": {
+     "text": "Completes RAINFOREST, a dense tropical woodland."
+    },
+    "Flake": {
+     "text": "Completes SNOWFLAKE, a single crystal of snow."
+    },
+    "Plow": {
+     "text": "Completes Snow___: snowplow, a truck that clears roads."
+    },
+    "Drift": {
+     "text": "Completes Snow___: snowdrift, a pile of snow blown by wind."
+    },
+    "Ball": {
+     "text": "Completes SNOWBALL, a ball of packed snow."
+    },
+    "Burn": {
+     "text": "Completes SUNBURN. To be damaged by fire or heat."
+    },
+    "Dial": {
+     "text": "Completes SUNDIAL. The face of a clock or phone."
+    },
+    "Tan": {
+     "text": "Completes SUNTAN, skin darkened by the sun."
+    },
+    "Stroke": {
+     "text": "Completes Sun___: sunstroke, illness from too much heat."
+    }
+   }
   },
   {
    "id": 1291,
@@ -3763,7 +8443,57 @@
       "Nitrous"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Sulfuric": {
+     "text": "An acid used in car batteries and industry."
+    },
+    "Nitric": {
+     "text": "A strong acid used to make fertilizer."
+    },
+    "Hydrochloric": {
+     "text": "A strong acid found in the stomach."
+    },
+    "Formic": {
+     "text": "The acid in ant stings."
+    },
+    "Ammonia": {
+     "text": "A pungent gas dissolved in water to make a cleaner."
+    },
+    "Lye": {
+     "text": "A strong, harsh base used to make soap."
+    },
+    "Baking soda": {
+     "text": "A mild base used in baking and cleaning."
+    },
+    "Caustic soda": {
+     "text": "Another name for lye."
+    },
+    "Bronze": {
+     "text": "An alloy of copper and tin."
+    },
+    "Pewter": {
+     "text": "An alloy mostly of tin."
+    },
+    "Brass": {
+     "text": "An alloy of copper and zinc."
+    },
+    "Solder": {
+     "text": "A metal alloy melted to join other metals."
+    },
+    "Ozone": {
+     "text": "A gas with three oxygen atoms."
+    },
+    "Methane": {
+     "text": "A gas with one carbon atom and four hydrogen atoms."
+    },
+    "Propane": {
+     "text": "A gas used as fuel for grills."
+    },
+    "Nitrous": {
+     "text": "Short for nitrous oxide, laughing gas."
+    }
+   }
   },
   {
    "id": 1292,
@@ -3797,7 +8527,45 @@
       "Clam"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Walleye": {
+     "text": "A freshwater fish prized for its flavor, with large glassy eyes."
+    },
+    "Crappie": {
+     "text": "A freshwater panfish popular with anglers."
+    },
+    "Bluegill": {
+     "text": "A small freshwater sunfish with a dark flap on its gill."
+    },
+    "Muskie": {
+     "text": "A large, toothy freshwater fish of North America."
+    },
+    "Grouper": {
+     "text": "A large saltwater fish with a big mouth."
+    },
+    "Snapper": {
+     "text": "A pink or red saltwater fish popular for eating."
+    },
+    "Halibut": {
+     "text": "A big, flat ocean fish."
+    },
+    "Tarpon": {
+     "text": "A large, silvery saltwater game fish."
+    },
+    "Scallop": {
+     "text": "A shellfish with a fan-shaped shell."
+    },
+    "Oyster": {
+     "text": "A shellfish with a rough shell; some make pearls."
+    },
+    "Mussel": {
+     "text": "A shellfish with a dark, oblong shell."
+    },
+    "Clam": {
+     "text": "A shellfish with two hinged shells that lives buried in sand."
+    }
+   }
   },
   {
    "id": 1293,
@@ -3831,7 +8599,45 @@
       "Cast"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Floss": {
+     "text": "Thread used to clean between teeth."
+    },
+    "Drill": {
+     "text": "A tool that removes decay from a tooth."
+    },
+    "Cavity": {
+     "text": "A hole in a tooth caused by decay."
+    },
+    "Braces": {
+     "text": "Wires and brackets that straighten teeth."
+    },
+    "Pet carrier": {
+     "text": "A box or crate used to take an animal to the vet."
+    },
+    "Flea collar": {
+     "text": "A collar that keeps fleas off a pet."
+    },
+    "Spay": {
+     "text": "A surgery that prevents a female animal from having young."
+    },
+    "Neuter": {
+     "text": "A surgery that prevents a male animal from having young."
+    },
+    "Flu shot": {
+     "text": "A vaccine that protects against influenza."
+    },
+    "Blood test": {
+     "text": "A lab test on a sample of blood."
+    },
+    "Prescription": {
+     "text": "A written order for medicine from a doctor."
+    },
+    "Cast": {
+     "text": "A hard wrap that holds a broken bone in place."
+    }
+   }
   },
   {
    "id": 1294,
@@ -3865,7 +8671,45 @@
       "Ace"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Snow": {
+     "text": "Completes ___man: snowman."
+    },
+    "Middle": {
+     "text": "Completes ___man: middleman, a go-between."
+    },
+    "Chair": {
+     "text": "Completes ___man: chairman, the head of a meeting."
+    },
+    "Hang": {
+     "text": "Completes ___man: hangman, a word-guessing game."
+    },
+    "Hole": {
+     "text": "Completes Man___: manhole, a covered opening to a sewer."
+    },
+    "Go": {
+     "text": "Completes Man___: mango, a sweet tropical fruit."
+    },
+    "Kind": {
+     "text": "Completes Man___: mankind, all people."
+    },
+    "Tra": {
+     "text": "Completes Man___: mantra, a repeated word or phrase."
+    },
+    "U": {
+     "text": "Completes Men___: menu, a list of food choices."
+    },
+    "Tor": {
+     "text": "Completes Men___: mentor, a trusted teacher."
+    },
+    "Tal": {
+     "text": "Completes Men___: mental, of the mind."
+    },
+    "Ace": {
+     "text": "Completes Men___: menace, a threat."
+    }
+   }
   },
   {
    "id": 1295,
@@ -3899,7 +8743,45 @@
       "Jump rope"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Recorder": {
+     "text": "A simple flute played in school music classes."
+    },
+    "Sheet music": {
+     "text": "Printed pages of musical notes."
+    },
+    "Tambourine": {
+     "text": "A small hand drum with jingles around its edge."
+    },
+    "Triangle": {
+     "text": "A small metal percussion instrument that rings when struck."
+    },
+    "Easel": {
+     "text": "A stand that holds a canvas."
+    },
+    "Watercolors": {
+     "text": "Paints mixed with water."
+    },
+    "Sketchbook": {
+     "text": "A book of blank pages for drawing."
+    },
+    "Smock": {
+     "text": "A loose shirt worn over clothes to keep paint off."
+    },
+    "Dodgeball": {
+     "text": "A game of throwing balls to hit others."
+    },
+    "Whistle": {
+     "text": "A small tool blown to make a shrill sound."
+    },
+    "Bleachers": {
+     "text": "Rows of benches for watching a game."
+    },
+    "Jump rope": {
+     "text": "A rope swung over the head and jumped."
+    }
+   }
   },
   {
    "id": 1296,
@@ -3954,7 +8836,69 @@
    ],
    "herrings": [
     "Ceres"
-   ]
+   ],
+   "defs": {
+    "Vesta": {
+     "text": "The Roman goddess of the hearth."
+    },
+    "Ceres": {
+     "text": "The Roman goddess of grain."
+    },
+    "Janus": {
+     "text": "The Roman two-faced god of doors and beginnings."
+    },
+    "Bacchus": {
+     "text": "Roman god of wine and festivity."
+    },
+    "Baldur": {
+     "text": "The Norse god of light."
+    },
+    "Heimdall": {
+     "text": "The Norse watchman of the gods."
+    },
+    "Frigg": {
+     "text": "The Norse goddess of marriage, wife of Odin."
+    },
+    "Njord": {
+     "text": "The Norse god of the sea and wind."
+    },
+    "Thoth": {
+     "text": "The Egyptian god of writing and wisdom."
+    },
+    "Osiris": {
+     "text": "The Egyptian god of the afterlife."
+    },
+    "Sekhmet": {
+     "text": "The Egyptian lioness goddess of war and healing."
+    },
+    "Bastet": {
+     "text": "The Egyptian goddess of cats."
+    },
+    "Ganesha": {
+     "text": "The elephant-headed Hindu god of beginnings."
+    },
+    "Vishnu": {
+     "text": "The Hindu god who preserves the universe."
+    },
+    "Lakshmi": {
+     "text": "The Hindu goddess of wealth."
+    },
+    "Shiva": {
+     "text": "The Hindu god of destruction and renewal."
+    },
+    "Amaterasu": {
+     "text": "The Japanese sun goddess."
+    },
+    "Susanoo": {
+     "text": "The Japanese god of storms and the sea."
+    },
+    "Inari": {
+     "text": "The Japanese god of rice and foxes."
+    },
+    "Raijin": {
+     "text": "The Japanese god of thunder."
+    }
+   }
   },
   {
    "id": 1297,
@@ -3979,7 +8923,33 @@
       "Cannonball"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Trailhead": {
+     "text": "The starting point of a hiking trail."
+    },
+    "Backpack": {
+     "text": "A bag carried on the back with supplies."
+    },
+    "Canteen": {
+     "text": "A portable container for carrying drinking water."
+    },
+    "Blister": {
+     "text": "A bubble on the skin from rubbing."
+    },
+    "Goggles": {
+     "text": "Tight glasses that keep water out of the eyes."
+    },
+    "Pool deck": {
+     "text": "The area around a swimming pool."
+    },
+    "Floaties": {
+     "text": "Inflatable bands worn on the arms for floating."
+    },
+    "Cannonball": {
+     "text": "A jump into water with knees tucked."
+    }
+   }
   },
   {
    "id": 1298,
@@ -4035,7 +9005,69 @@
    "herrings": [
     "Atari",
     "Chow"
-   ]
+   ],
+   "defs": {
+    "Zugzwang": {
+     "text": "In chess, a position where any move makes things worse."
+    },
+    "Stalemate": {
+     "text": "In chess, a draw when a player cannot move but is not in check."
+    },
+    "Fianchetto": {
+     "text": "In chess, developing a bishop to the long diagonal."
+    },
+    "En prise": {
+     "text": "In chess, a piece that can be captured."
+    },
+    "Atari": {
+     "text": "In Go, a stone or group that is one move from capture."
+    },
+    "Ko": {
+     "text": "In Go, a rule that stops endless capture repetition."
+    },
+    "Sente": {
+     "text": "In Go, the initiative; a move the opponent must answer."
+    },
+    "Gote": {
+     "text": "In Go, giving up the initiative."
+    },
+    "Gammon": {
+     "text": "In backgammon, a win worth double."
+    },
+    "Pip": {
+     "text": "In backgammon, a dot on a die, or one step of movement."
+    },
+    "Blot": {
+     "text": "In backgammon, a single checker left open to capture."
+    },
+    "Bear off": {
+     "text": "In backgammon, to remove checkers from the board at the end."
+    },
+    "Pung": {
+     "text": "In mahjong, a set of three identical tiles."
+    },
+    "Kong": {
+     "text": "In mahjong, a set of four identical tiles."
+    },
+    "Chow": {
+     "text": "In mahjong, a run of three tiles in order."
+    },
+    "Dragon": {
+     "text": "In mahjong, a special honor tile."
+    },
+    "Slam": {
+     "text": "In bridge, a bid to win almost all the tricks."
+    },
+    "Ruff": {
+     "text": "In bridge, to play a trump card on a suit you cannot follow."
+    },
+    "Finesse": {
+     "text": "In bridge, a play that tries to win a trick with a lower card."
+    },
+    "Notrump": {
+     "text": "In bridge, a bid in which no suit is trump."
+    }
+   }
   },
   {
    "id": 1299,
@@ -4078,7 +9110,57 @@
       "GABA"
      ]
     }
-   ]
+   ],
+   "defs": {
+    "Insulin": {
+     "text": "A hormone that controls blood sugar."
+    },
+    "Cortisol": {
+     "text": "A hormone released in response to stress."
+    },
+    "Melatonin": {
+     "text": "A hormone that helps control sleep."
+    },
+    "Estrogen": {
+     "text": "A hormone linked to female development."
+    },
+    "Plasma": {
+     "text": "The liquid part of blood."
+    },
+    "Platelet": {
+     "text": "A tiny blood cell that helps blood clot."
+    },
+    "Hemoglobin": {
+     "text": "The protein in red blood cells that carries oxygen."
+    },
+    "White cell": {
+     "text": "A blood cell that fights infection."
+    },
+    "Niacin": {
+     "text": "Vitamin B3."
+    },
+    "Biotin": {
+     "text": "Vitamin B7."
+    },
+    "Folate": {
+     "text": "Vitamin B9."
+    },
+    "Riboflavin": {
+     "text": "Vitamin B2."
+    },
+    "Dopamine": {
+     "text": "A brain chemical linked to pleasure and motivation."
+    },
+    "Serotonin": {
+     "text": "A brain chemical linked to mood."
+    },
+    "Glutamate": {
+     "text": "The main brain chemical that excites nerve cells."
+    },
+    "GABA": {
+     "text": "A brain chemical that calms nerve cells."
+    }
+   }
   },
   {
    "id": 1300,
@@ -4122,7 +9204,153 @@
      ]
     }
    ],
-   "note": "ape, bear, hare, otter / asp, boa, croc, adder / ling, gar, sole, char / ewe, pig, hen, cow"
+   "note": "ape, bear, hare, otter / asp, boa, croc, adder / ling, gar, sole, char / ewe, pig, hen, cow",
+   "defs": {
+    "Paper": {
+     "text": "A thin sheet for writing on. Hides APE.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Bearing": {
+     "text": "The way a person carries themselves. Hides BEAR.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Share": {
+     "text": "To give a part to others. Hides HARE.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    "Hotter": {
+     "text": "Having more heat. Hides OTTER.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Grasp": {
+     "text": "To seize with the hand. Hides ASP.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Boast": {
+     "text": "To brag. Hides BOA.",
+     "mark": [
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    "Crochet": {
+     "text": "Making fabric with a hooked needle. Hides CROC.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Ladder": {
+     "text": "A frame with rungs for climbing. Hides ADDER.",
+     "mark": [
+      [
+       1,
+       6
+      ]
+     ]
+    },
+    "Darling": {
+     "text": "A beloved person. Hides LING.",
+     "mark": [
+      [
+       3,
+       7
+      ]
+     ]
+    },
+    "Cigar": {
+     "text": "A roll of tobacco leaves. Hides GAR.",
+     "mark": [
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    "Insolent": {
+     "text": "Rude and disrespectful. Hides SOLE.",
+     "mark": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    "Charm": {
+     "text": "A quality that attracts people. Hides CHAR.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    "Jewel": {
+     "text": "A precious gem. Hides EWE.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Spigot": {
+     "text": "A faucet. Hides PIG.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "When": {
+     "text": "At what time. Hides HEN.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    "Scowl": {
+     "text": "A frown of anger. Hides COW.",
+     "mark": [
+      [
+       1,
+       4
+      ]
+     ]
+    }
+   }
   }
  ]
 }
