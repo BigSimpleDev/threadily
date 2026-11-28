@@ -256,7 +256,8 @@ export function entryProblems(tile, text, mark, categoryName) {
     if (!pat) return out;
     if (pat.mark && !mark) out.push(`"${categoryName}" needs the hidden part marked, e.g. "${tile}: [${tile.slice(0, 2)}]${tile.slice(2)} | …"`);
     // "Hides BAT": the mark must be that word.
-    const target = pat.kind === 'hides' ? categoryName.match(/\b([A-Z]{2,})\b/)?.[1] : null;
+    // Only "Hides BAT"-style names name the hidden word; "Hides a NATO letter" describes a class.
+    const target = pat.kind === 'hides' ? categoryName.match(/^Hides\s+([A-Z]{2,})\b/)?.[1] : null;
     if (target && mark && letters(markedText(tile, mark)) !== letters(target)) {
         out.push(`marked "${markedText(tile, mark)}" isn't ${target}`);
     }
