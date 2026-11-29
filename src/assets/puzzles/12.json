@@ -808,28 +808,28 @@
      "text": "As in DRUMSTICK, a stick for beating a drum, or a chicken leg."
     },
     "Pan": {
-     "text": "Completes PANCAKE. A flat metal pot for cooking."
+     "text": "Completes PANCAKE, a flat, round cake of batter cooked on a griddle."
     },
     "Cup": {
-     "text": "Completes CUPCAKE. A small drinking container."
+     "text": "Completes CUPCAKE, a small cake baked in a paper cup."
     },
     "Fruit": {
      "text": "As in FRUITCAKE, a dense cake with dried fruit and nuts."
     },
     "Pound": {
-     "text": "Completes POUNDCAKE. A unit of weight."
+     "text": "Completes POUNDCAKE, a rich, dense butter cake."
     },
     "Foot": {
      "text": "As in FOOTBALL, a team sport with an oval ball."
     },
     "Snow": {
-     "text": "Completes SNOWBALL. Frozen flakes that fall in winter."
+     "text": "Completes SNOWBALL, a ball of packed snow for throwing."
     },
     "Meat": {
-     "text": "Completes MEATBALL. Food from animals."
+     "text": "Completes MEATBALL, ground meat shaped into a ball."
     },
     "Pin": {
-     "text": "Pinball, an arcade game with a metal ball."
+     "text": "Completes PINBALL, an arcade game with a metal ball."
     }
    }
   },
@@ -4745,7 +4745,7 @@
      "text": "A bright blue star in Orion."
     },
     "Juno": {
-     "text": "A NASA probe that orbits Jupiter."
+     "text": "A NASA probe sent to study Jupiter from orbit."
     },
     "Cassini": {
      "text": "A NASA probe that studied Saturn and its moons."
@@ -5946,7 +5946,7 @@
      ]
     },
     "Beetle": {
-     "text": "Hides BEET, a vegetable.",
+     "text": "An insect with hard wing covers. Hides BEET, a vegetable.",
      "mark": [
       [
        0,
@@ -6939,7 +6939,7 @@
      "text": "A pressurized suit that keeps an astronaut alive outside."
     },
     "Helmet": {
-     "text": "A protective hard hat; on a spacesuit, it holds air."
+     "text": "The clear, sealed headgear of a spacesuit that holds air and protects an astronaut."
     },
     "Visor": {
      "text": "A clear or tinted shield on an astronaut's helmet."
@@ -8761,10 +8761,10 @@
      "text": "As in STAINED GLASS, colored glass used in church windows."
     },
     "Flash": {
-     "text": "Completes FLASHLIGHT. A sudden bright burst."
+     "text": "Completes FLASHLIGHT, a small handheld electric torch."
     },
     "Spot": {
-     "text": "Completes SPOTLIGHT. A small mark or dot."
+     "text": "Completes SPOTLIGHT, a bright beam that lights one area."
     },
     "Moon": {
      "text": "As in \"Moonlight\", the glow from the Moon."
@@ -8833,13 +8833,13 @@
    ],
    "defs": {
     "Mile": {
-     "text": "Completes MILESTONE. A unit of distance."
+     "text": "Completes MILESTONE, a marker showing distance along a road."
     },
     "Brim": {
      "text": "As in BRIMSTONE, an old word for sulfur."
     },
     "Cobble": {
-     "text": "Completes COBBLESTONE. To put together roughly."
+     "text": "Completes COBBLESTONE, a rounded stone used to pave old streets."
     },
     "Kidney": {
      "text": "As in KIDNEY STONE, a hard lump that forms in the kidney."
@@ -9280,7 +9280,7 @@
      "text": "Sounds like FRANC, the old money of France and the money of Switzerland."
     },
     "Feat": {
-     "text": "Sounds like FOOT, a unit of length."
+     "text": "Sounds like FEET, the plural of foot, a unit of length."
     },
     "What": {
      "text": "Sounds like WATT, a unit of power."
@@ -9295,7 +9295,7 @@
      "text": "Sounds like GRILL, to cook over a flame."
     },
     "Based": {
-     "text": "Sounds like BASTED, brushed with juices while cooking."
+     "text": "Sounds like BASTE, to brush with juices while cooking."
     },
     "Seer": {
      "text": "Sounds like SEAR, to brown quickly at high heat."
@@ -9506,7 +9506,7 @@
      ]
     },
     "Tension": {
-     "text": "Starts with TEN, a number.",
+     "text": "Mental or physical strain. Starts with TEN, a number.",
      "mark": [
       [
        0,

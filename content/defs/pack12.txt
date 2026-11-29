@@ -150,14 +150,14 @@ Lip: Makes LIPSTICK, a color stick worn on the lips.
 Joy: Makes JOYSTICK, a control lever for games and aircraft.
 Chop: Makes CHOPSTICK, one of a pair of eating sticks.
 Drum: As in DRUMSTICK, a stick for beating a drum, or a chicken leg.
-Pan: Completes PANCAKE. A flat metal pot for cooking.
-Cup: Completes CUPCAKE. A small drinking container.
+Pan: Completes PANCAKE, a flat, round cake of batter cooked on a griddle.
+Cup: Completes CUPCAKE, a small cake baked in a paper cup.
 Fruit: As in FRUITCAKE, a dense cake with dried fruit and nuts.
-Pound: Completes POUNDCAKE. A unit of weight.
+Pound: Completes POUNDCAKE, a rich, dense butter cake.
 Foot: As in FOOTBALL, a team sport with an oval ball.
-Snow: Completes SNOWBALL. Frozen flakes that fall in winter.
-Meat: Completes MEATBALL. Food from animals.
-Pin: Pinball, an arcade game with a metal ball.
+Snow: Completes SNOWBALL, a ball of packed snow for throwing.
+Meat: Completes MEATBALL, ground meat shaped into a ball.
+Pin: Completes PINBALL, an arcade game with a metal ball.
 
 @ 1112 | Under Cover
 Shawl: Sh[awl] | A wide wrap worn over the shoulders. Hides AWL, a pointed hole-poking tool.
@@ -822,7 +822,7 @@ Sirius: The brightest star in the night sky.
 Vega: A bright blue-white star in the constellation Lyra.
 Betelgeuse: A giant red star in Orion.
 Rigel: A bright blue star in Orion.
-Juno: A NASA probe that orbits Jupiter.
+Juno: A NASA probe sent to study Jupiter from orbit.
 Cassini: A NASA probe that studied Saturn and its moons.
 Galileo: A NASA probe that studied Jupiter.
 Pioneer: One of two early NASA probes sent to the outer planets.
@@ -1036,7 +1036,7 @@ Scraps: S[craps] | Leftover bits. Hides CRAPS, a dice game.
 Snapper: [Snap]per | A fish, or a type of turtle. Hides SNAP, a card game.
 Kaleidoscope: [Kale]idoscope | A tube of mirrors that makes shifting patterns. Hides KALE.
 Scorn: S[corn] | Open contempt. Hides CORN.
-Beetle: [Beet]le | Hides BEET, a vegetable.
+Beetle: [Beet]le | An insect with hard wing covers. Hides BEET, a vegetable.
 Repeat: Re[pea]t | To say or do again. Hides PEA.
 
 @ 1164 | Bread and Butter
@@ -1217,7 +1217,7 @@ Beta: Tips or info about how to climb a route.
 
 @ 1174 | Space Camp
 Spacesuit: A pressurized suit that keeps an astronaut alive outside.
-Helmet: A protective hard hat; on a spacesuit, it holds air.
+Helmet: The clear, sealed headgear of a spacesuit that holds air and protects an astronaut.
 Visor: A clear or tinted shield on an astronaut's helmet.
 Tether: A cord that keeps an astronaut attached to a spacecraft.
 Booster: A rocket stage that adds extra push at liftoff.
@@ -1530,8 +1530,8 @@ Hour: As in HOURGLASS, a glass that times an hour with falling sand.
 Spy: As in SPYGLASS, a small telescope.
 Looking: As in LOOKING GLASS, an old word for a mirror.
 Stained: As in STAINED GLASS, colored glass used in church windows.
-Flash: Completes FLASHLIGHT. A sudden bright burst.
-Spot: Completes SPOTLIGHT. A small mark or dot.
+Flash: Completes FLASHLIGHT, a small handheld electric torch.
+Spot: Completes SPOTLIGHT, a bright beam that lights one area.
 Moon: As in "Moonlight", the glow from the Moon.
 Lime: As in LIMELIGHT, the center of public attention.
 Friend: Completes FRIENDSHIP, the bond between friends.
@@ -1544,9 +1544,9 @@ False: As in FALSEHOOD, a lie.
 Neighbor: Completes neighborhood, the area around where you live.
 
 @ 1194 | Stone Cold
-Mile: Completes MILESTONE. A unit of distance.
+Mile: Completes MILESTONE, a marker showing distance along a road.
 Brim: As in BRIMSTONE, an old word for sulfur.
-Cobble: Completes COBBLESTONE. To put together roughly.
+Cobble: Completes COBBLESTONE, a rounded stone used to pave old streets.
 Kidney: As in KIDNEY STONE, a hard lump that forms in the kidney.
 Holly: As in HOLLYWOOD, the Los Angeles area known for movies.
 Drift: As in DRIFTWOOD, wood washed up by water.
@@ -1612,12 +1612,12 @@ Sent: Sounds like CENT, a penny.
 One: Sounds like WON, the money of Korea.
 Reel: Sounds like REAL, the money of Brazil.
 Frank: Sounds like FRANC, the old money of France and the money of Switzerland.
-Feat: Sounds like FOOT, a unit of length.
+Feat: Sounds like FEET, the plural of foot, a unit of length.
 What: Sounds like WATT, a unit of power.
 Hurts: Sounds like HERTZ, a unit of frequency.
 Not: Sounds like KNOT, a unit of ship speed.
 Grille: Sounds like GRILL, to cook over a flame.
-Based: Sounds like BASTED, brushed with juices while cooking.
+Based: Sounds like BASTE, to brush with juices while cooking.
 Seer: Sounds like SEAR, to brown quickly at high heat.
 Brays: Sounds like BRAISE, to cook slowly in liquid.
 Flower: Sounds like FLOUR, the ground grain used in baking.
@@ -1648,7 +1648,7 @@ Lipid: [Lip]id | A fatty substance in the body. Starts with LIP.
 Kneel: [Knee]l | To rest on bent knees. Starts with KNEE.
 Chinook: [Chin]ook | A warm wind, or a type of salmon. Starts with CHIN.
 Handsome: [Hand]some | Good-looking. Starts with HAND.
-Tension: [Ten]sion | Starts with TEN, a number.
+Tension: [Ten]sion | Mental or physical strain. Starts with TEN, a number.
 Onerous: [One]rous | Heavy and burdensome. Starts with ONE.
 Tentacle: [Ten]tacle | A long, flexible limb of an octopus. Starts with TEN.
 Ninepin: [Nine]pin | A pin used in a bowling game. Starts with NINE.
