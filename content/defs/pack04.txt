@@ -96,15 +96,15 @@ Manual: A skateboard trick of balancing on just the back wheels while rolling.
 @ 309 | Food Groups
 Apple: A round, crisp fruit that grows on trees.
 Orange: A round citrus fruit with a thick peel and juicy segments.
-Grape: A small juicy fruit that grows in bunches on vines.
-Pear: A sweet, soft fruit that is wide at the bottom and narrow at the top.
+Grape: A small, juicy fruit that grows in bunches.
+Pear: A sweet, soft fruit with a rounded bottom and narrow top.
 Carrot: An orange root vegetable that is crunchy and sweet.
 Pea: A small, round green seed that grows in a pod.
 Onion: A layered bulb vegetable with a sharp smell and flavor.
 Potato: A starchy underground tuber eaten baked, mashed, or fried.
 Rice: A grain grown in flooded fields and eaten around the world.
 Wheat: A grain ground into flour for bread, pasta, and more.
-Oats: A grain used for oatmeal, granola, and cookies.
+Oats: A grain used to make oatmeal.
 Rye: A grain used for dark bread and some crackers.
 
 @ 310 | Home Sweet Home
@@ -240,7 +240,7 @@ Sheep: A woolly farm animal raised for wool and meat.
 Goat: A hardy, horned farm animal kept for milk and cheese.
 Dog: A loyal, common household pet bred from wolves.
 Cat: A small, furry pet that purrs and hunts mice.
-Hamster: A small, furry pet rodent with cheek pouches.
+Hamster: A small, furry rodent kept as a pet in a cage.
 Guinea pig: A small, round, tailless pet rodent that squeaks.
 Bear: A large, heavy wild animal with thick fur that lives in forests.
 Wolf: A wild, doglike hunter that lives and hunts in packs.
@@ -324,7 +324,7 @@ Brook: B[rook] | ROOK, the chess castle, is hidden inside. Also a small stream.
 Spawn: S[pawn] | PAWN, the smallest chess piece, is hidden inside.
 Viking: Vi[king] | KING, the key chess piece, is hidden inside.
 Smoking: Smo[king] | KING, the key chess piece, is hidden inside.
-Marigold: Mari[gold] | GOLD, a precious metal, is hidden inside.
+Marigold: Mari[gold] | A bright yellow-orange garden flower. Hides GOLD, a metal.
 Distinct: Dis[tin]ct | TIN, a soft silvery metal, is hidden inside.
 Pleading: P[lead]ing | LEAD, a heavy gray metal, is hidden inside.
 Tinsel: [Tin]sel | TIN, a soft silvery metal, is hidden inside.
@@ -668,7 +668,7 @@ Sweeper: A soccer defender who plays behind the other defenders.
 Winger: A soccer player who plays along the sides of the field.
 Pitcher: The baseball player who throws the ball to the batter.
 Catcher: The baseball player who crouches behind home plate.
-Shortstop: The baseball infielder between second and third base.
+Shortstop: The infielder who plays between second and third base.
 Closer: The baseball pitcher who finishes close games.
 Quarterback: The football player who leads the offense and throws passes.
 Linebacker: A football defender who plays behind the line.
@@ -1202,8 +1202,8 @@ Integral: The curvy symbol used in calculus for finding areas.
 Percent: The symbol for parts per hundred.
 
 @ 381 | Ball, Bell, Bill, Bull, Bowl
-Odd: Oddball, a strange person.
-Pin: Pinball, an arcade game with a metal ball.
+Odd: Completes ODDBALL, a strange or eccentric person.
+Pin: Completes PINBALL, an arcade game with a metal ball.
 Spit: Spitball, a wad of paper thrown wet.
 Moth: Mothball, a small ball that repels clothes moths.
 Cow: A bell worn around a cow's neck.
@@ -1332,8 +1332,8 @@ Microburst: A short, intense downdraft of wind.
 Waterspout: A tornado-like funnel over water.
 Graupel: Soft, small pellets of snow.
 Sleet: Frozen raindrops that bounce when they hit the ground.
-Hail: Balls of ice that fall from storm clouds.
-Drizzle: A light, fine rain.
+Hail: Balls of ice that fall from thunderstorm clouds.
+Drizzle: Very light, fine rain.
 
 @ 390 | Say It Again
 Turn: Sounds like TERN, a seabird.

@@ -1492,10 +1492,10 @@
      "text": "As in cutting board. A surface for chopping food."
     },
     "Chalk": {
-     "text": "Completes CHALKBOARD. A dark panel that you write on with chalk."
+     "text": "Completes CHALKBOARD, a dark board that you write on with chalk."
     },
     "Card": {
-     "text": "Completes CARDBOARD. A thick, stiff paper used for boxes and packaging."
+     "text": "Completes CARDBOARD, thick, stiff paper used for boxes."
     },
     "Sleeping": {
      "text": "As in sleeping bag. A padded sack for camping."
@@ -2776,7 +2776,7 @@
    ],
    "defs": {
     "Subway": {
-     "text": "An underground train system in a city."
+     "text": "An underground electric railway in a city."
     },
     "Tram": {
      "text": "A rail vehicle that runs along city streets."
@@ -7498,7 +7498,7 @@
      "text": "Salt made by drying seawater."
     },
     "Himalayan": {
-     "text": "A pink salt mined near the Himalayas."
+     "text": "A pink rock salt sold as Himalayan, mostly mined in Pakistan."
     },
     "Fleur de sel": {
      "text": "A delicate French sea salt used to finish dishes."
@@ -8206,7 +8206,7 @@
      ]
     },
     "Rhombus": {
-     "text": "A diamond-shaped figure with four equal sides. Hides RHO.",
+     "text": "RHO, a Greek letter, is hidden inside. Also a diamond shape.",
      "mark": [
       [
        0,
@@ -8389,10 +8389,10 @@
      "text": "Completes SNOWBALL, a ball of packed snow."
     },
     "Burn": {
-     "text": "Completes SUNBURN. Red, sore skin caused by too much sun."
+     "text": "Completes SUNBURN, red, sore skin from too much sun."
     },
     "Dial": {
-     "text": "Completes SUNDIAL. A flat plate that tells time by the shadow of the Sun."
+     "text": "Completes SUNDIAL, a clock that tells time by a shadow."
     },
     "Tan": {
      "text": "Completes SUNTAN, skin darkened by the sun."

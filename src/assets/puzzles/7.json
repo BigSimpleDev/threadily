@@ -81,7 +81,7 @@
      "text": "A wild, doglike hunter that lives and hunts in packs."
     },
     "Fox": {
-     "text": "A small wild canine with a bushy tail and pointed snout."
+     "text": "A small wild, doglike animal with a bushy tail."
     },
     "Hyena": {
      "text": "A wild African scavenger and hunter known for its whooping, laughing calls."
@@ -4993,16 +4993,16 @@
      "text": "A small storage spot for a child's things."
     },
     "Monkey bars": {
-     "text": "A set of overhead bars to swing across."
+     "text": "A climbing frame of bars for hanging and swinging along."
     },
     "Slide": {
-     "text": "A smooth ramp to slide down."
+     "text": "A smooth ramp that children slide down."
     },
     "Swings": {
      "text": "Seats hung from chains for swinging back and forth."
     },
     "Seesaw": {
-     "text": "A board balanced in the middle, with a child on each end."
+     "text": "A long plank balanced in the middle, with a rider at each end."
     }
    }
   },
@@ -7050,7 +7050,7 @@
      ]
     },
     "Tension": {
-     "text": "Starts with TEN, a number.",
+     "text": "Mental or physical strain. Starts with TEN, a number.",
      "mark": [
       [
        0,
@@ -7419,7 +7419,7 @@
      "text": "A medieval stone bridge in Prague."
     },
     "Rialto": {
-     "text": "A famous stone bridge over the Grand Canal in Venice."
+     "text": "The famous stone bridge over the Grand Canal in Venice."
     }
    }
   },

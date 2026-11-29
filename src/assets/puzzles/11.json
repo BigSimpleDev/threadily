@@ -707,7 +707,7 @@
      "text": "Completes KEYBOARD, the set of keys used to type."
     },
     "Card": {
-     "text": "Completes CARDBOARD, a thick, stiff paper material used for boxes."
+     "text": "Completes CARDBOARD, thick, stiff paper used for boxes."
     },
     "Dash": {
      "text": "Completes DASHBOARD, the control panel in front of a driver."
@@ -716,19 +716,19 @@
      "text": "Completes CUPBOARD, a closed cabinet for dishes."
     },
     "Eye": {
-     "text": "Completes EYEBALL, the round part of the eye you see with."
+     "text": "Completes EYEBALL, the round part of the eye."
     },
     "Meat": {
-     "text": "Completes MEATBALL, a small ball of seasoned ground meat."
+     "text": "Completes MEATBALL, ground meat shaped into a ball and cooked."
     },
     "Odd": {
      "text": "Completes ODDBALL, a strange or eccentric person."
     },
     "Gum": {
-     "text": "Completes GUMBALL, a round chewing-gum candy."
+     "text": "Completes GUMBALL, a round, candy-coated piece of chewing gum."
     },
     "Sword": {
-     "text": "Completes SWORDFISH, a large ocean fish with a long, flat, pointed bill."
+     "text": "Completes SWORDFISH, a big ocean fish with a long, pointed upper jaw."
     },
     "Gold": {
      "text": "Completes GOLDFISH, a small orange pet fish."
@@ -2619,7 +2619,7 @@
      "text": "Completes FAN MAIL, letters sent to a celebrity."
     },
     "Song": {
-     "text": "Completes SONGBIRD, a bird known for its musical call."
+     "text": "Completes SONGBIRD, a bird known for its musical singing."
     },
     "Lady": {
      "text": "Completes LADYBIRD, a British name for a ladybug."
@@ -4216,7 +4216,7 @@
      "text": "Completes SUNBURN, red, sore skin from too much sun."
     },
     "Dial": {
-     "text": "Completes SUNDIAL, a clock that tells time by the shadow the Sun casts."
+     "text": "Completes SUNDIAL, a clock that tells time by a shadow."
     },
     "Glasses": {
      "text": "Completes SUNGLASSES, tinted eyewear."
@@ -5373,7 +5373,7 @@
      ]
     },
     "Marigold": {
-     "text": "GOLD, a precious metal, is hidden inside.",
+     "text": "A bright yellow-orange garden flower. Hides GOLD, a metal.",
      "mark": [
       [
        4,
@@ -9080,7 +9080,7 @@
      "text": "Completes EARLY BIRD, a person who arrives or gets up early."
     },
     "Jail": {
-     "text": "Completes JAILBIRD, a person who is or often has been in prison."
+     "text": "Completes JAILBIRD, a person who is often locked up in jail."
     },
     "Love": {
      "text": "Completes LOVEBIRD, a small parrot that bonds closely with its mate."

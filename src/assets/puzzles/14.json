@@ -3243,7 +3243,7 @@
      "text": "A steady, two-beat horse gait faster than a walk."
     },
     "Canter": {
-     "text": "A smooth three-beat gait, faster than a trot."
+     "text": "A smooth, three-beat horse gait between a trot and a gallop."
     },
     "Gallop": {
      "text": "A horse's fastest gait."
@@ -4134,7 +4134,7 @@
      "text": "A guessing game: one player names something visible by its color or first letter."
     },
     "Slug bug": {
-     "text": "A game where you tap or punch the arm of a rider when you spot a Volkswagen Beetle."
+     "text": "A game where you tap the arm of a rider when you spot a Volkswagen Beetle."
     },
     "Plate game": {
      "text": "A game of spotting license plates from different states."
@@ -6857,7 +6857,7 @@
    ],
    "defs": {
     "Fluorine": {
-     "text": "A pale yellow gas element found in toothpaste."
+     "text": "A pale yellow gas element; its compounds help protect teeth."
     },
     "Chlorine": {
      "text": "A greenish, strong-smelling element used to disinfect pools."

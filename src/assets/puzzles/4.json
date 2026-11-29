@@ -520,10 +520,10 @@
      "text": "A round citrus fruit with a thick peel and juicy segments."
     },
     "Grape": {
-     "text": "A small juicy fruit that grows in bunches on vines."
+     "text": "A small, juicy fruit that grows in bunches."
     },
     "Pear": {
-     "text": "A sweet, soft fruit that is wide at the bottom and narrow at the top."
+     "text": "A sweet, soft fruit with a rounded bottom and narrow top."
     },
     "Carrot": {
      "text": "An orange root vegetable that is crunchy and sweet."
@@ -544,7 +544,7 @@
      "text": "A grain ground into flour for bread, pasta, and more."
     },
     "Oats": {
-     "text": "A grain used for oatmeal, granola, and cookies."
+     "text": "A grain used to make oatmeal."
     },
     "Rye": {
      "text": "A grain used for dark bread and some crackers."
@@ -1268,7 +1268,7 @@
      "text": "A small, furry pet that purrs and hunts mice."
     },
     "Hamster": {
-     "text": "A small, furry pet rodent with cheek pouches."
+     "text": "A small, furry rodent kept as a pet in a cage."
     },
     "Guinea pig": {
      "text": "A small, round, tailless pet rodent that squeaks."
@@ -1753,7 +1753,7 @@
      ]
     },
     "Marigold": {
-     "text": "GOLD, a precious metal, is hidden inside.",
+     "text": "A bright yellow-orange garden flower. Hides GOLD, a metal.",
      "mark": [
       [
        4,
@@ -3637,7 +3637,7 @@
      "text": "The baseball player who crouches behind home plate."
     },
     "Shortstop": {
-     "text": "The baseball infielder between second and third base."
+     "text": "The infielder who plays between second and third base."
     },
     "Closer": {
      "text": "The baseball pitcher who finishes close games."
@@ -6543,10 +6543,10 @@
    ],
    "defs": {
     "Odd": {
-     "text": "Oddball, a strange person."
+     "text": "Completes ODDBALL, a strange or eccentric person."
     },
     "Pin": {
-     "text": "Pinball, an arcade game with a metal ball."
+     "text": "Completes PINBALL, an arcade game with a metal ball."
     },
     "Spit": {
      "text": "Spitball, a wad of paper thrown wet."
@@ -7179,10 +7179,10 @@
      "text": "Frozen raindrops that bounce when they hit the ground."
     },
     "Hail": {
-     "text": "Balls of ice that fall from storm clouds."
+     "text": "Balls of ice that fall from thunderstorm clouds."
     },
     "Drizzle": {
-     "text": "A light, fine rain."
+     "text": "Very light, fine rain."
     }
    }
   },

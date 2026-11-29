@@ -402,10 +402,10 @@
      "text": "A smart, glossy black bird with a loud caw."
     },
     "Robin": {
-     "text": "A songbird with an orange-red breast."
+     "text": "A songbird with a reddish-orange breast."
     },
     "Owl": {
-     "text": "A night-hunting bird with big eyes and silent flight."
+     "text": "A night bird of prey with big eyes and a soft hoot."
     },
     "Ant": {
      "text": "A tiny social insect that lives in colonies."
@@ -3416,7 +3416,7 @@
      ]
     },
     "Beetle": {
-     "text": "Hides BEET, a vegetable.",
+     "text": "An insect with hard wing covers. Hides BEET, a vegetable.",
      "mark": [
       [
        0,
@@ -3965,7 +3965,7 @@
      "text": "A spiced cookie or cake flavored with ginger and molasses."
     },
     "Shortbread": {
-     "text": "A buttery, crumbly Scottish cookie."
+     "text": "A buttery Scottish cookie."
     },
     "Anzac": {
      "text": "An oat and coconut cookie from Australia and New Zealand."
@@ -6629,10 +6629,10 @@
      "text": "A word where the first G is not pronounced."
     },
     "Reign": {
-     "text": "A word where the G is not pronounced."
+     "text": "The period of a monarch's rule. The G is silent."
     },
     "Foreign": {
-     "text": "A word where the G is not pronounced."
+     "text": "Belonging to another country. The G is silent."
     },
     "Honest": {
      "text": "A word where the H is not pronounced."

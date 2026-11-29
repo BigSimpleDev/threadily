@@ -501,7 +501,7 @@
      "text": "As in \"Wash ___\", plates and bowls you clean after a meal."
     },
     "Bed": {
-     "text": "As in \"Make ___\", to straighten the sheets and blankets."
+     "text": "Used in \"make the bed,\" to straighten the sheets and covers."
     },
     "Lunch": {
      "text": "As in \"Make ___\", to prepare a midday meal."
@@ -1091,10 +1091,10 @@
      "text": "A spring-loaded pole you hop on."
     },
     "Hula hoop": {
-     "text": "A large ring spun around the waist."
+     "text": "A large plastic ring that you spin around your waist."
     },
     "Jump rope": {
-     "text": "A rope swung over the head and under the feet as you skip."
+     "text": "A rope that you swing under your feet and hop over."
     }
    }
   },
@@ -1124,10 +1124,10 @@
    ],
    "defs": {
     "Stove": {
-     "text": "An appliance for cooking food on burners."
+     "text": "A kitchen appliance with burners for cooking."
     },
     "Fridge": {
-     "text": "An appliance that keeps food cold."
+     "text": "The appliance that keeps food cold."
     },
     "Toaster": {
      "text": "A small appliance that browns bread slices."
@@ -1145,7 +1145,7 @@
      "text": "A glass that shows your reflection."
     },
     "Toilet": {
-     "text": "A bathroom fixture for waste."
+     "text": "The fixture used for getting rid of body waste."
     }
    }
   },
@@ -1403,7 +1403,7 @@
      "text": "The text graphic in the lower part of a TV screen naming a speaker."
     },
     "B-roll": {
-     "text": "Extra footage shown over the main report."
+     "text": "Extra footage cut in over the main shot."
     }
    }
   },
@@ -1600,10 +1600,10 @@
    ],
    "defs": {
     "Astute": {
-     "text": "Clever and quick to notice things."
+     "text": "Sharp and good at judging situations."
     },
     "Shrewd": {
-     "text": "Sharp and clever about practical matters."
+     "text": "Smart and sharp in making practical choices."
     },
     "Canny": {
      "text": "Smart and careful, especially in money or dealings."
@@ -1639,7 +1639,7 @@
      "text": "Cheerful and good-humored."
     },
     "Elated": {
-     "text": "Filled with great joy."
+     "text": "Extremely happy and excited."
     },
     "Chipper": {
      "text": "Lively and in good spirits."
@@ -1747,7 +1747,7 @@
    ],
    "defs": {
     "Leash": {
-     "text": "A strap used to lead a dog."
+     "text": "A strap used to lead a dog while walking."
     },
     "Collar": {
      "text": "A band worn around a pet's neck."
@@ -1756,7 +1756,7 @@
      "text": "A tray of sand or pellets where a cat does its business."
     },
     "Chew toy": {
-     "text": "A sturdy toy for a dog to gnaw on."
+     "text": "A tough toy a pet gnaws on."
     },
     "Hamster": {
      "text": "A small rodent kept as a pet in a cage."
@@ -2124,22 +2124,22 @@
    ],
    "defs": {
     "Purl": {
-     "text": "A basic knitting stitch."
+     "text": "A basic knitting stitch worked with the yarn in front."
     },
     "Yarn": {
      "text": "A long strand of spun fiber used for knitting."
     },
     "Skein": {
-     "text": "A loosely coiled bundle of yarn."
+     "text": "A loosely coiled length of yarn."
     },
     "Cast on": {
      "text": "To make the first row of stitches in knitting."
     },
     "Easel": {
-     "text": "A stand that holds a canvas for painting."
+     "text": "A stand that holds a canvas upright while someone paints."
     },
     "Gouache": {
-     "text": "An opaque, water-based paint."
+     "text": "An opaque, water-based paint with a matte finish."
     },
     "Primer": {
      "text": "A base coat applied before painting."
@@ -2512,13 +2512,13 @@
    ],
    "defs": {
     "Juggler": {
-     "text": "A performer who keeps several objects in the air."
+     "text": "A performer who keeps several objects in the air at once."
     },
     "Acrobat": {
      "text": "A performer of tumbling and balancing feats."
     },
     "Tightrope": {
-     "text": "A thin wire walked high above the ring."
+     "text": "A thin rope or wire that an acrobat walks across."
     },
     "Clown": {
      "text": "A comic performer in bright costume and makeup."
@@ -2800,7 +2800,7 @@
    ],
    "defs": {
     "Bruschetta": {
-     "text": "Toasted bread topped with tomatoes, garlic, and basil."
+     "text": "Toasted bread topped with tomato, garlic, and basil."
     },
     "Deviled eggs": {
      "text": "Hard-boiled egg halves filled with a seasoned yolk mixture."
@@ -2815,7 +2815,7 @@
      "text": "An Italian dessert layering coffee-soaked cookies and mascarpone."
     },
     "Cheesecake": {
-     "text": "A dessert of sweet creamy cheese on a crumb crust."
+     "text": "A rich, creamy dessert with a crumbly crust."
     },
     "Panna cotta": {
      "text": "An Italian dessert of set sweetened cream."
@@ -3055,22 +3055,22 @@
      "text": "A theater worker who shows people to their seats."
     },
     "Trailer": {
-     "text": "A short preview of a coming film."
+     "text": "A short preview of an upcoming movie."
     },
     "Screen": {
-     "text": "The large surface a film is projected on."
+     "text": "The big white surface that movies are shown on."
     },
     "Ticket stub": {
      "text": "The torn part of a ticket kept after the show."
     },
     "Binge": {
-     "text": "To watch many episodes in one sitting."
+     "text": "To watch many episodes in a row."
     },
     "Queue": {
      "text": "A saved list of shows to watch next."
     },
     "Autoplay": {
-     "text": "A feature that starts the next episode automatically."
+     "text": "A feature that starts the next video by itself."
     },
     "Subtitles": {
      "text": "Text lines at the bottom of the screen showing the dialogue."
@@ -3225,7 +3225,7 @@
      "text": "A high-protein flour for chewy loaves."
     },
     "Cake": {
-     "text": "A fine, soft flour for tender cakes."
+     "text": "A fine, soft flour that makes tender baked goods."
     },
     "Rye": {
      "text": "A flour from a grain, used for dense, tangy bread."
@@ -3282,7 +3282,7 @@
      "text": "A deep spoon used to serve soup."
     },
     "Colander": {
-     "text": "A bowl with holes for draining pasta."
+     "text": "A bowl with holes for draining pasta and washing produce."
     },
     "Toolbox": {
      "text": "A container for hand tools."
@@ -3405,7 +3405,7 @@
    ],
    "defs": {
     "Chair": {
-     "text": "It rhymes with \"bear\"; a seat with a back."
+     "text": "A seat with a back; rhymes with BEAR."
     },
     "Mayor": {
      "text": "It rhymes with \"bear\"; a city's elected leader."
@@ -3622,10 +3622,10 @@
    ],
    "defs": {
     "Facial": {
-     "text": "A skin treatment for the face."
+     "text": "A spa treatment that cleans and soothes the skin of the face."
     },
     "Massage": {
-     "text": "Rubbing and kneading the body to relax it."
+     "text": "A treatment of rubbing and kneading muscles to relax them."
     },
     "Manicure": {
      "text": "A nail and hand treatment."
@@ -3790,13 +3790,13 @@
      "text": "As in \"Candlelight\", the glow of a lit wax candle."
     },
     "Spot": {
-     "text": "As in \"Spotlight\", a beam aimed at one place."
+     "text": "Completes SPOTLIGHT, a strong beam of light aimed at one place."
     },
     "Moon": {
      "text": "As in \"Moonlight\", the glow from the Moon."
     },
     "Stop": {
-     "text": "As in \"Stoplight\", a red or green traffic signal."
+     "text": "Completes STOPLIGHT, a traffic signal with red, yellow, and green lights."
     },
     "House": {
      "text": "As in \"Lighthouse\", a tower with a beacon for ships."
@@ -3859,7 +3859,7 @@
      "text": "Small wax sticks lit on a birthday cake."
     },
     "Confetti": {
-     "text": "Tiny colored paper bits thrown at celebrations."
+     "text": "Tiny pieces of colored paper thrown at celebrations."
     },
     "Hot potato": {
      "text": "A game where players toss an object quickly before time runs out."
@@ -4142,16 +4142,16 @@
    ],
    "defs": {
     "Julienne": {
-     "text": "A knife cut of thin matchstick strips."
+     "text": "A cut into long, thin matchstick strips."
     },
     "Chiffonade": {
-     "text": "A knife cut of thin ribbons of leafy herbs."
+     "text": "A cut that slices leafy greens into thin ribbons."
     },
     "Brunoise": {
      "text": "A knife cut of very tiny cubes."
     },
     "Dice": {
-     "text": "A knife cut of small even cubes."
+     "text": "A cut into small cubes."
     },
     "Braise": {
      "text": "To brown food, then cook it slowly in liquid."
@@ -4550,13 +4550,13 @@
    ],
    "defs": {
     "Cereal": {
-     "text": "Grain flakes or puffs eaten with milk."
+     "text": "Grain flakes or puffs, usually eaten from a bowl with milk."
     },
     "Toast": {
      "text": "Sliced bread browned by heat."
     },
     "Oatmeal": {
-     "text": "A hot porridge of cooked oats."
+     "text": "A hot cereal of cooked rolled oats."
     },
     "Bagel": {
      "text": "A ring-shaped bread roll, boiled then baked."
@@ -4565,10 +4565,10 @@
      "text": "Baked layers of pasta, sauce, and cheese."
     },
     "Meatloaf": {
-     "text": "A baked loaf of ground meat."
+     "text": "Ground meat shaped into a loaf and baked, a classic dinner."
     },
     "Pot roast": {
-     "text": "Beef slow-cooked with vegetables."
+     "text": "A big cut of beef slow-cooked with vegetables."
     },
     "Casserole": {
      "text": "A baked dish of mixed ingredients in one pan."
@@ -5172,13 +5172,13 @@
      "text": "A hard shell washed up on the sand."
     },
     "Sand dollar": {
-     "text": "A flat, round, sea urchin skeleton found on the shore."
+     "text": "A flat, round sea animal's skeleton found on beaches."
     },
     "Driftwood": {
-     "text": "Wood worn smooth by water and washed ashore."
+     "text": "Wood washed up on a beach by the water."
     },
     "Sea glass": {
-     "text": "Smooth, frosted pieces of glass worn by the surf."
+     "text": "Smooth, frosted bits of glass tumbled by the sea."
     }
    }
   },
@@ -5860,16 +5860,16 @@
      "text": "The word for F in the NATO alphabet."
     },
     "Tango": {
-     "text": "The word for T in the NATO alphabet."
+     "text": "The NATO spelling word for T."
     },
     "Juliet": {
-     "text": "The word for J in the NATO alphabet."
+     "text": "The NATO spelling word for J."
     },
     "Whiskey": {
      "text": "The word for W in the NATO alphabet."
     },
     "Sigma": {
-     "text": "The eighteenth letter of the Greek alphabet."
+     "text": "The Greek letter for the \"s\" sound."
     },
     "Omega": {
      "text": "The last letter of the Greek alphabet."
@@ -5884,7 +5884,7 @@
      "text": "The first letter of the Hebrew alphabet."
     },
     "Shin": {
-     "text": "A letter of the Hebrew alphabet, the twenty-first."
+     "text": "The twenty-first letter of the Hebrew alphabet."
     },
     "Bet": {
      "text": "The second letter of the Hebrew alphabet."
@@ -6251,16 +6251,16 @@
      "text": "An evergreen with needles and hanging cones."
     },
     "Fir": {
-     "text": "An evergreen with flat needles, often a Christmas tree."
+     "text": "An evergreen with flat needles and upright cones."
     },
     "Hemlock": {
-     "text": "An evergreen conifer with short, flat needles."
+     "text": "An evergreen with short, flat needles and small cones."
     },
     "Cedar": {
      "text": "A fragrant evergreen with scaly leaves."
     },
     "Fig": {
-     "text": "A fruit tree with sweet fruit full of tiny seeds."
+     "text": "A tree that bears sweet fruit with many tiny seeds."
     },
     "Olive": {
      "text": "A fruit tree grown for its oil-rich fruit."

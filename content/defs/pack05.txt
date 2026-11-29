@@ -76,8 +76,8 @@ Crab: A sea creature with a hard shell and pincers that walks sideways.
 Squid: A sea animal with a long body, eight arms, and two tentacles that swims by jet propulsion.
 Eagle: A large bird of prey with keen eyesight and a hooked beak.
 Crow: A smart, glossy black bird with a loud caw.
-Robin: A songbird with an orange-red breast.
-Owl: A night-hunting bird with big eyes and silent flight.
+Robin: A songbird with a reddish-orange breast.
+Owl: A night bird of prey with big eyes and a soft hoot.
 Ant: A tiny social insect that lives in colonies.
 Beetle: An insect with hard wing covers over its flying wings.
 Fly: A two-winged insect, often buzzing around food.
@@ -631,7 +631,7 @@ Plumber: [Plum]ber | Hides PLUM, a fruit.
 Slime: S[lime] | Hides LIME, a fruit.
 Figure: [Fig]ure | Hides FIG, a fruit.
 Peasant: [Pea]sant | Hides PEA, a vegetable.
-Beetle: [Beet]le | Hides BEET, a vegetable.
+Beetle: [Beet]le | An insect with hard wing covers. Hides BEET, a vegetable.
 Bookrack: Bo[okra]ck | Hides OKRA, a vegetable.
 Sleek: S[leek] | Hides LEEK, a vegetable.
 Price: P[rice] | Hides RICE, a grain.
@@ -728,7 +728,7 @@ Tares: Anagram of RATES. Weeds, in a Bible story.
 @ 451 | Cookie or Cracker
 Florentine: A thin, lacy cookie of nuts and candied fruit, often coated with chocolate.
 Gingerbread: A spiced cookie or cake flavored with ginger and molasses.
-Shortbread: A buttery, crumbly Scottish cookie.
+Shortbread: A buttery Scottish cookie.
 Anzac: An oat and coconut cookie from Australia and New Zealand.
 Saltine: A thin, crisp, salted square cracker.
 Graham: A lightly sweet whole-wheat cracker, used for s'mores.
@@ -1216,8 +1216,8 @@ Olympians: The principal gods of Greek myth who lived on Mount Olympus.
 @ 483 | Silent Treatment
 Sign: A word where the G is not pronounced.
 Gnaw: A word where the first G is not pronounced.
-Reign: A word where the G is not pronounced.
-Foreign: A word where the G is not pronounced.
+Reign: The period of a monarch's rule. The G is silent.
+Foreign: Belonging to another country. The G is silent.
 Honest: A word where the H is not pronounced.
 Ghost: A word where the H is not pronounced.
 Rhyme: A word where the H is not pronounced.

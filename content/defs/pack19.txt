@@ -26,24 +26,24 @@ Chipmunk: A small striped squirrel that stuffs its cheeks with nuts.
 Rabbit: A furry, long-eared mammal that hops and nibbles garden plants.
 
 @ 1803 | Ice Cream or Soup
-Cone: A crisp, hollow wafer that holds scoops of ice cream.
-Scoop: A rounded ball of ice cream served with a hand-held tool.
+Cone: A crisp, edible holder for ice cream.
+Scoop: A round ball of ice cream.
 Sprinkles: Tiny colorful sugar bits shaken over ice cream.
-Sundae: Ice cream topped with syrup, whipped cream, and a cherry.
+Sundae: Ice cream topped with syrup, whipped cream, and often a cherry.
 Ladle: A deep-bowled spoon with a long handle for serving soup.
-Broth: A thin, savory liquid made by simmering meat, bones, or vegetables.
+Broth: A thin liquid of simmered meat or vegetables, the base for soups.
 Noodles: Long strips of pasta, often added to chicken soup.
 Crackers: Crisp, dry biscuits crumbled or dipped into soup.
 
 @ 1804 | What to Wear
-Parka: A heavy, hooded coat for very cold weather.
-Scarf: A long strip of fabric wrapped around the neck for warmth.
+Parka: A heavy, hooded winter coat.
+Scarf: A long strip of cloth wrapped around the neck for warmth in winter.
 Mittens: Warm hand coverings with one section for the thumb and one for the fingers.
-Thermals: Snug underlayers that trap body heat in winter.
+Thermals: Close-fitting insulating underlayers worn to stay warm in the cold.
 Shorts: Short pants that end above the knee, worn in warm weather.
 Tank top: A sleeveless shirt for hot days.
-Sandals: Open shoes held on by straps, worn in summer.
-Sundress: A light, airy dress with thin straps for warm days.
+Sandals: Open shoes held on by straps, good for warm days.
+Sundress: A light, loose dress with thin straps, worn in hot weather.
 Tuxedo: A man's formal black suit, worn to fancy evening events.
 Gown: A long, elegant dress worn to formal events.
 Bow tie: A small, ribbon-like tie worn at the collar with formal wear.
@@ -85,7 +85,7 @@ Chowder: [Chow]der | A thick, creamy seafood or clam soup. Hides CHOW, a dog bre
 Jeweler: J[ewe]ler | A person who makes or sells gems. Hides EWE, a female sheep.
 Phenomenal: P[hen]omenal | Remarkable or outstanding. Hides HEN, a female chicken.
 Pyramid: Py[ram]id | A huge ancient stone tomb with triangle sides. Hides RAM, a male sheep.
-Spigot: S[pig]ot | A faucet or tap. Hides PIG, a farm animal.
+Spigot: S[pig]ot | A faucet. Hides PIG.
 Despot: Des[pot] | A ruler with absolute power. Hides POT, cookware.
 Woke: [Wok]e | Past tense of wake. Hides WOK, a pan for stir-frying.
 Pancreas: [Pan]creas | A gland near the stomach that helps digestion. Hides PAN, cookware.
@@ -100,7 +100,7 @@ Scale: A device that weighs ingredients.
 Timer: A device that counts down cooking time and rings when done.
 Thermometer: A tool that measures the temperature of food.
 Jigger: A small double-ended cup for measuring liquor or liquids.
-Knife: A sharp blade with a handle used for cutting food.
+Knife: A tool with a sharp blade for cutting.
 Grater: A tool with sharp holes that shreds cheese and vegetables.
 Peeler: A tool that strips skin from fruits and vegetables.
 Mandoline: A flat slicer with a blade that cuts food into thin, even slices.
@@ -110,10 +110,10 @@ Spatula: A flat, wide tool for flipping and spreading food.
 Bowl: A deep, round dish for holding and mixing ingredients.
 
 @ 1809 | Pickle Jar
-Gherkin: A small, crunchy cucumber, usually pickled.
+Gherkin: A small pickled cucumber.
 Dill: A pickle flavored with the feathery dill herb.
-Cornichon: A tiny, tart French pickle made from a small cucumber.
-Half-sour: A lightly brined, crisp, bright-green pickle.
+Cornichon: A tiny, tart French pickled cucumber.
+Half-sour: A lightly brined, crisp, barely sour cucumber pickle.
 Jam: A thick fruit spread made by cooking crushed fruit with sugar.
 Jelly: A clear, firm fruit spread made from strained juice.
 Marmalade: A citrus spread with bits of peel, often orange.
@@ -128,9 +128,9 @@ Jerky: Lean meat dried and cured into a chewy snack.
 Pancetta: Italian pork belly, salt-cured and often used in cooking.
 
 @ 1810 | Mythic Places
-Valhalla: In Norse myth, the great hall where fallen warriors feast.
-Asgard: In Norse myth, the home of the gods.
-Midgard: In Norse myth, the world of humans.
+Valhalla: The hall of slain heroes in Norse myth.
+Asgard: The home of the gods in Norse myth.
+Midgard: The world of humans in Norse myth.
 Niflheim: In Norse myth, a realm of cold mist and ice.
 Olympus: In Greek myth, the mountain home of the gods.
 Elysium: In Greek myth, the blessed place where heroes rest after death.
@@ -150,7 +150,7 @@ Hose: A flexible tube that carries water for watering plants.
 Seeds: Small plant parts that sprout into new plants when sown.
 Shovel: A broad-bladed tool for digging and moving soil.
 Flower bed: A planted patch of ground where flowers grow.
-Diving board: A springy plank at the edge of a pool for jumping in.
+Diving board: A springy plank that launches swimmers into the pool.
 Goggles: Tight eyewear that keeps water out of a swimmer's eyes.
 Lifeguard: A trained person who watches swimmers and rescues those in trouble.
 Float: A buoyant toy or raft that keeps swimmers on top of the water.
@@ -164,9 +164,9 @@ Gecko: A small lizard with sticky toes that can climb walls.
 Turtle: A reptile with a bony shell that it can pull its head into.
 Iguana: A large, green lizard that eats plants and basks in the sun.
 Snake: A long, legless reptile that slithers.
-Parakeet: A small, colorful parrot that can learn to mimic words.
-Canary: A small yellow songbird kept for its sweet song.
-Cockatiel: A small, crested parrot with orange cheek patches.
+Parakeet: A small, long-tailed parrot kept as a pet.
+Canary: A small yellow songbird kept as a pet.
+Cockatiel: A small crested parrot kept as a pet.
 Finch: A small, lively songbird kept in pairs or groups.
 
 @ 1813 | Stargazing
@@ -257,9 +257,9 @@ Slippers: Soft, light shoes worn indoors.
 
 @ 1818 | Airport or Station
 Jet: An aircraft powered by jet engines.
-Runway: A long strip of pavement where planes take off and land.
+Runway: A long strip where planes take off and land.
 Pilot: The person who flies an airplane.
-Hangar: A large building where aircraft are stored and repaired.
+Hangar: A large building where aircraft are kept.
 Platform: The raised area beside train tracks where passengers wait.
 Tracks: The pair of steel rails that trains run on.
 Conductor: The train worker who checks tickets and looks after passengers.
@@ -343,9 +343,9 @@ Reverie: A dreamy, daydreaming state of mind.
 Daydream: A series of pleasant thoughts imagined while awake.
 Vision: Something seen in a dream or imagination.
 Bunk: A narrow bed, often one of two stacked on each other.
-Futon: A Japanese-style mattress that folds into a couch.
-Trundle: A low bed that slides under another bed.
-Canopy: A bed with posts and a fabric covering overhead.
+Futon: A Japanese-style mattress, or a couch that folds out into a bed.
+Trundle: A low bed that rolls under another bed.
+Canopy: A bed with posts that hold a fabric covering overhead.
 Snore: A harsh, rattling noise made while sleeping.
 Sigh: A long, deep breath that lets out feeling.
 Yawn: To open your mouth wide while taking in a deep breath when sleepy.
@@ -356,10 +356,10 @@ Leo: The Lion, a constellation and a sign of the zodiac.
 Cygnus: The Swan, a constellation along the Milky Way.
 Lupus: The Wolf, a southern constellation.
 Lepus: The Hare, a small constellation beneath Orion.
-Libra: The Scales, a constellation and a sign of the zodiac.
-Lyra: The Lyre, a small constellation containing the bright star Vega.
-Crater: The Cup, a faint constellation.
-Sagitta: The Arrow, a small constellation.
+Libra: The constellation of the scales.
+Lyra: The constellation of the lyre, a small harp.
+Crater: The constellation of the cup.
+Sagitta: The constellation of the arrow.
 Orion: The Hunter, a bright constellation with a belt of three stars.
 Perseus: The hero in Greek myth who slew Medusa, shown as a constellation.
 Andromeda: The princess chained to a rock in Greek myth, shown as a constellation.
@@ -370,10 +370,10 @@ Hydra: The sea serpent, the largest constellation in the sky.
 Phoenix: A southern constellation named for a mythical bird that rises from ashes.
 
 @ 1825 | Racket Club
-Baseball: A bat-and-ball game where players score by running around four bases.
-Cricket: A bat-and-ball game played with a wicket, popular in the UK and India.
-Softball: A bat-and-ball game like baseball, played with a larger, softer ball.
-Rounders: A British bat-and-ball game that is the ancestor of baseball.
+Baseball: A bat-and-ball sport played on a diamond.
+Cricket: A bat-and-ball sport of wickets and runs.
+Softball: A bat-and-ball sport like baseball, with a larger ball.
+Rounders: A British bat-and-ball game that is a cousin of baseball.
 Tennis: A racket sport where players hit a ball over a net on a court.
 Badminton: A racket sport played with a feathered shuttlecock over a high net.
 Squash: A racket sport played with a small rubber ball in an enclosed court.
@@ -384,18 +384,18 @@ Lacrosse: A team sport where players carry and throw a ball with a netted stick.
 Handball: A team sport where players throw a ball into a goal with their hands.
 
 @ 1826 | Asian Sweets
-Mochi: A chewy Japanese rice cake, often filled with sweet bean paste.
-Dango: Chewy Japanese rice dumplings served on a skewer.
-Dorayaki: A Japanese treat of two pancakes filled with red bean paste.
+Mochi: A soft, chewy Japanese rice cake.
+Dango: Japanese sweet rice dumplings served on a skewer.
+Dorayaki: A Japanese snack of two pancakes filled with sweet red bean paste.
 Taiyaki: A fish-shaped Japanese cake filled with sweet bean paste.
-Halo-halo: A Filipino dessert of shaved ice, sweet beans, fruit, and milk.
-Leche flan: A Filipino caramel custard dessert.
-Bibingka: A Filipino rice cake traditionally baked in banana leaves.
+Halo-halo: A Filipino dessert of shaved ice with sweet beans, fruit, and milk.
+Leche flan: A Filipino caramel custard.
+Bibingka: A Filipino rice cake baked in banana leaves, often at Christmas.
 Turon: A Filipino snack of banana in a crisp, sweet roll wrapper.
-Bingsu: A Korean dessert of shaved ice topped with sweet things.
+Bingsu: A Korean shaved-ice dessert with sweet toppings.
 Hotteok: A Korean pancake filled with brown sugar and nuts.
-Yakgwa: A Korean honey cookie.
-Tteok: A Korean rice cake, served sweet or savory.
+Yakgwa: A traditional Korean fried cookie made with honey and ginger.
+Tteok: Korean rice cake, served sweet or savory.
 Kulfi: A dense Indian frozen dessert, like ice cream.
 Ladoo: A round Indian sweet made from flour or lentils, sugar, and ghee.
 Rasgulla: A soft Indian sweet of cheese balls soaked in syrup.
@@ -403,7 +403,7 @@ Halwa: A sweet, dense Indian pudding made from grains, vegetables, or nuts.
 
 @ 1827 | Breakfast or Dessert
 Eggs: A common breakfast food, cooked in many ways.
-Toast: Sliced bread browned in a toaster.
+Toast: Sliced bread browned by heat.
 Cereal: Grain flakes or puffs, usually eaten from a bowl with milk.
 Bacon: Salted, smoked, crisp strips of pork, served at breakfast.
 Pie: A baked pastry crust holding a sweet filling such as apple or cherry.
@@ -430,9 +430,9 @@ Isozaki: Arata Isozaki, Japanese architect of the Los Angeles Museum of Contempo
 Kuma: Kengo Kuma, Japanese architect who designed the 2020 Tokyo Olympic Stadium.
 
 @ 1829 | Paint Job
-Matte: A flat paint finish with no shine.
+Matte: A flat, non-shiny paint finish.
 Eggshell: A paint finish with a soft, low sheen.
-Semi-gloss: A paint finish with a medium shine, often used on trim.
+Semi-gloss: A paint finish with a medium shine, easy to wipe clean.
 High gloss: A very shiny, reflective paint finish.
 Roller: A tool with a rolling cylinder used to cover large wall areas.
 Tray: A shallow pan that holds paint for a roller.
@@ -457,27 +457,27 @@ Website: Has pages, the screens of content you can click to visit.
 Newspaper: Has pages, the large printed sheets with news.
 Royal court: Has pages, young servants who carry messages and attend nobles.
 Walnut: Has a shell, the hard outer covering around the edible seed.
-Turtle: Has a shell, the hard bony cover on its back.
-Taco: Has a shell, the folded corn or flour wrap that holds the filling.
+Turtle: A reptile whose body is protected by a hard shell.
+Taco: A folded tortilla with filling, often a crunchy shell.
 Bullet: Has a shell, the metal casing that holds the powder and the projectile.
-Piano: Has keys, the black and white bars pressed to make notes.
-Map: Has a key, the list explaining its symbols.
-Florida: Has Keys, a chain of small islands off its southern tip.
-Typewriter: Has keys, the buttons pressed to print each letter.
+Piano: A large keyboard instrument played by pressing keys.
+Map: A drawing of an area; its key explains the symbols.
+Florida: The state that has a chain of islands called the Keys.
+Typewriter: A machine that prints letters on paper when you press its keys.
 
 @ 1831 | Orchestra Pit
-Violin: The smallest and highest-pitched bowed string instrument.
-Viola: A bowed string instrument slightly larger and deeper than a violin.
-Cello: A large bowed string instrument played held between the knees.
-Double bass: The largest and lowest-pitched bowed string instrument, played standing or on a stool.
-Trumpet: A high brass instrument with a bright, piercing sound.
+Violin: A small, high-pitched string instrument played with a bow under the chin.
+Viola: A string instrument slightly larger than a violin.
+Cello: A large string instrument played with a bow, resting between the knees.
+Double bass: The largest, lowest-pitched string instrument, played standing or on a stool.
+Trumpet: A high-pitched brass instrument with three valves.
 Tuba: The largest, lowest-pitched brass instrument.
 Horn: A coiled brass instrument with a warm, mellow tone.
-Trombone: A brass instrument with a sliding tube that changes its pitch.
-Flute: A high woodwind played by blowing across a hole in a long tube.
-Oboe: A double-reed woodwind with a nasal, penetrating tone.
-Clarinet: A single-reed woodwind with a smooth, warm sound.
-Bassoon: A large, low double-reed woodwind.
+Trombone: A brass instrument that changes pitch with a sliding tube.
+Flute: A slim woodwind played by blowing across a hole.
+Oboe: A slender woodwind with a double reed and a nasal tone.
+Clarinet: A woodwind with a single reed and a long, black tube.
+Bassoon: A large, low-pitched double-reed woodwind.
 
 @ 1832 | Family Business
 Cooper: A maker of barrels and casks, as in the surname.
@@ -516,12 +516,12 @@ Historical: Romance set in a past time period, as in "historical romance."
 Slow burn: Romance where the couple's feelings build gradually.
 
 @ 1834 | Cowboy or Knight
-Lasso: A looped rope used by cowboys to catch cattle.
-Spurs: Metal pieces worn on boot heels to nudge a horse.
-Ranch: A large farm where cattle or horses are raised.
+Lasso: A looped rope used to catch cattle.
+Spurs: Small spiked wheels on a cowboy's boots.
+Ranch: A big farm where cattle are raised.
 Stetson: A famous brand of wide-brimmed cowboy hat.
 Sword: A long blade used as a weapon by a knight.
-Armor: Metal plates worn to protect a knight's body in battle.
+Armor: Metal protective gear worn by knights.
 Castle: A large fortified stone home of a medieval lord.
 Jousting: A medieval contest where mounted knights charge with lances.
 
@@ -544,22 +544,22 @@ New Orleans: A Louisiana city near the mouth of the Mississippi.
 Minneapolis: A Minnesota city on the upper Mississippi.
 
 @ 1836 | Awards Season
-Grammy: The main US music award, given by the Recording Academy.
-Brit: The main British music award, the Brit Awards.
-Juno: The main Canadian music award, the Juno Awards.
-Mercury: The UK's Mercury Prize, awarded for the best album of the year.
-Oscar: The main US film award, given by the Academy of Motion Picture Arts and Sciences.
-Palme d'Or: The top prize at the Cannes Film Festival in France.
+Grammy: The US music industry's top award.
+Brit: The British music industry's annual awards.
+Juno: Canada's main music award.
+Mercury: A British prize for the best album of the year.
+Oscar: The Academy Award statuette.
+Palme d'Or: The top prize at the Cannes Film Festival.
 Cesar: The main French film award, the Cesar Awards.
 Goya: The main Spanish film award, the Goya Awards.
 Emmy: The main US television award.
 Peabody: A US award honoring excellence in broadcasting and digital media.
 Logie: The main Australian television award, the Logie Awards.
 Gemini: A Canadian television award, now replaced by the Canadian Screen Awards.
-Tony: The main US award for Broadway theater.
-Olivier: The main British theater award, the Olivier Awards.
-Obie: A US award honoring off-Broadway theater.
-Drama Desk: A US award for Broadway and off-Broadway theater, given by critics and writers.
+Tony: A US award for live Broadway theater.
+Olivier: A British award for London stage productions.
+Obie: A US award for off-Broadway theater.
+Drama Desk: A New York award for theater of all sizes.
 
 @ 1837 | Pancake House
 Pancakes: Flat, round cakes of batter cooked on a griddle.
@@ -567,13 +567,13 @@ Waffles: Crisp batter cakes baked in a grid-patterned iron.
 Crepes: Very thin French pancakes, served sweet or savory.
 Blintzes: Thin, rolled pancakes filled with sweet cheese, from Jewish cooking.
 Omelet: Beaten eggs cooked flat in a pan, often folded over a filling.
-Frittata: An Italian egg dish cooked slowly and served flat, like a thick omelet.
-Benedict: Eggs served on muffins with ham and hollandaise sauce.
+Frittata: An Italian egg dish baked or cooked in a pan.
+Benedict: Poached eggs on a muffin, topped with hollandaise sauce.
 Scramble: Eggs stirred while cooking into soft, loose curds.
-Danish: A flaky, buttery pastry, often topped with fruit or cheese.
-Scone: A small, crumbly baked cake, often eaten with jam and cream.
-Muffin: A small, round quick bread baked in a cup-shaped pan.
-Croissant: A buttery, crescent-shaped French pastry.
+Danish: A sweet, flaky pastry, often filled with fruit or cheese.
+Scone: A small, crumbly baked treat often served with coffee.
+Muffin: A small, round baked cake, often with fruit or nuts.
+Croissant: A buttery, flaky crescent-shaped pastry.
 
 @ 1838 | Suffix It
 Jack: Add -ET to make JACKET, a short coat.
@@ -634,14 +634,14 @@ Zoo: A park where wild animals are kept and shown to visitors.
 Museum: A building that displays art, history, or science objects.
 Aquarium: A place with tanks of fish and sea creatures for visitors to see.
 Arcade: A place with coin-operated games.
-Bakery: A shop that sells bread and pastries.
+Bakery: A shop that sells bread, cakes, and pastries.
 Pharmacy: A shop that sells medicines and health supplies.
 Bookstore: A shop that sells books.
-Florist: A shop that sells flowers and arrangements.
+Florist: A shop that sells cut flowers and arrangements.
 Bank: A business that keeps people's money safe and makes loans.
 Post office: A place that sends and delivers mail.
 Laundromat: A shop with coin-operated washing machines and dryers.
-Barber: A person or shop that cuts hair.
+Barber: A person who cuts men's hair.
 
 @ 1842 | Campus Life
 Bachelor: A four-year college degree.
@@ -680,10 +680,10 @@ Piede: Italian for "foot."
 Occhio: Italian for "eye."
 
 @ 1844 | Copy Desk
-Colon: A punctuation mark (:) that introduces a list or explanation.
-Semicolon: A punctuation mark (;) that joins two related clauses.
-Em dash: A long dash (—) used to set off a phrase or mark a break.
-Ellipsis: Three dots (...) that show something has been left out.
+Colon: A punctuation mark that introduces a list or explanation.
+Semicolon: A punctuation mark that links two related sentences.
+Em dash: A long dash used to set off a phrase.
+Ellipsis: Three dots that show something left out or a pause.
 Relative: A clause that starts with a word like "who" or "which" to describe a noun.
 Subordinate: A clause that cannot stand alone as a sentence.
 Independent: A clause that can stand alone as a sentence.
@@ -731,8 +731,8 @@ Slide: A sloped surface to slide down.
 Seesaw: A long board balanced in the middle, with a rider on each end.
 Monkey bars: A frame of bars that children swing across by hand.
 Tag: A chasing game in which the person who is "it" tries to touch others.
-Hopscotch: A game of hopping through numbered squares drawn on the ground.
-Red rover: A game in which teams call players to try to break through a human chain.
+Hopscotch: A game of hopping through numbered squares chalked on the ground.
+Red rover: A game where teams call players to break through a chain of linked hands.
 Jump rope: A game in which a person leaps over a rope swung under their feet.
 Shovel: A small hand tool for scooping sand.
 Pail: A small bucket for carrying sand or water.
@@ -758,18 +758,18 @@ Tulip: A glass with a bulging bowl and flared lip that holds aroma.
 Weizen: A tall, curved glass for German wheat beer.
 
 @ 1849 | Shoe Store
-Chelsea: An ankle boot with an elastic side panel and no laces.
-Cowboy: A boot with a tall shaft, pointed toe, and slanted heel.
+Chelsea: An ankle boot with elastic side panels.
+Cowboy: A boot with a pointed toe and a raised heel, western style.
 Wellington: A waterproof rubber boot that reaches the knee.
-Chukka: A short ankle boot with two or three pairs of eyelets.
-Gladiator: A sandal with many straps that wind up the leg, in the style of ancient fighters.
-Slide: A backless, open sandal that you slip on.
+Chukka: An ankle-high boot with two or three pairs of eyelets.
+Gladiator: A sandal with straps that wrap up the leg.
+Slide: A backless sandal with a wide strap across the foot.
 Espadrille: A shoe with a rope sole and a canvas top, from Spain and France.
-Huarache: A flat, woven-leather sandal from Mexico.
-Stiletto: A shoe with a very thin, tall heel.
-Kitten: A short, thin heel, about one to two inches tall.
-Wedge: A heel that forms one solid block from front to back.
-Platform: A shoe with a thick, raised sole at the front.
+Huarache: A woven leather sandal from Mexico.
+Stiletto: A very high heel with a thin, sharp spike.
+Kitten: A short, slim heel about one to two inches tall.
+Wedge: A heel that forms one solid piece with the sole.
+Platform: A shoe with a thick sole under the front and the heel.
 Ballet: A thin, flexible flat shoe like a dancer's slipper.
 Loafer: A slip-on shoe with no laces.
 Moccasin: A soft leather slip-on shoe, based on a Native American design.
@@ -794,14 +794,14 @@ Shock: As in FORESHOCK and AFTERSHOCK, a tremor before or after a big earthquake
 Word: As in FOREWORD and AFTERWORD, notes at the start or end of a book.
 
 @ 1851 | Nature's Palette
-Sky: The blue expanse above us on a clear day.
-Ocean: A vast body of salt water that looks blue.
-Blueberry: A small, round, blue fruit.
+Sky: The open air above us, which looks blue on a clear day.
+Ocean: A vast body of salt water that looks deep blue.
+Blueberry: A small, round, blue-purple berry.
 Bluebird: A small songbird with bright blue feathers.
-Snow: White frozen flakes of water that fall from clouds.
+Snow: White, frozen flakes that fall in winter.
 Cloud: A white mass of water droplets floating in the sky.
-Milk: A white liquid from cows, used for drinking.
-Swan: A large, graceful water bird with white feathers.
+Milk: A white drink from cows.
+Swan: A large white water bird with a long, curved neck.
 Coal: A black rock burned as fuel.
 Crow: A large black bird with a loud call.
 Night: The dark time between sunset and sunrise.
@@ -809,9 +809,9 @@ Ink: A black liquid used for writing and printing.
 
 @ 1852 | Launch Pad
 NASA: The United States space agency.
-ESA: The European Space Agency, a group of European countries.
-JAXA: Japan's space agency.
-ISRO: India's space agency.
+ESA: The European Space Agency.
+JAXA: The Japan Aerospace Exploration Agency.
+ISRO: The Indian Space Research Organisation.
 Vega: A small European rocket that launches satellites.
 Ariane: A European rocket family that launches satellites.
 Falcon: A reusable rocket built by SpaceX.
@@ -826,10 +826,10 @@ Phoenix: A NASA lander that studied ice at Mars's north pole in 2008.
 InSight: A NASA lander that studied the inside of Mars.
 
 @ 1853 | Garden Insects
-Bee: A fuzzy flying insect that carries pollen between flowers.
-Butterfly: A colorful flying insect that visits flowers for nectar.
+Bee: An insect that spreads pollen as it collects nectar.
+Butterfly: A winged insect that pollinates flowers while feeding.
 Hoverfly: A small, bee-like fly that hovers over flowers and spreads pollen.
-Moth: A night-flying insect that pollinates flowers.
+Moth: A night-flying insect that pollinates some flowers.
 Ladybug: A small, round, spotted beetle that eats aphids.
 Lacewing: A delicate green insect whose young eat aphids.
 Mantis: A large insect that grabs and eats other insects.
@@ -844,13 +844,13 @@ Pill bug: A small, gray creature that rolls into a ball when disturbed.
 Millipede: A long, many-legged creature that eats decaying leaves in soil.
 
 @ 1854 | Doctor or Dentist
-Stethoscope: A tool doctors use to listen to a patient's heart and lungs.
+Stethoscope: A tool for listening to the heart and lungs.
 Bandage: A strip of cloth used to cover and protect a wound.
 Thermometer: A tool doctors use to measure body temperature.
-Prescription: A doctor's written order for medicine.
-Drill: A tool dentists use to remove decay from teeth.
-Braces: Metal or ceramic wires on teeth that straighten them over time.
-Floss: A thin thread dentists recommend for cleaning between teeth.
+Prescription: A written order for medicine from a doctor.
+Drill: A tool that removes decay from a tooth.
+Braces: Wires and brackets that straighten teeth.
+Floss: Thread used to clean between teeth.
 Toothbrush: A small brush for cleaning teeth.
 
 @ 1855 | Mineral Families
@@ -872,10 +872,10 @@ Labradorite: A feldspar gem that flashes blue and green colors.
 Amazonite: A blue-green feldspar gem.
 
 @ 1856 | Stationery
-Ballpoint: A pen with a tiny rolling ball at the tip that spreads ink.
+Ballpoint: A pen with a rolling ball at its tip.
 Rollerball: A pen with a rolling ball tip that uses thin, liquid ink.
-Fountain: A pen with a nib that draws ink from a refillable reservoir.
-Felt-tip: A pen with a soft, porous tip.
+Fountain: A pen filled with liquid ink, with a metal nib.
+Felt-tip: A pen with a soft fibrous tip.
 Legal pad: A pad of yellow lined paper.
 Notebook: A book of blank or lined pages for writing notes.
 Sticky note: A small paper slip with a sticky strip on the back.
@@ -890,18 +890,18 @@ Tab: A small projecting piece on a folder or divider for labeling.
 Label: A small slip of paper or sticker marked with a name or description.
 
 @ 1857 | Morning Drinks
-Latte: An espresso drink with a lot of steamed milk and a little foam.
-Mocha: An espresso drink mixed with chocolate and steamed milk.
+Latte: Espresso mixed with lots of steamed milk.
+Mocha: A coffee drink flavored with chocolate.
 Cappuccino: An espresso drink topped with thick foamy milk.
-Espresso: A small, strong shot of coffee made by forcing hot water through fine grounds.
-Chai: A spiced tea made with milk and sweetener, from India.
-Green: A tea made from unroasted leaves, with a fresh, grassy taste.
-Earl Grey: A black tea flavored with bergamot, a citrus fruit.
+Espresso: Strong coffee made by forcing hot water through fine grounds.
+Chai: A spiced tea made with milk.
+Green: A tea made from unfermented leaves, light in flavor.
+Earl Grey: A black tea flavored with bergamot.
 Herbal: A caffeine-free drink made by steeping herbs or flowers.
-Orange: A sweet-and-tangy juice from oranges.
-Apple: A sweet juice pressed from apples.
-Grape: A sweet juice pressed from grapes.
-Tomato: A tangy, savory juice made from tomatoes.
+Orange: A juice squeezed from a citrus fruit, popular at breakfast.
+Apple: A juice pressed from a crisp fruit.
+Grape: A sweet juice made from the purple fruit.
+Tomato: A savory juice from a red fruit.
 
 @ 1858 | Action Figures
 Pine: A tree; as a verb, to long for something.
@@ -934,9 +934,9 @@ Washed: A processing method in which fruit is removed from the beans before dryi
 Natural: A processing method in which whole coffee cherries are dried before the beans are removed.
 Honey: A processing method that leaves some sticky fruit on the beans while drying.
 Anaerobic: A processing method that ferments coffee in a sealed tank without oxygen.
-City: A medium roast level, just after the first crack.
+City: A medium roast level.
 Full city: A medium-dark roast level, just before the beans' oils show.
-Vienna: A dark roast level with a slight oily surface.
+Vienna: A medium-dark roast level.
 French: A very dark roast level with a bold, smoky flavor.
 
 @ 1860 | Winter Games
@@ -958,17 +958,17 @@ Ski jump: A sport where skiers fly off a ramp and try to land far away.
 Snowshoe: A race on foot wearing wide, flat frames to walk over snow.
 
 @ 1861 | Seafood Counter
-Salmon: A pink-fleshed fish that swims upstream to spawn.
+Salmon: A pink-fleshed fish that swims upriver to spawn.
 Flounder: A flat fish that lies on the sea floor with both eyes on one side.
 Grouper: A large, heavy-bodied fish found in warm seas.
 Sardine: A small, oily fish often sold in cans.
-Shrimp: A small shellfish with a curved tail.
+Shrimp: A small shellfish with a curved body and many legs.
 Crab: A shellfish with a hard shell and pincers.
-Lobster: A large shellfish with big claws and a hard shell.
-Clam: A shellfish with two hinged shells that lives in sand.
+Lobster: A shellfish with big claws and a hard shell.
+Clam: A shellfish with two hinged shells that lives buried in sand.
 Seal: A sea mammal with flippers and a sleek body.
 Otter: A playful, furry mammal that swims and eats shellfish.
-Dolphin: A smart, playful sea mammal with a curved snout.
+Dolphin: A playful, intelligent sea mammal with a curved snout.
 Whale: A huge sea mammal that breathes air through a blowhole.
 
 @ 1862 | Silly Point
@@ -1055,33 +1055,33 @@ Tater: Slang for a home run.
 
 @ 1867 | Road Trip
 Jerky: A chewy, dried meat snack.
-Trail mix: A snack of nuts, dried fruit, and sometimes chocolate.
+Trail mix: A snack mix of nuts, dried fruit, and sometimes chocolate.
 Chips: Thin, crunchy fried slices of potato.
 Licorice: A chewy candy with a sweet, anise flavor.
 Rest area: A roadside stop with restrooms and picnic spots.
-Diner: A casual restaurant that serves simple, hearty food.
+Diner: A casual restaurant that serves hearty meals all day.
 Gas station: A place that sells fuel for cars.
-Motel: A roadside hotel with rooms that open to a parking lot.
-I spy: A guessing game where you describe something you see.
-Slug bug: A car game where players call out when they spot a certain kind of small car.
-20 Questions: A guessing game where you ask yes-or-no questions to find an answer.
-Road bingo: A game where players mark off items they spot on a trip.
+Motel: A roadside hotel with rooms opening onto a parking lot.
+I spy: A guessing game: one player names something visible by its color or first letter.
+Slug bug: A game where you tap the arm of a rider when you spot a Volkswagen Beetle.
+20 Questions: A guessing game where you ask yes-or-no questions to find an object.
+Road bingo: A car game of marking off sights seen along the road.
 Cooler: An insulated box that keeps food and drinks cold.
 Map: A drawing of an area that shows roads and places.
 Pillow: A soft cushion for resting your head.
 Charger: A cord and plug that powers a phone or other device.
 
 @ 1868 | Party Supplies
-Balloons: Rubber bags filled with air or helium to decorate.
-Banner: A long strip of cloth or paper with a message, hung for a celebration.
-Streamers: Long, thin ribbons of paper hung as decoration.
-Confetti: Tiny colorful bits of paper tossed at celebrations.
+Balloons: Inflatable rubber bags filled with air or gas.
+Banner: A long sign or flag hung up, often reading Happy Birthday.
+Streamers: Long, thin strips of colored paper hung as decoration.
+Confetti: Tiny colored paper bits thrown to celebrate.
 Plates: Flat dishes that hold party food.
 Cups: Small, open containers for drinks.
 Napkins: Squares of paper or cloth for wiping hands and mouths.
 Forks: Pronged utensils for eating.
 Stickers: Small adhesive pictures handed out as favors.
-Bubbles: Soapy liquid blown into floating spheres.
+Bubbles: Soap bubbles blown from a wand at celebrations.
 Yo-yo: A toy on a string that spins down and back up.
 Whistle: A small toy that makes a shrill sound when blown.
 
@@ -1108,7 +1108,7 @@ Churro: A fried dough stick rolled in cinnamon sugar, from Spain and Mexico.
 Beignet: A square, fried pastry dusted with powdered sugar, popular in New Orleans.
 Funnel cake: A fried batter dessert poured in a swirling pattern, dusted with sugar.
 Zeppole: An Italian fried dough ball dusted with powdered sugar.
-Cruller: A twisted or ridged doughnut with a light, eggy texture.
+Cruller: A twisted, ridged doughnut.
 Fritter: A piece of fruit or batter fried in a doughnut-like crust.
 Bismarck: A round doughnut filled with jelly or cream.
 Long john: A long, rectangular doughnut, often topped with icing.
@@ -1162,14 +1162,14 @@ Glitter: Tiny shiny flakes used to add sparkle to crafts.
 Beads: Small decorative balls with holes, strung into jewelry.
 Felt: A soft, thick fabric used in crafts.
 Yarn: Spun thread used for knitting and crocheting.
-Acrylic: A fast-drying, water-based paint.
-Watercolor: A thin, see-through paint mixed with water.
-Oil: A slow-drying paint made with pigments and oil.
+Acrylic: A fast-drying plastic-based paint.
+Watercolor: A transparent paint thinned with water.
+Oil: Slow-drying paint made with pigment and oil.
 Spray: A paint that comes out of a can in a fine mist.
 
 @ 1874 | Sewing Machine
 Bobbin: A small spool that holds the lower thread in a sewing machine.
-Presser foot: The part that holds fabric flat as it is stitched.
+Presser foot: The part of a sewing machine that holds fabric flat as it stitches.
 Feed dog: The toothed part that moves fabric along under the needle.
 Needle plate: The metal plate under the needle that has a hole for it to pass through.
 Zigzag: A stitch that goes side to side in a pointed pattern.
@@ -1180,34 +1180,34 @@ Zipper: A fastener with two rows of teeth that lock together.
 Snap: A fastener of two small pieces that press together.
 Hook: A small curved metal fastener that catches on an eye.
 Elastic: A stretchy band that returns to its shape.
-Bias: The diagonal direction across woven fabric, which stretches the most.
-Grain: The direction of the threads running along woven fabric.
-Selvage: The tightly woven edge of a fabric that will not fray.
+Bias: The diagonal direction of fabric, which stretches.
+Grain: The direction of the threads in woven fabric.
+Selvage: The finished edge of a woven fabric that will not fray.
 Notch: A small cut or mark on a sewing pattern that helps pieces line up.
 
 @ 1875 | Legal Pad
-Pro bono: Latin for work done free of charge for the public good.
-Amicus: Latin for "friend," as in a friend of the court who offers advice on a case.
-Mens rea: Latin for "guilty mind," the intent to commit a crime.
+Pro bono: Legal work done for free for the public good.
+Amicus: A "friend of the court" who offers advice in a case.
+Mens rea: Guilty mind; the intent to commit a crime.
 Voir dire: The questioning of possible jurors before a trial.
 Appellate: A court that reviews decisions made by lower courts.
 Supreme: The highest court in a country or state.
 Circuit: A court that covers a region, or hears cases in many places.
 Family: A court that handles matters like divorce and custody.
 Burglary: Breaking into a building to steal.
-Fraud: Deceiving someone to gain money or goods.
+Fraud: Deliberate trickery to gain money or goods.
 Assault: An attack or threat of attack on another person.
 Forgery: Faking a document or signature in order to deceive.
 Will: A legal document that states who gets a person's belongings after death.
-Deed: A legal document that shows who owns a piece of property.
+Deed: A legal paper that shows who owns a property.
 Lease: A legal agreement to rent property for a set period.
 Contract: A legal agreement between two or more people.
 
 @ 1876 | House Hunting
-Bungalow: A small, one-story house, often with a porch.
-Ranch: A one-story house with a long, low shape.
-Colonial: A house style with a symmetrical front and a central door, from early America.
-Victorian: A house style from the late 1800s, with fancy trim and decorative details.
+Bungalow: A small, cozy house, often one story with a porch.
+Ranch: A one-story house with a low, wide shape.
+Colonial: A symmetrical house style with a central door, based on early American homes.
+Victorian: An ornate house style from the 1800s with decorative trim.
 Igloo: A dome-shaped shelter built from blocks of snow.
 Yurt: A round, tent-like home made of felt and wood, from Central Asia.
 Tipi: A cone-shaped tent of poles and skins, used by some Plains Native Americans.
@@ -1258,7 +1258,7 @@ Shovel: A broad-bladed tool for digging and moving soil.
 Spade: A flat-bladed digging tool with a straight edge.
 Trowel: A small hand tool for digging small holes.
 Auger: A spiral-bladed tool for drilling holes in the ground.
-Shears: Scissor-like garden tools for trimming hedges and grass.
+Shears: Large scissors-like tool for cutting hedges, metal, or cloth.
 Pruners: Hand clippers that snip small branches and stems.
 Loppers: Long-handled clippers that cut thick branches.
 Saw: A tool with a toothed blade for cutting wood.
@@ -1286,9 +1286,9 @@ Black ice: A thin, clear layer of ice on a road, hard to see.
 Glaze: A smooth layer of ice that coats surfaces after freezing rain.
 
 @ 1881 | Writing Systems
-Latin: The alphabet used to write English and many other languages.
-Cyrillic: The alphabet used to write Russian and other languages.
-Greek: The alphabet used to write Greek, with letters like alpha and beta.
+Latin: The alphabet used for English and many other languages.
+Cyrillic: The alphabet used for Russian and other languages.
+Greek: The alphabet of Greece, which gave us alpha and beta.
 Georgian: The alphabet used to write Georgian, spoken in the country of Georgia.
 Devanagari: A script used to write Hindi and several other Indian languages.
 Thai: The script used to write the Thai language.
@@ -1319,8 +1319,8 @@ Taipan: A very venomous Australian snake.
 
 @ 1883 | Phrasal Moves
 Code: To crack a code is to solve a secret message.
-Knuckles: To crack your knuckles is to make the joints pop.
-Whip: To crack a whip is to snap it to make a sharp sound.
+Knuckles: Finger joints you crack by pressing.
+Whip: A thing you crack to make a loud snap.
 Safe: To crack a safe is to open it without the combination.
 Party: To throw a party is to host one.
 Shade: To throw shade is to insult someone in a sly way.
@@ -1336,9 +1336,9 @@ Pool: To shoot pool is to play billiards.
 Film: To shoot a film is to record a movie.
 
 @ 1884 | Watchmaker
-Crown: The small knob on the side of a watch used to set the time.
-Bezel: The ring around a watch's face, often rotating or decorative.
-Dial: The face of a watch, showing the time.
+Crown: The knob on the side of a watch used to set the time.
+Bezel: The ring around a watch's face.
+Dial: The face of a watch, with the numbers and hands.
 Lug: The part of a watch case that holds the strap.
 Chronograph: A watch that has a built-in stopwatch.
 Tourbillon: A rotating cage that cancels out the effects of gravity on a watch's accuracy.
@@ -1349,41 +1349,41 @@ Automatic: A watch movement that winds itself through wrist motion.
 Manual: A watch movement that must be wound by hand.
 Kinetic: A watch movement powered by the motion of your arm, which charges a battery.
 Atomic: A clock that keeps extremely accurate time using atoms.
-Sundial: A device that tells time from the shadow of the sun.
+Sundial: A clock that tells time by the shadow of the sun.
 Water clock: An ancient device that measures time by the flow of water.
-Hourglass: A glass that measures time as sand trickles through a narrow neck.
+Hourglass: A glass with two bulbs that times by running sand.
 
 @ 1885 | Body Basics
 Scalp: The skin covering the top of the head.
 Temple: The flat part of the head beside the forehead and eye.
 Brow: The ridge of hair above the eye, or the forehead.
 Crown: The very top of the head.
-Palm: The inside surface of the hand.
+Palm: The inner surface of the hand.
 Knuckle: A joint of a finger where it bends.
 Thumb: The short, thick finger set apart from the others.
 Wrist: The joint connecting the hand to the arm.
-Heel: The back part of the foot beneath the ankle.
-Arch: The curved part of the foot between the heel and the ball.
+Heel: The back part of the foot.
+Arch: The curved middle part of the sole.
 Sole: The bottom surface of the foot.
 Toe: One of the five digits at the end of the foot.
 
 @ 1886 | Baker's Dozen
 Laminate: To fold butter into dough in layers, as for croissants.
-Proof: To let dough rise before baking.
+Proof: To let yeast dough rise before baking.
 Score: To cut slashes across dough before baking so it expands.
 Knead: To work dough by pressing and folding it.
-Choux: A light pastry dough used for cream puffs and eclairs.
-Puff: A flaky pastry dough that rises into layers when baked.
-Shortcrust: A crumbly, buttery pastry dough used for pies and tarts.
+Choux: A light dough used for eclairs and cream puffs.
+Puff: A dough layered with butter that rises into flaky layers.
+Shortcrust: A crumbly, buttery dough for pies and tarts.
 Filo: A paper-thin pastry dough, layered in baklava.
-Yeast: A tiny living organism that makes dough rise.
+Yeast: A living fungus that makes dough rise.
 Soda: Baking soda, a powder that makes baked goods rise.
 Levain: A bubbly mix of flour and water that makes bread rise, also called sourdough starter.
 Poolish: A wet pre-ferment of flour, water, and yeast used to flavor bread.
-Boule: A round loaf of bread, from the French word for "ball."
-Batard: A short, oval loaf of bread.
+Boule: A round French loaf of bread.
+Batard: A short, oval French loaf.
 Baguette: A long, thin French loaf with a crisp crust.
-Epi: A baguette cut into a shape that looks like a stalk of wheat.
+Epi: A French loaf shaped like a stalk of wheat.
 
 @ 1887 | Casino Night
 Red: A roulette bet on the red-colored numbers.
@@ -1395,8 +1395,8 @@ Boxcars: In craps, a roll of two sixes.
 Yo: In craps, a call for a roll of eleven.
 Hardway: In craps, a roll of a pair, such as two threes.
 Flop: In poker, the first three shared cards dealt face up.
-River: In poker, the fifth and final shared card.
-Ante: In poker, a small bet put in by every player before a hand begins.
+River: In poker, the fifth and final shared card dealt.
+Ante: In poker, a small bet put in before the cards are dealt.
 Muck: In poker, to throw your cards away without showing them.
 Payline: On a slot machine, the line where matching symbols must land to win.
 Jackpot: The biggest prize a slot machine can pay.
@@ -1499,18 +1499,18 @@ Bishop: A senior church leader in charge of a diocese.
 Deacon: A church officer ranking below a priest.
 Vicar: A priest in charge of a parish in the Church of England.
 General: A very high army rank for commanders of large forces.
-Major: A mid-ranking army officer, above captain.
-Colonel: A senior army officer who commands a regiment.
-Private: The lowest rank in an army.
+Major: An army officer above a captain.
+Colonel: A senior army officer, ranking above a major.
+Private: The lowest rank of soldier in an army.
 King: A male ruler of a kingdom.
 Queen: A female ruler of a kingdom, or the wife of a king.
 Dauphin: The title of the heir to the French throne.
 Infanta: The title of a daughter of the king of Spain or Portugal.
 
 @ 1894 | Storybook
-Dragon: A fire-breathing, winged beast in fairy tales.
+Dragon: A fire-breathing, scaly beast in legends.
 Unicorn: A white horse with a single horn on its forehead.
-Troll: A big, ugly creature in fairy tales that often lives under a bridge.
+Troll: A creature that lives under bridges in fairy tales.
 Mermaid: A sea creature with a woman's upper body and a fish's tail.
 King: A male ruler of a kingdom.
 Queen: A female ruler of a kingdom.
@@ -1547,7 +1547,7 @@ Fabada: A hearty Spanish stew of white beans and pork from Asturias.
 Pho: A Vietnamese noodle soup with beef or chicken in a fragrant broth.
 Laksa: A spicy noodle soup from Southeast Asia, in a coconut milk broth.
 Tom yum: A hot and sour Thai soup with lemongrass and shrimp.
-Miso: A Japanese soup made with fermented soybean paste.
+Miso: A soup of fermented soybean paste, common in Japan.
 Borscht: A beet soup from Eastern Europe, often served with sour cream.
 Solyanka: A thick, tangy Russian soup with meat or fish.
 Zurek: A Polish sour soup made from fermented rye flour.
@@ -1592,12 +1592,12 @@ Constant: A freediving event of diving deep using only your own strength.
 @ 1899 | Candy Shop
 Jawbreaker: A very hard, round candy that takes a long time to dissolve.
 Butterscotch: A hard candy made from brown sugar and butter.
-Peppermint: A minty hard candy, often in a swirl shape.
-Rock candy: Large sugar crystals grown on a string or stick.
+Peppermint: A hard candy flavored with cool mint, often striped red and white.
+Rock candy: Large sugar crystals, often grown on a stick.
 Gummy bear: A small, chewy, fruity bear-shaped candy.
 Licorice: A chewy candy flavored with a plant extract.
-Taffy: A soft, chewy candy that is pulled and stretched.
-Nougat: A soft, chewy candy made with honey and nuts.
+Taffy: A soft, stretchy candy that is pulled until it is chewy.
+Nougat: A soft, chewy candy made from sugar, honey, and nuts.
 Fudge: A soft, rich chocolate candy cut into squares.
 Bark: Chocolate poured flat and broken into pieces, often with nuts or fruit.
 Turtle: A chocolate candy made with pecans and caramel.

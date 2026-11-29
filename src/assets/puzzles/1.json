@@ -3353,7 +3353,7 @@
      "text": "A heavy noble gas used in bright lamps."
     },
     "Copper": {
-     "text": "A reddish metal element used in wires."
+     "text": "A reddish-orange metal that conducts electricity well."
     },
     "Zinc": {
      "text": "A bluish-white metal element used to coat steel."
@@ -4539,7 +4539,7 @@
      "text": "A cover for the center of a car wheel."
     },
     "Muffler": {
-     "text": "The part that quiets engine noise in the exhaust."
+     "text": "The part of a car's exhaust system that quiets engine noise."
     },
     "Pedal": {
      "text": "The part of a bike that you push with your foot to move."
@@ -4810,13 +4810,13 @@
      "text": "A group of cattle or other grazing animals."
     },
     "Den": {
-     "text": "A fox's or bear's hidden home."
+     "text": "A wild animal's hidden home, like a fox's."
     },
     "Hive": {
-     "text": "A home for a colony of bees."
+     "text": "The home of a colony of bees."
     },
     "Burrow": {
-     "text": "A hole in the ground dug by an animal like a rabbit."
+     "text": "A hole in the ground dug by a small animal."
     },
     "Stable": {
      "text": "A building where horses are kept."
@@ -5062,7 +5062,7 @@
    ],
    "defs": {
     "Boxer": {
-     "text": "A strong, muscular dog breed with a short muzzle."
+     "text": "A strong, muscular dog with a short muzzle."
     },
     "Pointer": {
      "text": "A hunting dog breed that stands still to point at game."
@@ -5101,7 +5101,7 @@
      "text": "A card game played in teams of two partners."
     },
     "Rummy": {
-     "text": "A card game of matching sets and runs."
+     "text": "A card game of matching sets and runs of cards."
     },
     "Snap": {
      "text": "A fast card game where players shout when two cards match."
@@ -6240,7 +6240,7 @@
      "text": "The seventh planet from the Sun, which spins on its side."
     },
     "Neptune": {
-     "text": "The eighth planet from the Sun, an icy blue giant."
+     "text": "The eighth and farthest planet from the Sun, an icy blue giant."
     },
     "Earth": {
      "text": "The third planet from the Sun and our home."
@@ -6973,7 +6973,7 @@
      "text": "The Norse god of thunder who carries a hammer."
     },
     "Odin": {
-     "text": "The chief of the Norse gods."
+     "text": "The chief of the Norse gods, called the All-Father."
     },
     "Loki": {
      "text": "The Norse trickster god."

@@ -189,10 +189,10 @@
    ],
    "defs": {
     "Pumpkin": {
-     "text": "A custard pie of spiced squash, a Thanksgiving classic."
+     "text": "A custard-style pie of spiced pumpkin, a fall favorite."
     },
     "Pecan": {
-     "text": "A pie made with a sweet, gooey nut filling."
+     "text": "A sweet pie of pecan nuts in a gooey syrup filling."
     },
     "Sweet potato": {
      "text": "A pie made with mashed orange sweet potatoes, a Southern favorite."
@@ -700,16 +700,16 @@
    ],
    "defs": {
     "Butternut": {
-     "text": "A tan winter squash with sweet, orange flesh and a long neck."
+     "text": "A tan, bell-shaped winter squash with sweet orange flesh."
     },
     "Acorn": {
-     "text": "A dark green, ribbed winter squash shaped like its namesake nut."
+     "text": "A dark green winter squash shaped like an acorn."
     },
     "Delicata": {
-     "text": "A small, oblong winter squash with cream and green stripes and an edible skin."
+     "text": "A small, cream-colored winter squash with green stripes."
     },
     "Kabocha": {
-     "text": "A Japanese winter squash with sweet, dense flesh."
+     "text": "A sweet Japanese winter squash with dark green skin."
     },
     "Zucchini": {
      "text": "A long, dark green summer squash."
@@ -991,13 +991,13 @@
    ],
    "defs": {
     "Trot": {
-     "text": "As in \"turkey trot\": a Thanksgiving-day fun run, or an old-time dance."
+     "text": "Completes TURKEY TROT, a fun run on Thanksgiving."
     },
     "Baster": {
-     "text": "As in \"turkey baster\": a kitchen tool with a bulb for squirting juices over a roast."
+     "text": "Completes TURKEY BASTER, a tool for spooning juices over a roast."
     },
     "Vulture": {
-     "text": "As in \"turkey vulture\": a large dark scavenging bird with a bare red head."
+     "text": "Completes TURKEY VULTURE, a large bird with a red head."
     },
     "Club": {
      "text": "As in \"turkey club\": a sandwich with turkey, bacon, lettuce, and tomato."
@@ -1063,10 +1063,10 @@
    ],
    "defs": {
     "Home": {
-     "text": "As in \"home plate\": the five-sided base in baseball where batters stand."
+     "text": "As in home plate. The base a baseball runner must reach to score."
     },
     "License": {
-     "text": "As in \"license plate\": the metal tag with letters and numbers on a vehicle."
+     "text": "As in license plate. The metal tag on a vehicle."
     },
     "Name": {
      "text": "As in \"name plate\": a small sign showing a person's name."
@@ -1213,10 +1213,10 @@
      "text": "A holiday party favor that bangs when two people pull its ends."
     },
     "Muscle": {
-     "text": "To pull one is to strain it by overstretching."
+     "text": "To pull a muscle is to strain it by overuse."
     },
     "Rank": {
-     "text": "To pull it is to use a higher authority to get your way, as in \"pull rank\"."
+     "text": "To pull rank is to use higher status to get your way."
     },
     "Stocking": {
      "text": "A sock-shaped bag that is stuffed with small gifts at Christmas."

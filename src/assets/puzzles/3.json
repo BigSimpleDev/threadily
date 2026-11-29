@@ -806,7 +806,7 @@
      "text": "A waterproof cap that keeps hair dry in the shower."
     },
     "Toilet": {
-     "text": "A bathroom fixture for waste, flushed with water."
+     "text": "The fixture used for getting rid of body waste."
     },
     "Towel rack": {
      "text": "A bar or frame on which bath towels are hung."
@@ -6735,13 +6735,13 @@
      "text": "Jackpot, a large prize in a game."
     },
     "Crack": {
-     "text": "Crackpot, a slang word for an eccentric person."
+     "text": "Completes CRACKPOT, a slang word for an eccentric person."
     },
     "Hot": {
      "text": "Hotpot, a stew or a table-top soup meal."
     },
     "Flower": {
-     "text": "Flowerpot, a container for growing plants."
+     "text": "Completes FLOWERPOT, a container for growing plants."
     },
     "Dust": {
      "text": "Dustpan, a flat scoop for sweeping up dirt."
@@ -7017,10 +7017,10 @@
      "text": "A gait in which both legs on one side move together."
     },
     "Canter": {
-     "text": "A smooth three-beat gait, faster than a trot."
+     "text": "A smooth, three-beat horse gait between a trot and a gallop."
     },
     "Trot": {
-     "text": "A bouncy two-beat gait."
+     "text": "A steady, two-beat horse gait faster than a walk."
     },
     "Blaze": {
      "text": "A wide white stripe down a horse's face."

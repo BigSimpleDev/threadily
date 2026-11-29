@@ -252,7 +252,7 @@
    ],
    "defs": {
     "Candy corn": {
-     "text": "A tri-colored, triangular candy in yellow, orange, and white."
+     "text": "A triangle-shaped, three-colored candy of Halloween."
     },
     "Gummy worms": {
      "text": "Chewy, wiggly fruit-flavored candies shaped like worms."
@@ -261,7 +261,7 @@
      "text": "Soft, chewy candies made from melted sugar and butter."
     },
     "Taffy": {
-     "text": "A stretchy, chewy candy that is pulled until smooth."
+     "text": "A soft, chewy candy that is pulled and stretched."
     },
     "Mummy dogs": {
      "text": "Hot dogs wrapped in strips of dough to look like bandaged mummies."
@@ -823,19 +823,19 @@
      "text": "A small bat of Latin America that feeds on animal blood."
     },
     "Fruit bat": {
-     "text": "A large bat that eats fruit and nectar."
+     "text": "A large bat that feeds on fruit and nectar."
     },
     "Flying fox": {
      "text": "A large fruit bat with a fox-like face."
     },
     "Pipistrelle": {
-     "text": "A small insect-eating bat common in Europe."
+     "text": "A tiny insect-eating bat common in Europe."
     },
     "Tarantula": {
-     "text": "A big, hairy spider, often found in warm, dry places."
+     "text": "A large, hairy spider that lives in burrows, often in warm regions."
     },
     "Black widow": {
-     "text": "A venomous spider with a red hourglass mark on its underside."
+     "text": "A venomous spider, shiny black with a red hourglass mark."
     },
     "Wolf spider": {
      "text": "A hairy hunting spider that chases prey instead of spinning a web."
@@ -853,7 +853,7 @@
      "text": "A small owl with ear tufts, known for its whinnying call."
     },
     "Great horned": {
-     "text": "As in \"great horned owl\": a large owl with feather tufts that look like horns."
+     "text": "A large owl with feather tufts that look like horns."
     }
    }
   },
@@ -896,16 +896,16 @@
    ],
    "defs": {
     "Crescent": {
-     "text": "The curved, sliver-shaped phase of the Moon."
+     "text": "A thin, curved sliver of the Moon."
     },
     "Gibbous": {
-     "text": "The Moon phase when more than half of it is lit but it is not yet full."
+     "text": "A Moon phase more than half lit but not yet full."
     },
     "Waxing": {
-     "text": "Growing larger, as the lit part of the Moon increases."
+     "text": "When the lit part of the Moon grows larger each night."
     },
     "Waning": {
-     "text": "Growing smaller, as the lit part of the Moon decreases."
+     "text": "When the lit part of the Moon shrinks each night."
     },
     "Harvest": {
      "text": "The name for the full moon nearest the autumn equinox."
@@ -1124,7 +1124,7 @@
      "text": "As in \"black magic\": sorcery used for evil, in stories."
     },
     "Friday": {
-     "text": "As in \"Black Friday\": the shopping day after Thanksgiving."
+     "text": "The shopping day after Thanksgiving."
     },
     "Peel": {
      "text": "As in \"orange peel\": the colorful outer skin of the fruit."

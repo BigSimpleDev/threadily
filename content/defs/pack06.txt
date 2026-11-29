@@ -152,7 +152,7 @@ Frank: A plain hot dog, short for frankfurter.
 @ 513 | Snack Bar
 Pie: A baked pastry crust filled with fruit or custard.
 Cake: A sweet baked dessert, often layered and frosted.
-Pudding: A soft, creamy dessert served in a cup or bowl.
+Pudding: A soft, sweet, creamy dessert.
 Cobbler: A baked fruit dessert with a biscuit or crumb topping.
 Juice: A drink squeezed from fruit or vegetables.
 Milk: A white drink from cows.
@@ -560,7 +560,7 @@ Drizzle: A light, fine rain.
 Downpour: A heavy, sudden fall of rain.
 Shower: A brief fall of rain.
 Sprinkle: A very light scatter of raindrops.
-Flurry: A brief, light fall of snow.
+Flurry: A light, brief snowfall.
 Blizzard: A severe snowstorm with strong winds and low visibility.
 Whiteout: A snowstorm so thick that you cannot see anything.
 Snowfall: The amount of snow that falls in a period of time.
@@ -710,16 +710,16 @@ Ski lift: A cable-and-chair system that carries skiers up a slope.
 @ 550 | Creepy Compounds
 Butter: Completes butterfly, an insect with colorful wings.
 Dragon: Completes dragonfly, a slender insect with two pairs of wings.
-Horse: Completes horsefly, a large biting fly.
+Horse: Completes HORSEFLY, a large fly whose bite is painful.
 Damsel: Completes damselfly, a slender insect like a dragonfly.
 Lady: Completes ladybug, a small red beetle with black spots.
 Bed: Completes bedbug, a tiny blood-feeding insect.
 Litter: Completes litterbug, someone who drops trash.
 Jitter: Completes jitterbug, a lively swing dance.
-Book: Completes bookworm, a person who loves to read.
+Book: Makes BOOKWORM, a person who loves reading.
 Inch: Completes inchworm, a caterpillar that moves in looping arches.
 Earth: Completes earthworm, a soft, segmented animal living in soil.
-Silk: Completes silkworm, a caterpillar that spins silk.
+Silk: Makes SILKWORM, the caterpillar that spins silk thread.
 Bumble: Completes bumblebee, a large, fuzzy bee.
 Spelling: Completes spelling bee, a contest of spelling words aloud.
 Honey: Completes honeybee, a bee that makes honey.
@@ -801,8 +801,8 @@ Mom: High-waisted jeans with a loose fit and tapered leg.
 
 @ 556 | Cat or Bird
 Whiskers: The stiff hairs on a cat's face that sense nearby objects.
-Hairball: A wad of fur a cat coughs up after grooming.
-Catnip: A minty herb that cats love to roll in.
+Hairball: A clump of fur a cat coughs up after grooming.
+Catnip: A minty herb that many cats find irresistible.
 Kitty litter: Granules in a box where a cat does its business.
 Feathers: The light, flat growths that cover a bird's body.
 Birdseed: A mix of seeds sold to feed birds.
@@ -877,9 +877,9 @@ Fork: To split into branches, or to dig with a fork.
 Labrador: A friendly, sturdy dog breed, often used as a guide or family pet.
 Bulldog: A stocky, wrinkled dog with a pushed-in nose.
 Shih Tzu: A small, long-haired dog breed from Tibet and China.
-Beagle: A small scent hound with floppy ears.
-Persian: A long-haired cat with a flat face.
-Siamese: A slender cat with blue eyes and dark points.
+Beagle: A small hound with floppy ears and a great sense of smell.
+Persian: A long-haired cat breed with a flat face.
+Siamese: A cat breed with blue eyes and a dark-pointed coat.
 Sphynx: A hairless cat breed with wrinkled skin.
 Burmese: A sleek, medium-sized cat with a silky coat.
 
@@ -1041,7 +1041,7 @@ Mayo: A creamy spread of oil and egg, short for mayonnaise.
 Farro: A chewy ancient wheat grain.
 Bulgur: Cracked wheat that has been partly boiled and dried.
 Polenta: Boiled cornmeal, an Italian staple.
-Barley: A chewy cereal grain used in soups and beer.
+Barley: A chewy grain used in soups and for malt.
 
 @ 572 | On Air
 Static: Crackling noise on a radio signal.
@@ -1122,10 +1122,10 @@ Worm: Completes bookworm, a person who loves reading.
 End: Completes bookend, a support that holds books upright.
 Case: Completes bookcase, a piece of furniture with shelves.
 Keeper: Completes bookkeeper, someone who records finances.
-Cook: Completes cookbook, a book of recipes.
-Note: Completes notebook, a book of blank pages for writing.
+Cook: Completes COOKBOOK, a book of recipes.
+Note: Completes NOTEBOOK, a book of blank pages for writing notes.
 Year: Completes yearbook, a school's annual photo book.
-Scrap: Completes scrapbook, an album for keepsakes.
+Scrap: Completes SCRAPBOOK, an album for pasting photos and keepsakes.
 Shake: Completes handshake, a greeting by clasping hands.
 Cuff: Completes handcuff, a metal ring used to restrain wrists.
 Writing: Completes handwriting, writing done by hand.
@@ -1134,8 +1134,8 @@ Back: Completes backhand, a tennis stroke with the back of the hand forward.
 Short: Completes shorthand, a quick system of writing.
 Under: Completes underhand, thrown with the arm below the shoulder.
 Second: Completes secondhand, previously owned or told by others.
-Fly: Completes firefly, a glowing beetle.
-Place: Completes fireplace, a hearth where a fire burns.
+Fly: Firefly, a beetle that glows at night.
+Place: Fireplace, a spot in a room for a fire.
 Wood: Completes firewood, logs for burning.
 Arm: Completes firearm, a gun.
 
@@ -1377,7 +1377,7 @@ Suspect: A person thought to be guilty of a crime.
 Alarm clock: A clock that rings at a set time to wake you.
 Breakfast: The first meal of the day.
 Commute: The daily trip to work or school.
-Sunrise: The time when the sun appears over the horizon.
+Sunrise: The time at dawn when the Sun appears over the horizon.
 Lights out: The time at night when everyone goes to sleep.
 Tuck in: To fold the covers snugly around someone in bed.
 Night cream: A moisturizer put on the face before bed.
@@ -1480,7 +1480,7 @@ Barfi: A fudge-like milk sweet eaten at Diwali.
 Gulab jamun: Fried milk dumplings soaked in rose syrup, eaten at Diwali.
 
 @ 600 | Suffix Society
-Friend: Completes friendship, a bond between friends.
+Friend: Completes FRIENDSHIP, the bond between friends.
 Court: Completes courtship, the period of romantic wooing.
 Member: Completes membership, belonging to a group.
 Citizen: Completes citizenship, the status of belonging to a nation.

@@ -808,7 +808,7 @@
      "text": "As in DRUMSTICK, a stick for beating a drum, or a chicken leg."
     },
     "Pan": {
-     "text": "Completes PANCAKE, a flat, round cake of batter cooked on a griddle."
+     "text": "Completes PANCAKE, a flat cake of batter fried on a griddle."
     },
     "Cup": {
      "text": "Completes CUPCAKE, a small cake baked in a paper cup."
@@ -823,10 +823,10 @@
      "text": "As in FOOTBALL, a team sport with an oval ball."
     },
     "Snow": {
-     "text": "Completes SNOWBALL, a ball of packed snow for throwing."
+     "text": "Completes SNOWBALL, a round lump of packed snow for throwing."
     },
     "Meat": {
-     "text": "Completes MEATBALL, ground meat shaped into a ball."
+     "text": "Completes MEATBALL, ground meat shaped into a ball and cooked."
     },
     "Pin": {
      "text": "Completes PINBALL, an arcade game with a metal ball."
@@ -3827,7 +3827,7 @@
      "text": "A threaded metal rod that is fastened with a nut."
     },
     "Rivet": {
-     "text": "A metal pin hammered flat on both ends to join plates."
+     "text": "A metal pin with a head, hammered flat on the other end to join plates."
     },
     "Washer": {
      "text": "A thin flat ring that goes under a nut or bolt."
@@ -8761,10 +8761,10 @@
      "text": "As in STAINED GLASS, colored glass used in church windows."
     },
     "Flash": {
-     "text": "Completes FLASHLIGHT, a small handheld electric torch."
+     "text": "Completes FLASHLIGHT, a small battery-powered handheld lamp."
     },
     "Spot": {
-     "text": "Completes SPOTLIGHT, a bright beam that lights one area."
+     "text": "Completes SPOTLIGHT, a strong beam of light aimed at one place."
     },
     "Moon": {
      "text": "As in \"Moonlight\", the glow from the Moon."
@@ -8833,7 +8833,7 @@
    ],
    "defs": {
     "Mile": {
-     "text": "Completes MILESTONE, a marker showing distance along a road."
+     "text": "Completes MILESTONE, a stone post marking distance along a road."
     },
     "Brim": {
      "text": "As in BRIMSTONE, an old word for sulfur."

@@ -150,13 +150,13 @@ Lip: Makes LIPSTICK, a color stick worn on the lips.
 Joy: Makes JOYSTICK, a control lever for games and aircraft.
 Chop: Makes CHOPSTICK, one of a pair of eating sticks.
 Drum: As in DRUMSTICK, a stick for beating a drum, or a chicken leg.
-Pan: Completes PANCAKE, a flat, round cake of batter cooked on a griddle.
+Pan: Completes PANCAKE, a flat cake of batter fried on a griddle.
 Cup: Completes CUPCAKE, a small cake baked in a paper cup.
 Fruit: As in FRUITCAKE, a dense cake with dried fruit and nuts.
 Pound: Completes POUNDCAKE, a rich, dense butter cake.
 Foot: As in FOOTBALL, a team sport with an oval ball.
-Snow: Completes SNOWBALL, a ball of packed snow for throwing.
-Meat: Completes MEATBALL, ground meat shaped into a ball.
+Snow: Completes SNOWBALL, a round lump of packed snow for throwing.
+Meat: Completes MEATBALL, ground meat shaped into a ball and cooked.
 Pin: Completes PINBALL, an arcade game with a metal ball.
 
 @ 1112 | Under Cover
@@ -666,7 +666,7 @@ Spork: A blend of spoon and fork.
 @ 1142 | Hardware Store
 Screw: A threaded metal pin twisted into wood or metal.
 Bolt: A threaded metal rod that is fastened with a nut.
-Rivet: A metal pin hammered flat on both ends to join plates.
+Rivet: A metal pin with a head, hammered flat on the other end to join plates.
 Washer: A thin flat ring that goes under a nut or bolt.
 Glue: A sticky liquid that bonds things together.
 Epoxy: A strong two-part glue that hardens when mixed.
@@ -1530,8 +1530,8 @@ Hour: As in HOURGLASS, a glass that times an hour with falling sand.
 Spy: As in SPYGLASS, a small telescope.
 Looking: As in LOOKING GLASS, an old word for a mirror.
 Stained: As in STAINED GLASS, colored glass used in church windows.
-Flash: Completes FLASHLIGHT, a small handheld electric torch.
-Spot: Completes SPOTLIGHT, a bright beam that lights one area.
+Flash: Completes FLASHLIGHT, a small battery-powered handheld lamp.
+Spot: Completes SPOTLIGHT, a strong beam of light aimed at one place.
 Moon: As in "Moonlight", the glow from the Moon.
 Lime: As in LIMELIGHT, the center of public attention.
 Friend: Completes FRIENDSHIP, the bond between friends.
@@ -1544,7 +1544,7 @@ False: As in FALSEHOOD, a lie.
 Neighbor: Completes neighborhood, the area around where you live.
 
 @ 1194 | Stone Cold
-Mile: Completes MILESTONE, a marker showing distance along a road.
+Mile: Completes MILESTONE, a stone post marking distance along a road.
 Brim: As in BRIMSTONE, an old word for sulfur.
 Cobble: Completes COBBLESTONE, a rounded stone used to pave old streets.
 Kidney: As in KIDNEY STONE, a hard lump that forms in the kidney.

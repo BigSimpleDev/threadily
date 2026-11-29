@@ -636,7 +636,7 @@ Neon: A noble gas that glows red-orange in signs.
 Argon: A noble gas used in light bulbs.
 Helium: A light noble gas that fills balloons.
 Xenon: A heavy noble gas used in bright lamps.
-Copper: A reddish metal element used in wires.
+Copper: A reddish-orange metal that conducts electricity well.
 Zinc: A bluish-white metal element used to coat steel.
 Nickel: A hard, silvery metal element used in coins.
 Cobalt: A hard, blue-gray metal element used in magnets.
@@ -867,7 +867,7 @@ Merge: A sign telling drivers that two lanes are joining into one.
 Clutch: The pedal in a manual car that disconnects the engine from the wheels.
 Radiator: The car part that cools the engine with liquid.
 Hubcap: A cover for the center of a car wheel.
-Muffler: The part that quiets engine noise in the exhaust.
+Muffler: The part of a car's exhaust system that quiets engine noise.
 Pedal: The part of a bike that you push with your foot to move.
 Spoke: A thin rod linking a bike wheel's hub to its rim.
 Chain: The loop of metal links that carries power to a bike's back wheel.
@@ -906,9 +906,9 @@ Pride: A group of lions.
 Pod: A group of whales or dolphins.
 Flock: A group of birds or sheep.
 Herd: A group of cattle or other grazing animals.
-Den: A fox's or bear's hidden home.
-Hive: A home for a colony of bees.
-Burrow: A hole in the ground dug by an animal like a rabbit.
+Den: A wild animal's hidden home, like a fox's.
+Hive: The home of a colony of bees.
+Burrow: A hole in the ground dug by a small animal.
 Stable: A building where horses are kept.
 
 @ 66 | Logged On
@@ -948,7 +948,7 @@ Pear: A sweet, soft fruit with a rounded bottom and narrow top.
 Date: A sticky, sweet fruit from a palm tree.
 
 @ 68 | Best Foot Forward
-Boxer: A strong, muscular dog breed with a short muzzle.
+Boxer: A strong, muscular dog with a short muzzle.
 Pointer: A hunting dog breed that stands still to point at game.
 Setter: A long-haired hunting dog breed.
 Corgi: A short-legged dog breed linked with Wales.
@@ -961,7 +961,7 @@ Harvard: An Ivy League university in Cambridge, Massachusetts.
 Princeton: An Ivy League university in New Jersey.
 Stanford: A private university in California.
 Bridge: A card game played in teams of two partners.
-Rummy: A card game of matching sets and runs.
+Rummy: A card game of matching sets and runs of cards.
 Snap: A fast card game where players shout when two cards match.
 War: A simple card game where the higher card wins each round.
 
@@ -1176,7 +1176,7 @@ Kettle: A pot with a spout used to boil water.
 @ 83 | Space Race
 Jupiter: The largest planet, a gas giant with a Great Red Spot.
 Uranus: The seventh planet from the Sun, which spins on its side.
-Neptune: The eighth planet from the Sun, an icy blue giant.
+Neptune: The eighth and farthest planet from the Sun, an icy blue giant.
 Earth: The third planet from the Sun and our home.
 Titan: The largest moon of Saturn, with a thick orange atmosphere.
 Europa: An icy moon of Jupiter that may hide an ocean.
@@ -1319,7 +1319,7 @@ Perseus: The Greek hero who defeated Medusa.
 Odysseus: The Greek hero who took ten years to travel home from Troy.
 Jason: The Greek hero who led the Argonauts to find the Golden Fleece.
 Thor: The Norse god of thunder who carries a hammer.
-Odin: The chief of the Norse gods.
+Odin: The chief of the Norse gods, called the All-Father.
 Loki: The Norse trickster god.
 Frigg: The Norse goddess of marriage, wife of Odin.
 Nike: A sportswear brand named for the Greek goddess of victory.
