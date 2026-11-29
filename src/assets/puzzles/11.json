@@ -707,7 +707,7 @@
      "text": "Completes KEYBOARD, the set of keys used to type."
     },
     "Card": {
-     "text": "Completes CARDBOARD. A small rectangle of stiff paper."
+     "text": "Completes CARDBOARD, a thick, stiff paper material used for boxes."
     },
     "Dash": {
      "text": "Completes DASHBOARD, the control panel in front of a driver."
@@ -716,19 +716,19 @@
      "text": "Completes CUPBOARD, a closed cabinet for dishes."
     },
     "Eye": {
-     "text": "Completes EYEBALL. The organ you see with."
+     "text": "Completes EYEBALL, the round part of the eye you see with."
     },
     "Meat": {
-     "text": "Completes MEATBALL. Food from animals."
+     "text": "Completes MEATBALL, a small ball of seasoned ground meat."
     },
     "Odd": {
-     "text": "Oddball, a strange person."
+     "text": "Completes ODDBALL, a strange or eccentric person."
     },
     "Gum": {
-     "text": "Completes GUMBALL. A chewy treat."
+     "text": "Completes GUMBALL, a round chewing-gum candy."
     },
     "Sword": {
-     "text": "Completes SWORDFISH. A long blade used as a weapon."
+     "text": "Completes SWORDFISH, a large ocean fish with a long, flat, pointed bill."
     },
     "Gold": {
      "text": "Completes GOLDFISH, a small orange pet fish."
@@ -2595,13 +2595,13 @@
      "text": "Completes CARJACK, to seize a vehicle by force."
     },
     "Crack": {
-     "text": "Crackpot, a slang word for an eccentric person."
+     "text": "Completes CRACKPOT, a slang word for an eccentric person."
     },
     "Honey": {
      "text": "Completes HONEYPOT, a jar for honey, or something that attracts."
     },
     "Flower": {
-     "text": "Flowerpot, a container for growing plants."
+     "text": "Completes FLOWERPOT, a container for growing plants."
     },
     "Chimney": {
      "text": "Completes CHIMNEY POT, a clay pipe on top of a chimney."
@@ -2619,7 +2619,7 @@
      "text": "Completes FAN MAIL, letters sent to a celebrity."
     },
     "Song": {
-     "text": "Completes SONGBIRD. Words set to music."
+     "text": "Completes SONGBIRD, a bird known for its musical call."
     },
     "Lady": {
      "text": "Completes LADYBIRD, a British name for a ladybug."
@@ -4138,7 +4138,7 @@
      "text": "A Cuban dance with a lively, syncopated beat."
     },
     "Rumba": {
-     "text": "A slow, sensual Latin ballroom dance from Cuba."
+     "text": "A slow, rhythmic Latin ballroom dance from Cuba."
     },
     "Lindy hop": {
      "text": "A swing dance created in 1920s Harlem."
@@ -4213,10 +4213,10 @@
      "text": "Completes FIREWALL, a barrier that blocks fire or unwanted computer traffic."
     },
     "Burn": {
-     "text": "Completes SUNBURN. To be damaged by fire or heat."
+     "text": "Completes SUNBURN, red, sore skin from too much sun."
     },
     "Dial": {
-     "text": "Completes SUNDIAL. The face of a clock or phone."
+     "text": "Completes SUNDIAL, a clock that tells time by the shadow the Sun casts."
     },
     "Glasses": {
      "text": "Completes SUNGLASSES, tinted eyewear."
@@ -5120,7 +5120,7 @@
      "text": "Completes BLUE CHIP, a reliable, valuable stock or company."
     },
     "Neck": {
-     "text": "Completes REDNECK, a slang term for a working-class rural person."
+     "text": "Completes REDNECK, a slang word, sometimes insulting, for a rural working-class person."
     },
     "Tape": {
      "text": "Completes RED TAPE, excessive bureaucratic rules."
@@ -6526,10 +6526,10 @@
      ]
     },
     "Worship": {
-     "text": "Ends with SHIP. To show deep respect and love, as for a god.",
+     "text": "Ends with HIP. To show deep respect and love, as for a god.",
      "mark": [
       [
-       3,
+       4,
        7
       ]
      ]
@@ -8361,10 +8361,10 @@
      "text": "A silent G. A tiny biting fly."
     },
     "Foreign": {
-     "text": "A word where the G is not pronounced."
+     "text": "Belonging to another country. The G is silent."
     },
     "Reign": {
-     "text": "A word where the G is not pronounced."
+     "text": "The period of a monarch's rule. The G is silent."
     },
     "Salmon": {
      "text": "A silent L. A pink fish that swims upstream to spawn."
@@ -9080,13 +9080,13 @@
      "text": "Completes EARLY BIRD, a person who arrives or gets up early."
     },
     "Jail": {
-     "text": "Completes JAILBIRD. A place where people are held for breaking the law."
+     "text": "Completes JAILBIRD, a person who is or often has been in prison."
     },
     "Love": {
      "text": "Completes LOVEBIRD, a small parrot that bonds closely with its mate."
     },
     "Mocking": {
-     "text": "Completes MOCKINGBIRD. Making fun of someone."
+     "text": "Completes MOCKINGBIRD, a gray bird that copies the songs of other birds."
     }
    }
   },

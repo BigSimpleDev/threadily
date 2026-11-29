@@ -131,14 +131,14 @@ Tarmac: The paved area at an airport where planes park and taxi.
 
 @ 1011 | Finish the Word
 Key: Completes KEYBOARD, the set of keys used to type.
-Card: Completes CARDBOARD. A small rectangle of stiff paper.
+Card: Completes CARDBOARD, a thick, stiff paper material used for boxes.
 Dash: Completes DASHBOARD, the control panel in front of a driver.
 Cup: Completes CUPBOARD, a closed cabinet for dishes.
-Eye: Completes EYEBALL. The organ you see with.
-Meat: Completes MEATBALL. Food from animals.
-Odd: Oddball, a strange person.
-Gum: Completes GUMBALL. A chewy treat.
-Sword: Completes SWORDFISH. A long blade used as a weapon.
+Eye: Completes EYEBALL, the round part of the eye you see with.
+Meat: Completes MEATBALL, a small ball of seasoned ground meat.
+Odd: Completes ODDBALL, a strange or eccentric person.
+Gum: Completes GUMBALL, a round chewing-gum candy.
+Sword: Completes SWORDFISH, a large ocean fish with a long, flat, pointed bill.
 Gold: Completes GOLDFISH, a small orange pet fish.
 Jelly: Completes JELLYFISH, a soft, stinging sea animal.
 Cat: As in CATFISH, a whiskered freshwater fish.
@@ -456,15 +456,15 @@ Lumber: Completes LUMBERJACK, a person who cuts down trees.
 Flap: Completes FLAPJACK, a pancake.
 Apple: Completes APPLEJACK, a brandy made from apples.
 Car: Completes CARJACK, to seize a vehicle by force.
-Crack: Crackpot, a slang word for an eccentric person.
+Crack: Completes CRACKPOT, a slang word for an eccentric person.
 Honey: Completes HONEYPOT, a jar for honey, or something that attracts.
-Flower: Flowerpot, a container for growing plants.
+Flower: Completes FLOWERPOT, a container for growing plants.
 Chimney: Completes CHIMNEY POT, a clay pipe on top of a chimney.
 Chain: Completes CHAIN MAIL, armor made of linked metal rings.
 Junk: Completes JUNK MAIL, unwanted advertising mail.
 Snail: Completes SNAIL MAIL, ordinary postal mail.
 Fan: Completes FAN MAIL, letters sent to a celebrity.
-Song: Completes SONGBIRD. Words set to music.
+Song: Completes SONGBIRD, a bird known for its musical call.
 Lady: Completes LADYBIRD, a British name for a ladybug.
 Blue: Completes BLUEBIRD, a small songbird with blue feathers.
 Thunder: Completes THUNDERBIRD, a mythical giant bird of Native American legend.
@@ -735,7 +735,7 @@ Achilles: The warrior of the Trojan War, famous for his weak heel.
 Salsa: A Latin dance with quick steps and hip movement.
 Samba: A rhythmic Brazilian dance.
 Mambo: A Cuban dance with a lively, syncopated beat.
-Rumba: A slow, sensual Latin ballroom dance from Cuba.
+Rumba: A slow, rhythmic Latin ballroom dance from Cuba.
 Lindy hop: A swing dance created in 1920s Harlem.
 Jitterbug: A fast, energetic swing dance of the 1940s.
 Charleston: A lively 1920s dance with swinging legs and knees.
@@ -750,8 +750,8 @@ Fly: Firefly, a beetle that glows at night.
 Place: Fireplace, a spot in a room for a fire.
 Work: Completes FIREWORK, an explosive that makes bursts of light.
 Wall: Completes FIREWALL, a barrier that blocks fire or unwanted computer traffic.
-Burn: Completes SUNBURN. To be damaged by fire or heat.
-Dial: Completes SUNDIAL. The face of a clock or phone.
+Burn: Completes SUNBURN, red, sore skin from too much sun.
+Dial: Completes SUNDIAL, a clock that tells time by the shadow the Sun casts.
 Glasses: Completes SUNGLASSES, tinted eyewear.
 Rise: Completes SUNRISE, the moment the Sun appears in the morning.
 Board: Starboard, the right-hand side of a ship.
@@ -922,7 +922,7 @@ Print: Completes BLUEPRINT, a detailed plan or design drawing.
 Bell: Completes BLUEBELL, a woodland flower with blue bell-shaped blooms.
 Bottle: Completes BLUEBOTTLE, a large buzzing blue-green fly.
 Chip: Completes BLUE CHIP, a reliable, valuable stock or company.
-Neck: Completes REDNECK, a slang term for a working-class rural person.
+Neck: Completes REDNECK, a slang word, sometimes insulting, for a rural working-class person.
 Tape: Completes RED TAPE, excessive bureaucratic rules.
 Handed: Completes RED-HANDED, caught in the act of doing something wrong.
 Herring: Completes RED HERRING, a misleading clue.
@@ -1162,7 +1162,7 @@ Combat: Com[bat] | Ends with BAT. A fight between armed forces.
 Scrape: Scr[ape] | Ends with APE. To rub off a surface with something sharp.
 Diagram: Diag[ram] | Ends with RAM. A simple drawing that explains how something works.
 Scowl: Sc[owl] | Ends with OWL. An angry, frowning look.
-Worship: Wor[ship] | Ends with SHIP. To show deep respect and love, as for a god.
+Worship: Wors[hip] | Ends with HIP. To show deep respect and love, as for a god.
 Linear: Lin[ear] | Ends with EAR. Arranged in a straight line.
 Urchin: Ur[chin] | Ends with CHIN. A mischievous street child, or a spiny sea animal.
 Mistletoe: Mistle[toe] | Ends with TOE. A plant hung at Christmas for kissing under.
@@ -1480,8 +1480,8 @@ Doubt: A feeling of uncertainty. The B is silent.
 Subtle: A silent B. Delicate and not obvious.
 Gnome: A silent G. A small, bearded garden figure from folklore.
 Gnat: A silent G. A tiny biting fly.
-Foreign: A word where the G is not pronounced.
-Reign: A word where the G is not pronounced.
+Foreign: Belonging to another country. The G is silent.
+Reign: The period of a monarch's rule. The G is silent.
 Salmon: A silent L. A pink fish that swims upstream to spawn.
 Yolk: A silent L. The yellow center of an egg.
 Calf: A silent L. A young cow, or the back of the lower leg.
@@ -1587,9 +1587,9 @@ Hobby: Completes HOBBY HORSE, a toy horse on a stick.
 Work: Completes WORKHORSE, a hard-working person or animal.
 Rocking: Completes ROCKING HORSE, a toy horse on curved runners.
 Early: Completes EARLY BIRD, a person who arrives or gets up early.
-Jail: Completes JAILBIRD. A place where people are held for breaking the law.
+Jail: Completes JAILBIRD, a person who is or often has been in prison.
 Love: Completes LOVEBIRD, a small parrot that bonds closely with its mate.
-Mocking: Completes MOCKINGBIRD. Making fun of someone.
+Mocking: Completes MOCKINGBIRD, a gray bird that copies the songs of other birds.
 
 @ 1098 | Prefix Pantry
 Cup: Buttercup, a small yellow wildflower.
