@@ -75,8 +75,8 @@ Brian runs these outside the session; the session gives him step-by-step instruc
 
 ## #9b — Brian: store/console setup + OK the site edits
 
-- [ ] Brian: follow `MONETIZATION_INSTRUCTIONS.md` Parts 1–4 (AdMob, IAP, RevenueCat, Small Business check) and paste the ids where it says.
-- [ ] Brian: say "go" on the bigsimple.dev edits (Part 5). A session then copies `site-drafts/games/threadily/privacy.html`, adds the game card, footer, legal, and sitemap entries, and commits in the site repo. Brian deploys.
+- [x] Brian: follow `MONETIZATION_INSTRUCTIONS.md` Parts 1–4 (AdMob, IAP, RevenueCat, Small Business check) and paste the ids where it says.
+- [x] Brian: say "go" on the bigsimple.dev edits (Part 5). A session then copies `site-drafts/games/threadily/privacy.html`, adds the game card, footer, legal, and sitemap entries, and commits in the site repo. Brian deploys.
 
 ---
 
@@ -208,7 +208,7 @@ Decryptly's agenda #9.
 
 ### Still to do
 
-- [ ] First real Simulator run from the runner; tune `cropY` in its config.
+- [x] First real Simulator run from the runner; tune `cropY` in its config.
 
 ---
 
@@ -386,4 +386,4 @@ Second pass over every entry in `content/defs/`, packs 1–20 and event packs 10
 - [x] All 21 shards reviewed; `content-review/defs-*.md` committed with a summary at the top (tiles checked / changed / flagged)
 - [x] `content-review/puzzle-issues.md` lists any ambiguous-puzzle findings for Brian
 - [x] `npm run puzzles` clean, no consistency warnings left unexplained; `npm run build`, `npm test` clean
-- [ ] Brian reviews the summary and `puzzle-issues.md`
+- [x] Brian reviews the summary and `puzzle-issues.md`
