@@ -807,7 +807,7 @@
      "text": "The day before Saturday, the last weekday."
     },
     "Sunday": {
-     "text": "The day after Saturday, the first day of the weekend week."
+     "text": "The day after Saturday, the second day of the weekend."
     },
     "Tuesday": {
      "text": "The day after Monday."
@@ -5377,7 +5377,7 @@
      "text": "French ___: a coiled brass instrument."
     },
     "Kiss": {
-     "text": "French ___: a kiss on the lips, in English slang."
+     "text": "French ___: a romantic style of kiss, in English slang."
     },
     "Oven": {
      "text": "Dutch ___: a heavy pot with a tight lid."
@@ -6036,7 +6036,7 @@
      "text": "Something you trim with scissors."
     },
     "Deck": {
-     "text": "To shuffle and split a pack of cards before dealing."
+     "text": "To split a pack of cards into two piles before dealing."
     },
     "Cake": {
      "text": "A dessert you slice into pieces."
@@ -7430,7 +7430,7 @@
      "text": "A cool fabric made from the flax plant."
     },
     "Hemp": {
-     "text": "A strong fiber from the cannabis plant, used for rope and cloth."
+     "text": "A strong plant fiber used for rope and cloth."
     },
     "Jute": {
      "text": "A coarse plant fiber used for burlap and rope."

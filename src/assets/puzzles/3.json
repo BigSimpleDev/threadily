@@ -974,7 +974,7 @@
      "text": "Used in \"break even,\" to end with no gain or loss."
     },
     "Dawn": {
-     "text": "Used in \"break dawn,\" when daylight first appears."
+     "text": "As in \"dawn breaks,\" when daylight first appears."
     },
     "Secret": {
      "text": "Used in \"keep a secret,\" to not tell what you know."
@@ -1499,7 +1499,7 @@
      "text": "The biggest city in Texas."
     },
     "Dallas": {
-     "text": "A major Texas city, home of the Cowboys."
+     "text": "A major city in North Texas."
     },
     "El Paso": {
      "text": "A Texas city on the Mexico border."
@@ -2992,7 +2992,7 @@
      "text": "Earthling, a person who lives on Earth."
     },
     "Ware": {
-     "text": "Earthenware, pottery made of baked clay."
+     "text": "Earthware, a form of earthenware: pottery made of baked clay."
     },
     "Port": {
      "text": "Airport, a place where planes take off and land."
@@ -6720,7 +6720,7 @@
    ],
    "defs": {
     "World": {
-     "text": "As in world Cup, a global soccer tournament."
+     "text": "As in world cup, a global soccer tournament."
     },
     "Egg": {
      "text": "As in egg cup, a small holder for a boiled egg."
@@ -6882,7 +6882,7 @@
    ],
    "defs": {
     "Volt": {
-     "text": "The unit of electric force."
+     "text": "The unit that measures electrical pressure, or voltage."
     },
     "Amp": {
      "text": "The unit of electric current."
@@ -7606,7 +7606,7 @@
      "text": "To present a plan in hopes of approval."
     },
     "Fit": {
-     "text": "A fit of anger or illness, as in \"to pitch a fit.\""
+     "text": "A burst of temper, as in \"pitch a fit.\""
     },
     "Novel": {
      "text": "To present a book idea to a publisher."

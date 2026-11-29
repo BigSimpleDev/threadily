@@ -152,7 +152,7 @@ Gnat: A tiny biting or swarming fly.
 @ 113 | Calendar
 Monday: The day after Sunday, the first weekday.
 Friday: The day before Saturday, the last weekday.
-Sunday: The day after Saturday, the first day of the weekend week.
+Sunday: The day after Saturday, the second day of the weekend.
 Tuesday: The day after Monday.
 March: The third month of the year.
 July: The seventh month of the year.
@@ -1015,7 +1015,7 @@ Cheese: Swiss ___: a mild cheese with large holes.
 Toast: French ___: bread dipped in egg and fried.
 Fries: French ___: long, thin fried potato sticks.
 Horn: French ___: a coiled brass instrument.
-Kiss: French ___: a kiss on the lips, in English slang.
+Kiss: French ___: a romantic style of kiss, in English slang.
 Oven: Dutch ___: a heavy pot with a tight lid.
 Treat: Dutch ___: a meal where each person pays for their own.
 Courage: Dutch ___: bravery from drinking alcohol, in an old idiom.
@@ -1126,7 +1126,7 @@ Bouillon: A clear broth, or a cube that makes one.
 @ 178 | Cut, Cast, Draw, Strike
 Diamond: A gem that is shaped by cutting.
 Hair: Something you trim with scissors.
-Deck: To shuffle and split a pack of cards before dealing.
+Deck: To split a pack of cards into two piles before dealing.
 Cake: A dessert you slice into pieces.
 Spell: A magic charm that you cast.
 Vote: A choice in an election, which you cast.
@@ -1396,7 +1396,7 @@ Mohair: A silky fiber from the Angora goat.
 Alpaca: A soft, warm fiber from a South American animal.
 Cotton: A soft plant fiber from the cotton boll.
 Linen: A cool fabric made from the flax plant.
-Hemp: A strong fiber from the cannabis plant, used for rope and cloth.
+Hemp: A strong plant fiber used for rope and cloth.
 Jute: A coarse plant fiber used for burlap and rope.
 Nylon: A strong, man-made fiber used for stockings and rope.
 Polyester: A man-made fiber used in clothing.
