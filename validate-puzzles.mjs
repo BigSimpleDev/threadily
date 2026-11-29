@@ -7,7 +7,7 @@
 //
 // Tile definitions (content/defs/packNN.txt) are re-checked from source here
 // (scripts/defs.mjs), along with whether the JSON "defs" are up to date.
-// Missing defs warn until DEFS_REQUIRED is flipped in scripts/defs.mjs.
+// Missing defs are errors while DEFS_REQUIRED is true in scripts/defs.mjs.
 import { readFileSync, readdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';

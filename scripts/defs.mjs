@@ -15,10 +15,9 @@
 // brackets removed it must equal the tile exactly. Lines starting with # are
 // comments.
 
-// Flip to true once every pack has its defs file (agenda #17, merge step):
-// missing files, puzzle blocks and tile entries then fail validation instead
-// of warning. Every other defs check is already an error.
-export const DEFS_REQUIRED = false;
+// Every pack has its defs file (agenda #17/#19): missing files, puzzle blocks
+// and tile entries fail validation. Set false only while drafting a new pack.
+export const DEFS_REQUIRED = true;
 
 export const DEF_MAX_CHARS = 110;
 
