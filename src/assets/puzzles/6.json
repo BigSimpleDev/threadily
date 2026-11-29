@@ -4555,13 +4555,7 @@
      ]
     },
     "Deltoid": {
-     "text": "Hides DELT, only part of the NATO letter DELTA; the shoulder muscle.",
-     "mark": [
-      [
-       0,
-       4
-      ]
-     ]
+     "text": "The rounded shoulder muscle. It holds only DELT, not the full NATO word DELTA."
     },
     "Kilowatt": {
      "text": "Hides KILO, a NATO phonetic letter; a thousand watts.",
@@ -6644,13 +6638,13 @@
    "note": "bully, gully, dolly, early / corner, mother, wander, caper / meadow, hallow, bellow, shadow / bandage, message, garage, damage",
    "defs": {
     "Bull": {
-     "text": "Adding the ending gives BULLY, someone who picks on weaker people."
+     "text": "Adding just Y (not LY) gives BULLY, someone who picks on weaker people."
     },
     "Gull": {
-     "text": "Adding the ending gives GULLY, a narrow ditch cut by water."
+     "text": "Adding just Y (not LY) gives GULLY, a narrow ditch cut by water."
     },
     "Doll": {
-     "text": "Adding the ending gives DOLLY, a toy doll's pet name or a wheeled platform."
+     "text": "Adding just Y (not LY) gives DOLLY, a child's word for a doll, or a wheeled platform for moving loads."
     },
     "Ear": {
      "text": "Adding LY gives EARLY, before the expected time."
