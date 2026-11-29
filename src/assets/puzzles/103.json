@@ -1066,8 +1066,8 @@
      "name": "Hides TREE",
      "tiles": [
       "Street",
-      "Retreat",
-      "Treaty",
+      "Streetcar",
+      "Treetop",
       "Entree"
      ]
     }
@@ -1154,11 +1154,23 @@
       ]
      ]
     },
-    "Retreat": {
-     "text": "To withdraw from a place or position. Does not actually hide TREE (RETREAT has only \"tre\")."
+    "Streetcar": {
+     "text": "A passenger vehicle that runs on rails along city streets. Hides TREE.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
     },
-    "Treaty": {
-     "text": "A formal agreement between nations. Does not actually hide TREE (TREATY has \"trea\")."
+    "Treetop": {
+     "text": "The highest branches of a tree. Hides TREE.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
     },
     "Entree": {
      "text": "The main course of a meal. Hides TREE.",

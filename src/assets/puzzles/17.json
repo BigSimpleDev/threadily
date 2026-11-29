@@ -3067,7 +3067,7 @@
      "tiles": [
       "Charleston",
       "Balboa",
-      "Peabody",
+      "Mazurka",
       "Strathspey"
      ]
     }
@@ -3115,8 +3115,8 @@
     "Balboa": {
      "text": "A swing dance from the Balboa area of California."
     },
-    "Peabody": {
-     "text": "A quick ballroom dance, also the name of a Massachusetts city."
+    "Mazurka": {
+     "text": "A lively Polish folk dance, named for the Masovia region around Warsaw."
     },
     "Strathspey": {
      "text": "A slow Scottish dance named for a Scottish river valley."
@@ -5261,7 +5261,7 @@
     {
      "name": "Break ___",
      "tiles": [
-      "Wind",
+      "Bread",
       "Camp",
       "News",
       "Even"
@@ -5305,8 +5305,8 @@
     "Tongue": {
      "text": "To stay silent."
     },
-    "Wind": {
-     "text": "As in break wind, a mild phrase for a bodily function."
+    "Bread": {
+     "text": "As in BREAK BREAD, to share a meal."
     },
     "Camp": {
      "text": "As in break camp, to pack up a campsite."
@@ -5769,7 +5769,7 @@
   {
    "id": 1668,
    "rating": 5,
-   "title": "Fill the Pantry",
+   "title": "Fill in the Blanks",
    "categories": [
     {
      "name": "___cake",

@@ -213,8 +213,8 @@ Mustard: Mu[star]d | A tangy yellow condiment. Hides STAR.
 Upstart: Up[star]t | A person who has just risen to power and acts boldly. Hides STAR.
 Startle: [Star]tle | To surprise suddenly. Hides STAR.
 Street: S[tree]t | A public road in a city or town. Hides TREE.
-Retreat: To withdraw from a place or position. Does not actually hide TREE (RETREAT has only "tre").
-Treaty: A formal agreement between nations. Does not actually hide TREE (TREATY has "trea").
+Streetcar: S[tree]tcar | A passenger vehicle that runs on rails along city streets. Hides TREE.
+Treetop: [Tree]top | The highest branches of a tree. Hides TREE.
 
 Entree: En[tree] | The main course of a meal. Hides TREE.
 

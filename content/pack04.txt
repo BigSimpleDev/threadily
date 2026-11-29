@@ -151,9 +151,9 @@ Watches: Pocket, Dive, Fitness, Chronograph
 
 @ 4 | Read It Out
 Two letters, said: Envy, Excel, Easy, Ivy
-Letter + number, said: Before, Canine, Elate, Tenor
+Letter + number, said: Before, Canine, Elate, Eaten
 One letter, said: Eye, Pea, Jay, Owe
-note=NV, XL, EZ, IV / B4, K9, L8, 10R / I, P, J, O
+note=NV, XL, EZ, IV / B4, K9, L8, E10 / I, P, J, O
 
 @ 2 | Kits and Caboodles
 First aid kit: Bandage, Gauze, Splint, Antiseptic
@@ -380,7 +380,7 @@ Gym classes: Spin, Pilates, Kickboxing, Aerobics
 Also a tree: Plane, Box, Ash, Elder
 Also a bird: Swift, Rail, Kite, Tern
 Also a fish: Drum, Pollock, Gar, Dory
-Also an insect: Fly, Cricket, Tick, Bug
+Also an insect: Fly, Cricket, Drone, Bug
 
 @ 3 | United States
 New England: Maine, Vermont, Connecticut, Rhode Island
@@ -408,7 +408,7 @@ Desk gadgets: Label maker, Shredder, Laminator, Hole punch
 @ 5 | Kitchen Varieties
 Tomatoes: Roma, Beefsteak, Plum, Grape
 Mushrooms: Shiitake, Portobello, Chanterelle, Button
-Salts: Kosher, Himalayan, Fleur de sel, Pink
+Salts: Kosher, Himalayan, Fleur de sel, Smoked
 Sugars: Brown, Powdered, Demerara, Turbinado
 Cabbages: Napa, Savoy, Bok choy, Red
 ~ Plum, Grape, Button
@@ -458,7 +458,7 @@ Math symbols: Infinity, Radical, Integral, Percent
 @ 5 | Ball, Bell, Bill, Bull, Bowl
 ___ball: Odd, Pin, Spit, Moth
 ___bell: Cow, Hare, Bar, Church
-___bill: Duck, Spoon, Play, Way
+___bill: Duck, Spoon, Shoe, Way
 ___bull: Pit, John, Sitting, Raging
 ___bowl: Dust, Salad, Rose, Sugar
 
@@ -505,10 +505,10 @@ Weather events: Derecho, Haboob, Microburst, Waterspout
 Precipitation: Graupel, Sleet, Hail, Drizzle
 
 @ 5 | Say It Again
-Sounds like a bird: Turn, Hock, Minor, Two can
+Sounds like a bird: Turn, Hock, Signet, Two can
 Sounds like a fruit: Pair, Plumb, Bury, Lyme
-Sounds like sea life: Base, Hearing, Wail, Tuner
-note=tern, hawk, mynah, toucan / pear, plum, berry, lime / bass, herring, whale, tuna
+Sounds like sea life: Soul, Muscle, Wail, Place
+note=tern, hawk, cygnet, toucan / pear, plum, berry, lime / sole, mussel, whale, plaice
 
 @ 2 | Common Sense
 Sight: Glimpse, Peek, Gaze, Squint

@@ -5332,7 +5332,7 @@
       "Toast",
       "Fries",
       "Horn",
-      "Kiss"
+      "Braid"
      ]
     },
     {
@@ -5340,7 +5340,7 @@
      "tiles": [
       "Oven",
       "Treat",
-      "Courage",
+      "Door",
       "Uncle"
      ]
     },
@@ -5376,8 +5376,8 @@
     "Horn": {
      "text": "French ___: a coiled brass instrument."
     },
-    "Kiss": {
-     "text": "French ___: a romantic style of kiss, in English slang."
+    "Braid": {
+     "text": "French ___: a hairstyle with three strands woven tight against the head."
     },
     "Oven": {
      "text": "Dutch ___: a heavy pot with a tight lid."
@@ -5385,8 +5385,8 @@
     "Treat": {
      "text": "Dutch ___: a meal where each person pays for their own."
     },
-    "Courage": {
-     "text": "Dutch ___: bravery from drinking alcohol, in an old idiom."
+    "Door": {
+     "text": "Dutch ___: a door split in half so the top can open alone."
     },
     "Uncle": {
      "text": "Dutch ___: a person who gives frank advice."
@@ -6006,7 +6006,7 @@
       "Spell",
       "Vote",
       "Shadow",
-      "Net"
+      "Doubt"
      ]
     },
     {
@@ -6050,8 +6050,8 @@
     "Shadow": {
      "text": "A dark shape you cast on the ground."
     },
-    "Net": {
-     "text": "A mesh you throw into the water to catch fish, which you cast."
+    "Doubt": {
+     "text": "A feeling of not being sure about something, which you cast."
     },
     "Bath": {
      "text": "Water you run in the tub, which you draw."
@@ -7485,17 +7485,17 @@
      ]
     },
     {
-     "name": "Behead → number",
+     "name": "Behead → color",
      "tiles": [
-      "Bone",
-      "Gone",
-      "Weight",
-      "Height"
+      "Bred",
+      "Slime",
+      "Steal",
+      "Prose"
      ]
     }
    ],
    "herrings": [
-    "Bone"
+    "Prose"
    ],
    "defs": {
     "Bowl": {
@@ -7522,17 +7522,17 @@
     "Clung": {
      "text": "Drop the C to get LUNG, a breathing organ."
     },
-    "Bone": {
-     "text": "Drop the B to get ONE, the number 1."
+    "Bred": {
+     "text": "Drop the B to get RED, the color of a ripe tomato."
     },
-    "Gone": {
-     "text": "Drop the G to get ONE, the number 1."
+    "Slime": {
+     "text": "Drop the S to get LIME, a bright yellow-green color."
     },
-    "Weight": {
-     "text": "Drop the W to get EIGHT, the number 8."
+    "Steal": {
+     "text": "Drop the S to get TEAL, a blue-green color."
     },
-    "Height": {
-     "text": "Drop the H to get EIGHT, the number 8."
+    "Prose": {
+     "text": "Drop the P to get ROSE, a pinkish color."
     }
    }
   },

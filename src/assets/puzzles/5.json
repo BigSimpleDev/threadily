@@ -703,7 +703,7 @@
       "Luna",
       "Atlas",
       "Sphinx",
-      "Hawk"
+      "Silk"
      ]
     },
     {
@@ -727,7 +727,6 @@
    ],
    "herrings": [
     "Sphinx",
-    "Hawk",
     "Atlas",
     "Admiral",
     "Skipper"
@@ -742,8 +741,8 @@
     "Sphinx": {
      "text": "A stout moth that hovers at flowers like a hummingbird."
     },
-    "Hawk": {
-     "text": "A hawk moth, another name for the fast-flying, hovering sphinx moth family."
+    "Silk": {
+     "text": "A moth whose caterpillar spins a cocoon of silk thread."
     },
     "Stag": {
      "text": "A beetle whose males have big antler-like jaws."
@@ -2624,7 +2623,7 @@
      "tiles": [
       "Beans",
       "Tea",
-      "Milk",
+      "Secret",
       "Guts"
      ]
     },
@@ -2657,8 +2656,8 @@
     "Tea": {
      "text": "To share the latest gossip."
     },
-    "Milk": {
-     "text": "The classic example of a mishap you should not cry over once it is done."
+    "Secret": {
+     "text": "To tell something you were supposed to keep hidden."
     },
     "Guts": {
      "text": "To tell everything you know, holding nothing back."
@@ -3677,7 +3676,7 @@
       "Fall",
       "Lance",
       "Style",
-      "Dom"
+      "Pass"
      ]
     },
     {
@@ -3733,8 +3732,8 @@
     "Style": {
      "text": "A swimming race in which any stroke is allowed."
     },
-    "Dom": {
-     "text": "The state of being free; the end of \"freedom.\""
+    "Pass": {
+     "text": "A ticket or permission that lets you in or off without paying or penalty."
     },
     "Book": {
      "text": "A kind of test where you may use your notes and texts."
@@ -6184,7 +6183,7 @@
      "name": "US national parks",
      "tiles": [
       "Zion",
-      "Glacier",
+      "Yosemite",
       "Acadia",
       "Arches"
      ]
@@ -6218,15 +6217,14 @@
     }
    ],
    "herrings": [
-    "Glacier",
     "Jasper"
    ],
    "defs": {
     "Zion": {
      "text": "A national park in Utah known for red cliffs and deep canyons."
     },
-    "Glacier": {
-     "text": "A national park in Montana known for mountains and lakes."
+    "Yosemite": {
+     "text": "A national park in California known for tall granite cliffs and waterfalls."
     },
     "Acadia": {
      "text": "A national park on the coast of Maine."
@@ -6309,12 +6307,12 @@
      "tiles": [
       "Incubate",
       "Concrete",
-      "Javelin",
+      "Timorous",
       "Capricorn"
      ]
     }
    ],
-   "note": "Lima, Paris, Bern, Riga / Nile, Lena, Indus, Oder / Etna, Alps, Hood, Cook / Cuba, Crete, Java, Capri",
+   "note": "Lima, Paris, Bern, Riga / Nile, Lena, Indus, Oder / Etna, Alps, Hood, Cook / Cuba, Crete, Timor, Capri",
    "defs": {
     "Climate": {
      "text": "Hides LIMA, the capital of Peru.",
@@ -6442,8 +6440,14 @@
       ]
      ]
     },
-    "Javelin": {
-     "text": "A light spear thrown in track and field."
+    "Timorous": {
+     "text": "Hides TIMOR, an island in Southeast Asia; shy and easily frightened.",
+     "mark": [
+      [
+       0,
+       5
+      ]
+     ]
     },
     "Capricorn": {
      "text": "Hides CAPRI, an island in Italy.",
@@ -6917,7 +6921,7 @@
       "Ibsen",
       "Chekhov",
       "Miller",
-      "Wilde"
+      "Sophocles"
      ]
     },
     {
@@ -6969,8 +6973,8 @@
     "Miller": {
      "text": "Arthur Miller, American playwright of \"Death of a Salesman.\""
     },
-    "Wilde": {
-     "text": "Oscar Wilde, Irish playwright of \"The Importance of Being Earnest.\""
+    "Sophocles": {
+     "text": "Ancient Greek playwright of \"Oedipus Rex\" and \"Antigone.\""
     },
     "Bronte": {
      "text": "A family of English sisters who wrote novels like Jane Eyre."
@@ -7931,7 +7935,7 @@
       "Slip",
       "Panther",
       "Floyd",
-      "Gin"
+      "Lady"
      ]
     }
    ],
@@ -7981,8 +7985,8 @@
     "Floyd": {
      "text": "A British rock band known for The Dark Side of the Moon."
     },
-    "Gin": {
-     "text": "A cocktail mixing gin with a splash of bitters."
+    "Lady": {
+     "text": "A sweet-tart, rosy apple variety."
     }
    }
   },
@@ -7994,7 +7998,7 @@
     {
      "name": "Spin ___",
      "tiles": [
-      "Wheel",
+      "Class",
       "Doctor",
       "Cycle",
       "Bowler"
@@ -8020,8 +8024,8 @@
     }
    ],
    "defs": {
-    "Wheel": {
-     "text": "A device that spins fibers into thread."
+    "Class": {
+     "text": "A group workout on stationary bikes, led by an instructor."
     },
     "Doctor": {
      "text": "A person who shapes how news is presented to the public."
@@ -8054,7 +8058,7 @@
      "text": "Worn so thin that the threads show."
     },
     "Worm": {
-     "text": "A tiny roundworm that infects pets and people."
+     "text": "Completes THREADWORM, a tiny roundworm that infects pets and people."
     }
    }
   }

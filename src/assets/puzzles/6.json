@@ -4457,12 +4457,12 @@
      "tiles": [
       "Golfer",
       "Hotelier",
-      "Deltoid",
+      "Climate",
       "Kilowatt"
      ]
     }
    ],
-   "note": "Polk, Bush, Ford, Pierce / Hades, Eros, Pan, Ares / Golf, Hotel, Delta, Kilo",
+   "note": "Polk, Bush, Ford, Pierce / Hades, Eros, Pan, Ares / Golf, Hotel, Lima, Kilo",
    "defs": {
     "Polka": {
      "text": "Hides POLK, James K. Polk, the 11th U.S. president; a lively dance.",
@@ -4554,8 +4554,14 @@
       ]
      ]
     },
-    "Deltoid": {
-     "text": "The rounded shoulder muscle. It holds only DELT, not the full NATO word DELTA."
+    "Climate": {
+     "text": "Hides LIMA, a NATO phonetic letter; the usual weather of a region.",
+     "mark": [
+      [
+       1,
+       5
+      ]
+     ]
     },
     "Kilowatt": {
      "text": "Hides KILO, a NATO phonetic letter; a thousand watts.",
@@ -6601,9 +6607,9 @@
     {
      "name": "Add LY",
      "tiles": [
-      "Bull",
-      "Gull",
-      "Doll",
+      "Week",
+      "Month",
+      "Ghost",
       "Ear"
      ]
     },
@@ -6635,16 +6641,16 @@
      ]
     }
    ],
-   "note": "bully, gully, dolly, early / corner, mother, wander, caper / meadow, hallow, bellow, shadow / bandage, message, garage, damage",
+   "note": "weekly, monthly, ghostly, early / corner, mother, wander, caper / meadow, hallow, bellow, shadow / bandage, message, garage, damage",
    "defs": {
-    "Bull": {
-     "text": "Adding just Y (not LY) gives BULLY, someone who picks on weaker people."
+    "Week": {
+     "text": "Adding LY gives WEEKLY, once every week."
     },
-    "Gull": {
-     "text": "Adding just Y (not LY) gives GULLY, a narrow ditch cut by water."
+    "Month": {
+     "text": "Adding LY gives MONTHLY, once every month."
     },
-    "Doll": {
-     "text": "Adding just Y (not LY) gives DOLLY, a child's word for a doll, or a wheeled platform for moving loads."
+    "Ghost": {
+     "text": "Adding LY gives GHOSTLY, pale and spooky like a spirit."
     },
     "Ear": {
      "text": "Adding LY gives EARLY, before the expected time."

@@ -2123,7 +2123,7 @@
       "Before",
       "Canine",
       "Elate",
-      "Tenor"
+      "Eaten"
      ]
     },
     {
@@ -2136,7 +2136,7 @@
      ]
     }
    ],
-   "note": "NV, XL, EZ, IV / B4, K9, L8, 10R / I, P, J, O",
+   "note": "NV, XL, EZ, IV / B4, K9, L8, E10 / I, P, J, O",
    "defs": {
     "Envy": {
      "text": "The letters N and V said aloud sound like this word."
@@ -2189,15 +2189,15 @@
       ]
      ]
     },
-    "Tenor": {
-     "text": "The number 10 and the letter R said aloud sound like this word.",
+    "Eaten": {
+     "text": "The letter E and the number 10 said aloud sound like this word.",
      "mark": [
       [
        0,
-       3
+       2
       ],
       [
-       3,
+       2,
        5
       ]
      ]
@@ -5401,7 +5401,7 @@
      "tiles": [
       "Fly",
       "Cricket",
-      "Tick",
+      "Drone",
       "Bug"
      ]
     }
@@ -5449,8 +5449,8 @@
     "Cricket": {
      "text": "An insect that chirps by rubbing its wings together."
     },
-    "Tick": {
-     "text": "A tiny blood-sucking pest that clings to skin; really an arachnid, not an insect."
+    "Drone": {
+     "text": "Also a male honeybee, which mates with the queen and does no work."
     },
     "Bug": {
      "text": "An insect, or one of the true bugs such as a stink bug."
@@ -5819,7 +5819,7 @@
       "Kosher",
       "Himalayan",
       "Fleur de sel",
-      "Pink"
+      "Smoked"
      ]
     },
     {
@@ -5880,8 +5880,8 @@
     "Fleur de sel": {
      "text": "A delicate French sea salt used to finish dishes."
     },
-    "Pink": {
-     "text": "A salt with a pink color, often from the Himalayas."
+    "Smoked": {
+     "text": "A salt dried over a wood fire to give it a smoky taste."
     },
     "Brown": {
      "text": "A moist sugar that contains molasses."
@@ -6518,7 +6518,7 @@
      "tiles": [
       "Duck",
       "Spoon",
-      "Play",
+      "Shoe",
       "Way"
      ]
     },
@@ -6572,8 +6572,8 @@
     "Spoon": {
      "text": "Spoonbill, a wading bird with a flat bill."
     },
-    "Play": {
-     "text": "Playbill, a printed program for a theater show."
+    "Shoe": {
+     "text": "Shoebill, a large African wading bird with a huge bill shaped like a shoe."
     },
     "Way": {
      "text": "Waybill, a document listing goods being shipped."
@@ -7196,7 +7196,7 @@
      "tiles": [
       "Turn",
       "Hock",
-      "Minor",
+      "Signet",
       "Two can"
      ]
     },
@@ -7212,14 +7212,14 @@
     {
      "name": "Sounds like sea life",
      "tiles": [
-      "Base",
-      "Hearing",
+      "Soul",
+      "Muscle",
       "Wail",
-      "Tuner"
+      "Place"
      ]
     }
    ],
-   "note": "tern, hawk, mynah, toucan / pear, plum, berry, lime / bass, herring, whale, tuna",
+   "note": "tern, hawk, cygnet, toucan / pear, plum, berry, lime / sole, mussel, whale, plaice",
    "defs": {
     "Turn": {
      "text": "Sounds like TERN, a seabird."
@@ -7227,8 +7227,8 @@
     "Hock": {
      "text": "Sounds like HAWK, a bird of prey."
     },
-    "Minor": {
-     "text": "Sounds close to MYNA, a talking bird."
+    "Signet": {
+     "text": "Sounds like CYGNET, a young swan."
     },
     "Two can": {
      "text": "Sounds like TOUCAN, a bird with a large colorful bill."
@@ -7245,17 +7245,17 @@
     "Lyme": {
      "text": "Sounds like LIME, a green citrus fruit."
     },
-    "Base": {
-     "text": "Sounds like BASS, a fish."
+    "Soul": {
+     "text": "Sounds like SOLE. The spirit of a person."
     },
-    "Hearing": {
-     "text": "Sounds close to HERRING, a small silvery fish."
+    "Muscle": {
+     "text": "Sounds like MUSSEL. Body tissue that moves the limbs."
     },
     "Wail": {
      "text": "Sounds like WHALE, a huge ocean mammal."
     },
-    "Tuner": {
-     "text": "Sounds close to TUNA, a big ocean fish."
+    "Place": {
+     "text": "Sounds like PLAICE. A location or spot."
     }
    }
   },

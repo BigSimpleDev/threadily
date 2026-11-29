@@ -2935,7 +2935,7 @@
       "Quake",
       "Worm",
       "Ling",
-      "Ware"
+      "Bound"
      ]
     },
     {
@@ -2991,8 +2991,8 @@
     "Ling": {
      "text": "Earthling, a person who lives on Earth."
     },
-    "Ware": {
-     "text": "Earthware, a form of earthenware: pottery made of baked clay."
+    "Bound": {
+     "text": "Completes EARTH___ to make earthbound, stuck on the ground."
     },
     "Port": {
      "text": "Airport, a place where planes take off and land."
@@ -6281,7 +6281,7 @@
      "tiles": [
       "Hermit",
       "Dungeness",
-      "Snow",
+      "Blue",
       "Fiddler"
      ]
     },
@@ -6334,8 +6334,8 @@
     "Dungeness": {
      "text": "A large edible crab from the Pacific coast."
     },
-    "Snow": {
-     "text": "A crab from cold northern seas, also sold as opilio."
+    "Blue": {
+     "text": "A crab with bright blue claws, common on the U.S. Atlantic coast."
     },
     "Fiddler": {
      "text": "A small crab whose male has one giant claw."
@@ -7753,7 +7753,7 @@
       "Basmati",
       "Arborio",
       "Jasmine",
-      "Wild"
+      "Sticky"
      ]
     },
     {
@@ -7810,8 +7810,8 @@
     "Jasmine": {
      "text": "A soft, fragrant long-grain rice from Thailand."
     },
-    "Wild": {
-     "text": "The dark, chewy seed of a water grass, called wild rice."
+    "Sticky": {
+     "text": "A short, glossy rice that clumps together when cooked."
     },
     "Arabica": {
      "text": "The most common coffee bean, known for a smooth flavor."

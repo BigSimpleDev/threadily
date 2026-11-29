@@ -483,7 +483,7 @@
       "Repeat",
       "Scornful",
       "Tarot",
-      "Actress"
+      "Beetle"
      ]
     },
     {
@@ -505,7 +505,7 @@
      ]
     }
    ],
-   "note": "Paris, Rome, Lima, Bern / pea, corn, taro, cress / harp, organ, cello, oboe / fir, oak, elm, ash",
+   "note": "Paris, Rome, Lima, Bern / pea, corn, taro, beet / harp, organ, cello, oboe / fir, oak, elm, ash",
    "defs": {
     "Comparison": {
      "text": "Hides PARIS, the capital of France.",
@@ -570,8 +570,14 @@
       ]
      ]
     },
-    "Actress": {
-     "text": "A woman who performs in plays, films, or television."
+    "Beetle": {
+     "text": "An insect with hard wing covers. Hides BEET, a vegetable.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
     },
     "Harpoon": {
      "text": "A spear thrown at whales. Hides HARP.",
@@ -1088,7 +1094,7 @@
       "Carpet",
       "Herring",
       "Handed",
-      "Neck"
+      "Panda"
      ]
     },
     {
@@ -1135,8 +1141,8 @@
     "Handed": {
      "text": "Caught in the act of doing something wrong."
     },
-    "Neck": {
-     "text": "As in redneck, an informal and sometimes insulting term for a rural worker."
+    "Panda": {
+     "text": "As in red panda, a small, tree-climbing mammal with reddish-brown fur."
     },
     "Chip": {
      "text": "As in blue chip, a reliable, high-value company or stock."
@@ -4556,7 +4562,7 @@
       "Court",
       "Fault",
       "Serve",
-      "Hold"
+      "Challenge"
      ]
     }
    ],
@@ -4606,8 +4612,8 @@
     "Serve": {
      "text": "A tennis opening shot; also to deliver a legal paper."
     },
-    "Hold": {
-     "text": "In tennis, to win your own serve game; in law, a court ruling."
+    "Challenge": {
+     "text": "In tennis, to ask for a line call to be checked; in law, to formally dispute something."
     }
    }
   },
@@ -5078,10 +5084,10 @@
      ]
     },
     {
-     "name": "Sounds new capitalized",
+     "name": "Lowercase, a new word",
      "tiles": [
       "Polish",
-      "Job",
+      "Titan",
       "Rainier",
       "Degas"
      ]
@@ -5125,16 +5131,16 @@
      "text": "A first name short for Susan."
     },
     "Polish": {
-     "text": "The language and people of Poland."
+     "text": "Capitalized, it means from Poland; lowercase, it means to rub until shiny."
     },
-    "Job": {
-     "text": "A figure in the Bible known for patience through suffering."
+    "Titan": {
+     "text": "Capitalized, a giant of Greek myth or a moon of Saturn; lowercase, a person of great power."
     },
     "Rainier": {
-     "text": "The Washington state mountain, Mount Rainier."
+     "text": "Capitalized, a mountain in Washington state; lowercase, it means more rainy."
     },
     "Degas": {
-     "text": "A French painter famed for his ballet dancers."
+     "text": "Capitalized, a French painter famed for ballet scenes; lowercase, it means removes gas."
     }
    }
   },
@@ -6392,12 +6398,12 @@
      "tiles": [
       "Swarm",
       "Cloud",
-      "Hive",
+      "Army",
       "Plague"
      ]
     }
    ],
-   "note": "crows, owls, starlings, larks / whales, fish, jellyfish, jellyfish / lions, tigers, leopards, jaguars / bees, gnats, bees, locusts",
+   "note": "crows, owls, starlings, larks / whales, fish, jellyfish, jellyfish / lions, tigers, leopards, jaguars / bees, gnats, ants, locusts",
    "defs": {
     "Murder": {
      "text": "A group of crows."
@@ -6441,8 +6447,8 @@
     "Cloud": {
      "text": "A group of gnats or locusts."
     },
-    "Hive": {
-     "text": "A colony of bees."
+    "Army": {
+     "text": "A group of ants or caterpillars."
     },
     "Plague": {
      "text": "A group of locusts."

@@ -51,10 +51,10 @@ Shapeshifters: Werewolf, Selkie, Skinwalker, Kitsune
 
 @ 4 | Built to Last
 Bridge types: Suspension, Cantilever, Truss, Bascule
-Dam types: Arch, Gravity, Embankment, Buttress
+Dam types: Composite, Gravity, Embankment, Buttress
 Towers: Minaret, Pagoda, Campanile, Spire
 Vaults: Barrel, Groin, Rib, Fan
-~ Arch, Barrel, Fan
+~ Barrel, Fan
 
 @ 1 | Clown or Magician
 Clown: Big shoes, Pie, Unicycle, Face paint
@@ -73,11 +73,11 @@ Cakes: Pound, Bundt, Carrot, Tres leches
 ~ Chess
 
 @ 5 | Sound Bites
-Sounds like a drink: Whine, Ail, Meed, Bier
+Sounds like a veggie: Leak, Beat, Charred, Let us
 Sounds like weather: Reign, Hale, Missed, Hays
-Sounds like card stuff: Hart, Nave, Pear, Auntie
-Sounds like a measure: Tun, Our, Not, Hurts
-note=wine, ale, mead, beer / rain, hail, mist, haze / heart, knave, pair, ante / ton, hour, knot, hertz
+Sounds like card stuff: Hart, Nave, Pear, Tray
+Sounds like a measure: Feat, Our, Not, Hurts
+note=leek, beet, chard, lettuce / rain, hail, mist, haze / heart, knave, pair, trey / feet, hour, knot, hertz
 
 @ 4 | Shell Game
 Clams: Littleneck, Quahog, Geoduck, Razor
@@ -124,9 +124,9 @@ Feeder pests: Squirrel, Grackle, Starling, Raccoon
 Anagram of water: Canoe, Artist, Dealt, Halos
 Anagram of a gem: Bury, Paler, Spline, Bream
 Anagram of a garment: Taco, Airs, Bore, Pace
-Anagram of a number: Net, There, Eon, Ether
+Anagram of a number: Net, There, Eon, Tow
 ~ Canoe, Bream
-note=ocean, strait, delta, shoal / ruby, pearl, spinel, amber / coat, sari, robe, cape / ten, three, one, three
+note=ocean, strait, delta, shoal / ruby, pearl, spinel, amber / coat, sari, robe, cape / ten, three, one, two
 
 @ 1 | Teacher or Chef
 Teacher: Lesson, Quiz, Chalk, Classroom
@@ -207,7 +207,7 @@ Japanese concepts: Kaizen, Ikigai, Wabi-sabi, Zen
 @ 5 | Name Givers
 Named a weekday: Tyr, Woden, Frigg, Thor
 Named a month: Janus, Maia, Juno, Augustus
-Named a planet: Jupiter, Uranus, Neptune, Pluto
+Named a (dwarf) planet: Jupiter, Uranus, Neptune, Pluto
 Named a brand: Nike, Ajax, Pandora, Hermes
 
 @ 2 | Music Class
@@ -288,7 +288,7 @@ Unicorn: Horn, Rainbow, Sparkle, Glitter
 Fragrance notes: Top, Heart, Base, Dry-down
 Scent families: Floral, Woody, Citrus, Gourmand
 Perfume ingredients: Musk, Ambergris, Oud, Vetiver
-Fragrance strengths: Parfum, Cologne, Extrait, Attar
+Fragrance strengths: Parfum, Cologne, Extrait, Mist
 ~ Heart, Base
 
 @ 3 | Knitting Basket

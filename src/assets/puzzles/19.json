@@ -1737,7 +1737,7 @@
       "Gear",
       "Vole",
       "Pried",
-      "Gnats"
+      "Fare"
      ]
     },
     {
@@ -1773,7 +1773,7 @@
     "Ocean",
     "Veal"
    ],
-   "note": "rage, love, pride, angst / tram, car, ship, canoe / pot, bowl, tray, spoon / isle, mesa, dune, vale",
+   "note": "rage, love, pride, fear / tram, car, ship, canoe / pot, bowl, tray, spoon / isle, mesa, dune, vale",
    "defs": {
     "Gear": {
      "text": "Anagram of RAGE, a feeling of intense anger."
@@ -1784,8 +1784,8 @@
     "Pried": {
      "text": "Anagram of PRIDE, a feeling of satisfaction in your achievements."
     },
-    "Gnats": {
-     "text": "Anagram of ANGST, a feeling of deep anxiety or dread."
+    "Fare": {
+     "text": "Anagram of FEAR, the feeling of being afraid. Also the price of a ride."
     },
     "Mart": {
      "text": "Anagram of TRAM, a streetcar that runs on rails."
@@ -5442,7 +5442,7 @@
      "name": "Things with feet",
      "tiles": [
       "Poem",
-      "Ruler",
+      "Stairs",
       "Mountain",
       "Page"
      ]
@@ -5485,8 +5485,8 @@
     "Poem": {
      "text": "Has feet, the repeating groups of beats in each line."
     },
-    "Ruler": {
-     "text": "Has feet, the 12-inch units of length that it measures and marks."
+    "Stairs": {
+     "text": "Has a foot, the bottom step where the staircase meets the floor."
     },
     "Mountain": {
      "text": "Has a foot, the base at the bottom of its slope."
@@ -7643,7 +7643,7 @@
      ]
     },
     {
-     "name": "Cockney around home",
+     "name": "Cockney for daily life",
      "tiles": [
       "Apples",
       "Dog",

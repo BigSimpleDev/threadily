@@ -1602,7 +1602,7 @@
       "Peas",
       "Whales",
       "Dolphins",
-      "Vanilla"
+      "Edamame"
      ]
     },
     {
@@ -1637,8 +1637,8 @@
     "Dolphins": {
      "text": "A group of dolphins swims together as a pod."
     },
-    "Vanilla": {
-     "text": "A flavoring that comes from the seed pod of an orchid."
+    "Edamame": {
+     "text": "Young soybeans that are served in their fuzzy green pod."
     },
     "Grapes": {
      "text": "Fruit that grows in a bunch on a vine."
@@ -2235,7 +2235,7 @@
      "name": "Sounds like body part",
      "tiles": [
       "Waste",
-      "Thai",
+      "Heal",
       "Naval",
       "Pour"
      ]
@@ -2268,13 +2268,13 @@
      ]
     }
    ],
-   "note": "waist, thigh, navel, pore / chard, taro, collard, morel / horse, lynx, moose, gnu / red, blue, wine, rose",
+   "note": "waist, heel, navel, pore / chard, taro, collard, morel / horse, lynx, moose, gnu / red, blue, wine, rose",
    "defs": {
     "Waste": {
      "text": "Sounds like WAIST, the middle of the body."
     },
-    "Thai": {
-     "text": "Sounds like THIGH, the upper part of the leg."
+    "Heal": {
+     "text": "Sounds like HEEL. To become well again."
     },
     "Naval": {
      "text": "Sounds like NAVEL, the belly button."
@@ -2562,7 +2562,7 @@
      "tiles": [
       "Cheese",
       "Wine",
-      "Steak",
+      "Parmesan",
       "Balsamic"
      ]
     },
@@ -2595,8 +2595,8 @@
     "Wine": {
      "text": "A drink that is aged in barrels or bottles."
     },
-    "Steak": {
-     "text": "Beef that is aged to make it tender."
+    "Parmesan": {
+     "text": "A hard Italian cheese that is aged for a year or more."
     },
     "Balsamic": {
      "text": "A dark Italian vinegar aged in wooden barrels."
@@ -4233,7 +4233,7 @@
      "tiles": [
       "Legion",
       "Centurion",
-      "Forum",
+      "Cohort",
       "Chariot"
      ]
     },
@@ -4275,8 +4275,8 @@
     "Centurion": {
      "text": "A Roman army officer commanding about 80 men."
     },
-    "Forum": {
-     "text": "The public square at the center of a Roman city."
+    "Cohort": {
+     "text": "A Roman army unit of several hundred soldiers."
     },
     "Chariot": {
      "text": "A two-wheeled cart pulled by horses, used in Roman races and war."
@@ -4327,7 +4327,7 @@
       "Redo",
       "Tank",
       "Plumb",
-      "Tang"
+      "Blues"
      ]
     },
     {
@@ -4340,7 +4340,7 @@
      ]
     }
    ],
-   "note": "bear, rat, cow, dog / red, tan, plum, tan / ear, shin, palm, hand",
+   "note": "bear, rat, cow, dog / red, tan, plum, blue / ear, shin, palm, hand",
    "defs": {
     "Beard": {
      "text": "BEAR plus D; cut the tail letter to get the animal.",
@@ -4405,12 +4405,12 @@
       ]
      ]
     },
-    "Tang": {
-     "text": "TAN plus G; cut the tail letter to get the color.",
+    "Blues": {
+     "text": "BLUE plus S; cut the tail letter to get the color.",
      "mark": [
       [
        0,
-       3
+       4
       ]
      ]
     },
@@ -5379,7 +5379,7 @@
      "tiles": [
       "Stab",
       "Reed",
-      "Liar",
+      "Tar",
       "Flow"
      ]
     },
@@ -5393,7 +5393,7 @@
      ]
     }
    ],
-   "note": "Damon, Liam, Ned, Amos / bats, deer, rail, wolf / pan, pot, mug, jar",
+   "note": "Damon, Liam, Ned, Amos / bats, deer, rat, wolf / pan, pot, mug, jar",
    "defs": {
     "Nomad": {
      "text": "Reversed, it spells DAMON, a boy's name."
@@ -5413,8 +5413,8 @@
     "Reed": {
      "text": "Reversed, it spells DEER, a hoofed animal."
     },
-    "Liar": {
-     "text": "Reversed, it spells RAIL, a small marsh bird."
+    "Tar": {
+     "text": "Reversed it spells RAT, a rodent. A sticky black substance."
     },
     "Flow": {
      "text": "Reversed, it spells WOLF, a wild canine."
@@ -6999,7 +6999,7 @@
      ]
     },
     {
-     "name": "Starts with a number",
+     "name": "Starts like a number",
      "tiles": [
       "Wonder",
       "Fortune",
@@ -7008,7 +7008,7 @@
      ]
     },
     {
-     "name": "Ends with a letter",
+     "name": "Ends like a letter",
      "tiles": [
       "Navy",
       "Pretty",
@@ -7806,7 +7806,7 @@
      "tiles": [
       "Inseam",
       "Rise",
-      "Sleeve",
+      "Chest",
       "Waist"
      ]
     },
@@ -7861,8 +7861,8 @@
     "Rise": {
      "text": "The distance from the fork of a pair of pants up to the top of the waistband."
     },
-    "Sleeve": {
-     "text": "The measurement or part of the jacket covering the arm."
+    "Chest": {
+     "text": "The measurement around the fullest part of the upper body."
     },
     "Waist": {
      "text": "The measurement around the middle of the body."

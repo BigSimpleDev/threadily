@@ -1467,7 +1467,7 @@
      "name": "Sounds like a bird",
      "tiles": [
       "Turn",
-      "Earn",
+      "Rob in",
       "Two can",
       "Hair on"
      ]
@@ -1491,7 +1491,7 @@
      ]
     }
    ],
-   "note": "mousse, torte, sundae, sweet / tern, erne, toucan, heron / satin, serge, rayon, nylon / nose, heel, sole, muscle",
+   "note": "mousse, torte, sundae, sweet / tern, robin, toucan, heron / satin, serge, rayon, nylon / nose, heel, sole, muscle",
    "defs": {
     "Moose": {
      "text": "Sounds like MOUSSE, a light, fluffy dessert."
@@ -1508,8 +1508,8 @@
     "Turn": {
      "text": "Sounds like TERN, a seabird."
     },
-    "Earn": {
-     "text": "Sounds like ERNE, a sea eagle that lives near coasts."
+    "Rob in": {
+     "text": "Sounds like ROBIN, a songbird with a red-orange breast."
     },
     "Two can": {
      "text": "Sounds like TOUCAN, a bird with a large colorful bill."
@@ -4732,7 +4732,7 @@
     {
      "name": "Things with keys",
      "tiles": [
-      "Florida",
+      "Keyboard",
       "Typewriter",
       "Cipher",
       "Accordion"
@@ -4767,8 +4767,8 @@
     }
    ],
    "defs": {
-    "Florida": {
-     "text": "The state that has a chain of islands called the Keys."
+    "Keyboard": {
+     "text": "A row of keys used for typing on a computer or playing music."
     },
     "Typewriter": {
      "text": "A machine that prints letters on paper when you press its keys."
@@ -5161,7 +5161,7 @@
       "Ogee",
       "Lancet",
       "Horseshoe",
-      "Corbel"
+      "Tudor"
      ]
     },
     {
@@ -5213,8 +5213,8 @@
     "Horseshoe": {
      "text": "A rounded arch that curves inward at the bottom, common in Moorish buildings."
     },
-    "Corbel": {
-     "text": "A stone or wooden bracket that sticks out from a wall to support something."
+    "Tudor": {
+     "text": "A flattened, wide pointed arch common in English buildings of the 1400s and 1500s."
     },
     "Oriel": {
      "text": "A bay window that juts out from an upper floor."
@@ -8506,7 +8506,7 @@
       "Stressed",
       "Stun",
       "Maps",
-      "Regal"
+      "Wets"
      ]
     },
     {
@@ -8522,7 +8522,7 @@
    "herrings": [
     "Gum"
    ],
-   "note": "dog, bat, deer, gnus / desserts, nuts, spam, lager / mug, pan, drawer, spool",
+   "note": "dog, bat, deer, gnus / desserts, nuts, spam, stew / mug, pan, drawer, spool",
    "defs": {
     "God": {
      "text": "Reversed, it spells DOG, an animal."
@@ -8545,8 +8545,8 @@
     "Maps": {
      "text": "Reversed, it spells SPAM, a canned meat."
     },
-    "Regal": {
-     "text": "Reversed, it spells LAGER, a kind of beer (not really a food)."
+    "Wets": {
+     "text": "Reversed, it spells STEW, a slow-cooked dish of meat and vegetables."
     },
     "Gum": {
      "text": "Reversed, it spells MUG, a drinking cup."

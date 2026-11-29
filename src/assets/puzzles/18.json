@@ -770,7 +770,7 @@
     {
      "name": "Dam types",
      "tiles": [
-      "Arch",
+      "Composite",
       "Gravity",
       "Embankment",
       "Buttress"
@@ -796,7 +796,6 @@
     }
    ],
    "herrings": [
-    "Arch",
     "Barrel",
     "Fan"
    ],
@@ -813,8 +812,8 @@
     "Bascule": {
      "text": "A drawbridge that lifts up on a hinge to let ships pass."
     },
-    "Arch": {
-     "text": "A dam curved upstream so the water's push is carried to the canyon walls."
+    "Composite": {
+     "text": "A dam built by combining two or more dam designs, such as gravity and arch."
     },
     "Gravity": {
      "text": "A dam so heavy that its own weight holds back the water."
@@ -1076,12 +1075,12 @@
    "title": "Sound Bites",
    "categories": [
     {
-     "name": "Sounds like a drink",
+     "name": "Sounds like a veggie",
      "tiles": [
-      "Whine",
-      "Ail",
-      "Meed",
-      "Bier"
+      "Leak",
+      "Beat",
+      "Charred",
+      "Let us"
      ]
     },
     {
@@ -1099,32 +1098,32 @@
       "Hart",
       "Nave",
       "Pear",
-      "Auntie"
+      "Tray"
      ]
     },
     {
      "name": "Sounds like a measure",
      "tiles": [
-      "Tun",
+      "Feat",
       "Our",
       "Not",
       "Hurts"
      ]
     }
    ],
-   "note": "wine, ale, mead, beer / rain, hail, mist, haze / heart, knave, pair, ante / ton, hour, knot, hertz",
+   "note": "leek, beet, chard, lettuce / rain, hail, mist, haze / heart, knave, pair, trey / feet, hour, knot, hertz",
    "defs": {
-    "Whine": {
-     "text": "Sounds like WINE, a drink made from grapes."
+    "Leak": {
+     "text": "Sounds like LEEK, an onion-like vegetable. Also a small hole that lets liquid escape."
     },
-    "Ail": {
-     "text": "Sounds like ALE, a malty drink. Also means to cause pain or trouble."
+    "Beat": {
+     "text": "Sounds like BEET, a deep red root vegetable. Also to win against someone."
     },
-    "Meed": {
-     "text": "Sounds like MEAD, a drink made from honey. Also means a reward."
+    "Charred": {
+     "text": "Sounds like CHARD, a leafy green vegetable. Also burned black on the outside."
     },
-    "Bier": {
-     "text": "Sounds like BEER, a drink brewed from grain. Also a stand that carries a coffin."
+    "Let us": {
+     "text": "Sounds like LETTUCE, a leafy salad vegetable. Also a polite way to suggest doing something."
     },
     "Reign": {
      "text": "Sounds like RAIN. The time a monarch rules."
@@ -1147,11 +1146,11 @@
     "Pear": {
      "text": "Sounds like PAIR, two cards of the same rank. Also a sweet fruit."
     },
-    "Auntie": {
-     "text": "Sounds like ANTE, the bet put in the pot before cards are dealt. Also a relative."
+    "Tray": {
+     "text": "Sounds like TREY, a card with the number three. Also a flat carrier for food."
     },
-    "Tun": {
-     "text": "Sounds like TON, a unit of weight. Also a large cask for wine."
+    "Feat": {
+     "text": "Sounds like FEET, units of length. Also a great or difficult achievement."
     },
     "Our": {
      "text": "Sounds like HOUR, a unit of time. Also means belonging to us."
@@ -1781,7 +1780,7 @@
       "Net",
       "There",
       "Eon",
-      "Ether"
+      "Tow"
      ]
     }
    ],
@@ -1789,7 +1788,7 @@
     "Canoe",
     "Bream"
    ],
-   "note": "ocean, strait, delta, shoal / ruby, pearl, spinel, amber / coat, sari, robe, cape / ten, three, one, three",
+   "note": "ocean, strait, delta, shoal / ruby, pearl, spinel, amber / coat, sari, robe, cape / ten, three, one, two",
    "defs": {
     "Canoe": {
      "text": "Anagram of OCEAN, a huge body of salt water. Also a light paddled boat."
@@ -1836,8 +1835,8 @@
     "Eon": {
      "text": "Anagram of ONE, the number for a single thing. Also a very long period of time."
     },
-    "Ether": {
-     "text": "Anagram of THREE. A light, colorless liquid once used as an anesthetic."
+    "Tow": {
+     "text": "Anagram of TWO. To pull a vehicle behind another."
     }
    }
   },
@@ -2945,7 +2944,7 @@
      ]
     },
     {
-     "name": "Named a planet",
+     "name": "Named a (dwarf) planet",
      "tiles": [
       "Jupiter",
       "Uranus",
@@ -4107,7 +4106,7 @@
       "Parfum",
       "Cologne",
       "Extrait",
-      "Attar"
+      "Mist"
      ]
     }
    ],
@@ -4161,8 +4160,8 @@
     "Extrait": {
      "text": "The French word for the most concentrated form of perfume."
     },
-    "Attar": {
-     "text": "A natural perfume oil, traditionally from flower petals."
+    "Mist": {
+     "text": "A very light, watery fragrance spray with the lowest oil content."
     }
    }
   },

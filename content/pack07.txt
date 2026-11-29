@@ -116,7 +116,7 @@ Smart: Clever, Bright, Astute, Shrewd
 
 @ 3 | Pack It In
 Comes in a pack: Gum, Wolves, Cards, Lies
-Comes in a pod: Peas, Whales, Dolphins, Vanilla
+Comes in a pod: Peas, Whales, Dolphins, Edamame
 Comes in a bunch: Grapes, Bananas, Keys, Flowers
 
 @ 1 | Land and Water
@@ -160,11 +160,11 @@ Bubble tea flavors: Taro, Thai, Brown sugar, Lychee
 Superfoods: Kale, Acai, Spirulina, Goji
 
 @ 4 | Sound Alikes
-Sounds like body part: Waste, Thai, Naval, Pour
+Sounds like body part: Waste, Heal, Naval, Pour
 Sounds like produce: Charred, Tarot, Collared, Moral
 Sounds like an animal: Hoarse, Links, Mousse, Knew
 Sounds like a color: Read, Blew, Whine, Rows
-note=waist, thigh, navel, pore / chard, taro, collard, morel / horse, lynx, moose, gnu / red, blue, wine, rose
+note=waist, heel, navel, pore / chard, taro, collard, morel / horse, lynx, moose, gnu / red, blue, wine, rose
 
 @ 2 | Shop Class
 Workshop: Clamp, Sawdust, Sander, Router
@@ -185,7 +185,7 @@ Desert features: Mesa, Butte, Arroyo, Playa
 
 @ 4 | Aged to Perfection
 Things that are graded: Eggs, Essays, Diamonds, Maple syrup
-Things that are aged: Cheese, Wine, Steak, Balsamic
+Things that are aged: Cheese, Wine, Parmesan, Balsamic
 Things that are cured: Olives, Salmon, Concrete, Leather
 
 @ 3 | Front Row
@@ -303,15 +303,15 @@ Bakery: Flour, Rolling pin, Cooling rack, Bagel
 
 @ 5 | Ancient Rulers
 Roman emperors: Augustus, Nero, Caligula, Hadrian
-Roman army: Legion, Centurion, Forum, Chariot
+Roman army: Legion, Centurion, Cohort, Chariot
 Pharaohs: Ramses, Tutankhamun, Cleopatra, Khufu
 Persian kings: Cyrus, Darius, Xerxes, Artaxerxes
 
 @ 5 | Tail End
 Curtail → animal: Beard, Rate, Cowl, Doge
-Curtail → color: Redo, Tank, Plumb, Tang
+Curtail → color: Redo, Tank, Plumb, Blues
 Curtail → body part: Earl, Shine, Palmy, Handy
-note=bear, rat, cow, dog / red, tan, plum, tan / ear, shin, palm, hand
+note=bear, rat, cow, dog / red, tan, plum, blue / ear, shin, palm, hand
 
 @ 2 | Wheel Count
 Two wheels: Bicycle, Motorcycle, Scooter, Dirt bike
@@ -378,9 +378,9 @@ Bird names: Robin, Jay, Raven, Wren
 
 @ 5 | Read Backward
 Reversed, a name: Nomad, Mail, Den, Soma
-Reversed, an animal: Stab, Reed, Liar, Flow
+Reversed, an animal: Stab, Reed, Tar, Flow
 Reversed, kitchenware: Nap, Top, Gum, Raj
-note=Damon, Liam, Ned, Amos / bats, deer, rail, wolf / pan, pot, mug, jar
+note=Damon, Liam, Ned, Amos / bats, deer, rat, wolf / pan, pot, mug, jar
 
 @ 3 | Pardon My French
 French pastries: Palmier, Kouign-amann, Canele, Financier
@@ -490,8 +490,8 @@ Rolls: Bowling ball, Thunder, Tumbleweed, Snowball
 
 @ 5 | Sounds Right
 Plural letters, said: Seize, Ewes, Wise, Owes
-Starts with a number: Wonder, Fortune, Tension, Wonton
-Ends with a letter: Navy, Pretty, Busy, Daisy
+Starts like a number: Wonder, Fortune, Tension, Wonton
+Ends like a letter: Navy, Pretty, Busy, Daisy
 note=C's, U's, Y's, O's / one, four, ten, one / V, T, Z, Z
 
 @ 3 | Gear Up
@@ -545,7 +545,7 @@ Romance: Regency, Rom-com, Paranormal, Western
 
 @ 4 | Tailor Made
 Suit parts: Lapel, Vent, Lining, Gorge
-Measurements: Inseam, Rise, Sleeve, Waist
+Measurements: Inseam, Rise, Chest, Waist
 Alterations: Take in, Let out, Hem, Taper
 Suit styles: Slim fit, Three-piece, Tuxedo, Morning suit
 Suiting fabrics: Pinstripe, Sharkskin, Gabardine, Flannel

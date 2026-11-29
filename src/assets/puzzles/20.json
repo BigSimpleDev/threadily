@@ -4589,11 +4589,11 @@
       "Word",
       "Pear",
       "Ling",
-      "Hell"
+      "Tone"
      ]
     }
    ],
-   "note": "swine, snail, shark, swan / shoe, sash, smock, slacks / squash, sailing, shooting, sprinting / sword, spear, sling, shell",
+   "note": "swine, snail, shark, swan / shoe, sash, smock, slacks / squash, sailing, shooting, sprinting / sword, spear, sling, stone",
    "defs": {
     "Wine": {
      "text": "Add S to get SWINE, a pig. Also a drink made from grapes."
@@ -4640,8 +4640,8 @@
     "Ling": {
      "text": "Add S to get SLING, a weapon that hurls stones. Also a long, thin fish."
     },
-    "Hell": {
-     "text": "Add S to get SHELL, an artillery round. Also a hard outer case."
+    "Tone": {
+     "text": "Add S to get STONE, a rock thrown or slung as a simple weapon. Also a quality of sound."
     }
    }
   },
@@ -8001,8 +8001,8 @@
      "tiles": [
       "Balloon",
       "Coffee",
-      "Bookkeeper",
-      "Committee"
+      "Success",
+      "Tattoo"
      ]
     },
     {
@@ -8044,11 +8044,11 @@
     "Coffee": {
      "text": "Has two double letters, FF and EE."
     },
-    "Bookkeeper": {
-     "text": "Has three double letters: OO, KK, EE. Also a person who records accounts."
+    "Success": {
+     "text": "Has two double letters, CC and SS. Also reaching a goal."
     },
-    "Committee": {
-     "text": "Has three double letters: MM, TT, EE. Also a group chosen to handle a task."
+    "Tattoo": {
+     "text": "Has two double letters, TT and OO. Also a design inked into skin."
     },
     "Rhythm": {
      "text": "A pattern of beats; spelled with no vowels except Y."
