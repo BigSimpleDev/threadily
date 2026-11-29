@@ -7052,13 +7052,13 @@
      "text": "Completes eyelash, a hair on the edge of the eyelid."
     },
     "Sore": {
-     "text": "Completes EYE___ to make eyesore."
+     "text": "Completes EYE___ to make eyesore, an ugly sight."
     },
     "Witness": {
      "text": "Completes eyewitness, a person who saw an event happen."
     },
     "Mark": {
-     "text": "Completes EAR___ to make earmark."
+     "text": "Completes EAR___ to make earmark, to set something aside for a purpose."
     },
     "Wig": {
      "text": "Completes EAR___ to make earwig, an insect."
@@ -7085,10 +7085,10 @@
      "text": "Completes LIP___ to make lipstick."
     },
     "Service": {
-     "text": "Completes LIP___ to make lip service."
+     "text": "Completes LIP___ to make lip service, support in words only."
     },
     "Sync": {
-     "text": "Completes LIP___ to make lip-sync."
+     "text": "Completes LIP___ to make lip-sync, to mouth words along with a recording."
     },
     "Read": {
      "text": "Completes LIP___ to make lip-read, to understand speech by watching the mouth."
@@ -7130,19 +7130,19 @@
    ],
    "defs": {
     "Shine": {
-     "text": "Completes MOON___ to make moonshine."
+     "text": "Completes MOON___ to make moonshine, the light of the moon."
     },
     "Beam": {
      "text": "Moonbeam, a ray of light from the Moon."
     },
     "Struck": {
-     "text": "Completes MOON___ to make moonstruck."
+     "text": "Completes MOON___ to make moonstruck, dazed or dreamy."
     },
     "Stone": {
      "text": "Completes MOON___ to make moonstone, a pale gem."
     },
     "Line": {
-     "text": "Completes SKY___ to make skyline."
+     "text": "Completes SKY___ to make skyline, the outline of buildings against the sky."
     },
     "Lark": {
      "text": "Completes SKY___ to make skylark, a songbird."
@@ -7151,7 +7151,7 @@
      "text": "Completes SKY___ to make skydiver."
     },
     "Rocket": {
-     "text": "Completes SKY___ to make skyrocket."
+     "text": "Completes SKY___ to make skyrocket, to rise very fast."
     },
     "Worm": {
      "text": "Earthworm, a long, soft creature that lives in soil."
@@ -7160,7 +7160,7 @@
      "text": "Earthling, a person who lives on Earth."
     },
     "Bound": {
-     "text": "Completes EARTH___ to make earthbound."
+     "text": "Completes EARTH___ to make earthbound, stuck on the ground."
     },
     "Shaking": {
      "text": "Completes EARTH___ to make earthshaking, very important."
@@ -7349,7 +7349,7 @@
      "text": "A small, golden, sweet plum from France."
     },
     "Satsuma": {
-     "text": "A Japanese plum variety, though also a seedless mandarin."
+     "text": "A Japanese plum variety with dark red flesh."
     }
    }
   },
@@ -8842,7 +8842,7 @@
    "note": "carp/grouse both mean complain; bug/badger both mean pester",
    "defs": {
     "Flounder": {
-     "text": "A flatfish that lives on the sea floor."
+     "text": "A flatfish that lives on the sea floor, or to struggle clumsily."
     },
     "Carp": {
      "text": "A freshwater fish, or to complain."
@@ -8963,7 +8963,7 @@
      ]
     },
     "Marigold": {
-     "text": "GOLD, a precious metal, is hidden inside.",
+     "text": "A bright yellow-orange garden flower. Hides GOLD, a metal.",
      "mark": [
       [
        4,

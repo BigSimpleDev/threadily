@@ -1281,9 +1281,9 @@ Parade: A procession of floats, music, and costumed performers.
 @ 1379 | Face Value
 Brow: Completes eyebrow, the arch of hair above the eye.
 Lash: Completes eyelash, a hair on the edge of the eyelid.
-Sore: Completes EYE___ to make eyesore.
+Sore: Completes EYE___ to make eyesore, an ugly sight.
 Witness: Completes eyewitness, a person who saw an event happen.
-Mark: Completes EAR___ to make earmark.
+Mark: Completes EAR___ to make earmark, to set something aside for a purpose.
 Wig: Completes EAR___ to make earwig, an insect.
 Ache: Completes EAR___ to make earache.
 Lobe: Completes EAR___ to make earlobe.
@@ -1292,22 +1292,22 @@ Dive: Completes nosedive, a steep plunge headfirst.
 Gay: Completes NOSE___ to make nosegay, a small bunch of flowers.
 Job: Completes nose job, slang for surgery that reshapes the nose.
 Stick: Completes LIP___ to make lipstick.
-Service: Completes LIP___ to make lip service.
-Sync: Completes LIP___ to make lip-sync.
+Service: Completes LIP___ to make lip service, support in words only.
+Sync: Completes LIP___ to make lip-sync, to mouth words along with a recording.
 Read: Completes LIP___ to make lip-read, to understand speech by watching the mouth.
 
 @ 1380 | Heavenly Compounds
-Shine: Completes MOON___ to make moonshine.
+Shine: Completes MOON___ to make moonshine, the light of the moon.
 Beam: Moonbeam, a ray of light from the Moon.
-Struck: Completes MOON___ to make moonstruck.
+Struck: Completes MOON___ to make moonstruck, dazed or dreamy.
 Stone: Completes MOON___ to make moonstone, a pale gem.
-Line: Completes SKY___ to make skyline.
+Line: Completes SKY___ to make skyline, the outline of buildings against the sky.
 Lark: Completes SKY___ to make skylark, a songbird.
 Diver: Completes SKY___ to make skydiver.
-Rocket: Completes SKY___ to make skyrocket.
+Rocket: Completes SKY___ to make skyrocket, to rise very fast.
 Worm: Earthworm, a long, soft creature that lives in soil.
 Ling: Earthling, a person who lives on Earth.
-Bound: Completes EARTH___ to make earthbound.
+Bound: Completes EARTH___ to make earthbound, stuck on the ground.
 Shaking: Completes EARTH___ to make earthshaking, very important.
 
 @ 1381 | Fast Food
@@ -1344,7 +1344,7 @@ Zinfandel: A red grape grown for wine in California.
 Damson: A small, tart, dark purple plum.
 Greengage: A sweet, green-yellow plum.
 Mirabelle: A small, golden, sweet plum from France.
-Satsuma: A Japanese plum variety, though also a seedless mandarin.
+Satsuma: A Japanese plum variety with dark red flesh.
 
 @ 1383 | Haunted House
 Ghost: A spirit of a dead person said to haunt a place.
@@ -1603,7 +1603,7 @@ Doggerel: [Dog]gerel | Clumsy, silly verse. Hides DOG, a mammal.
 Apex: [Ape]x | The highest point. Hides APE, a mammal.
 
 @ 1399 | Animal Instincts
-Flounder: A flatfish that lives on the sea floor.
+Flounder: A flatfish that lives on the sea floor, or to struggle clumsily.
 Carp: A freshwater fish, or to complain.
 Skate: A flat fish related to rays, or to glide on skates.
 Smelt: A small silvery fish, or to melt ore to get metal.
@@ -1624,7 +1624,7 @@ Wolf: A wild doglike mammal, or to eat greedily.
 Ironic: [Iron]ic | Meaning the opposite of what's expected. Hides IRON, a metal.
 Tinder: [Tin]der | Dry material used to start a fire. Hides TIN, a metal.
 Leadership: [Lead]ership | The act of guiding a group. Hides LEAD, a metal.
-Marigold: Mari[gold] | GOLD, a precious metal, is hidden inside.
+Marigold: Mari[gold] | A bright yellow-orange garden flower. Hides GOLD, a metal.
 Propagate: Prop[agate] | To spread or breed plants. Hides AGATE, a gem.
 Jaded: [Jade]d | Worn out and bored. Hides JADE, a gem.
 Chamber: Ch[amber] | A room, or an enclosed space. Hides AMBER, a gem.
