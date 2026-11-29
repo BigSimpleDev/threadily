@@ -214,6 +214,8 @@ Decryptly's agenda #9.
 
 ## #17 — Deeper dive: tile definitions, wordplay highlights, review board
 
+**Status:** All done except one box (2026-11-29). Every tile in all 23 packs has a def; build, 150 tests and lint clean; review board, def cards and highlights browser-checked when built and again on 11 puzzles (158 cards, 148 highlights) at 375px. **Blocked:** `DEFS_REQUIRED` stays `false` until Brian swaps the 8 broken wordplay tiles listed at the top of `content-review/puzzle-issues.md`, which are its only errors. Then flip it and move this item.
+
 Covers **every** puzzle: packs 1–20 (2,000 puzzles) **and** event packs 101 Halloween, 102 Thanksgiving, 103 Christmas (20 each). That's ~27,900 tiles, about 13,500 distinct words. Future event packs ship with their defs file.
 
 ### A. Content: one entry per tile, in context
@@ -341,24 +343,26 @@ Header buttons (hint, back) stay disabled during review, as after a win today. B
 ### Done when
 
 - [ ] `content/defs/` covers all 23 packs; every tile has an entry; `npm run puzzles` clean with missing defs as an error
-- [ ] No changes to `content/packNN.txt` or puzzle ids/order
-- [ ] Only locked or hint-pinned tiles open a def card; marks highlight correctly; pool/unlocked tiles behave as before
-- [ ] Review board works from the win modal (normal, practice, event) and the daily-won result; the bar's buttons work; lost daily has no review
-- [ ] `npm run build`, `npm test`, `npm run lint` clean
-- [ ] **Browser checks** (`npm start` + Claude in Chrome, ~440×956):
-  - [ ] **Plain puzzle** (pack 1 #1): lock a category, tap its tiles, confirm pool tiles don't open defs.
-  - [ ] **Wordplay puzzle**, both kinds:
+- [x] No changes to `content/packNN.txt` or puzzle ids/order
+- [x] Only locked or hint-pinned tiles open a def card; marks highlight correctly; pool/unlocked tiles behave as before
+- [x] Review board works from the win modal (normal, practice, event) and the daily-won result; the bar's buttons work; lost daily has no review
+- [x] `npm run build`, `npm test`, `npm run lint` clean
+- [x] **Browser checks** (`npm start` + Claude in Chrome, ~440×956):
+  - [x] **Plain puzzle** (pack 1 #1): lock a category, tap its tiles, confirm pool tiles don't open defs.
+  - [x] **Wordplay puzzle**, both kinds:
     - one with a `Body part + a letter` / `Hides a body part` category: the highlight shows SHIN in "Shine"
     - one `Anagram` category
-  - [ ] **Hint:** buy a hint, tap the pinned tile before its category is locked.
-  - [ ] **Win, then Review board:** tap tiles, then Next / Share / Pack from the bar.
-  - [ ] **Event puzzle** (pack 103, window widened temporarily then restored).
-  - [ ] **Daily:** won → Review board; lost → no review.
-- [ ] `CLAUDE.md` + `PUZZLES.md` updated
+  - [x] **Hint:** buy a hint, tap the pinned tile before its category is locked.
+  - [x] **Win, then Review board:** tap tiles, then Next / Share / Pack from the bar.
+  - [x] **Event puzzle** (pack 103, window widened temporarily then restored).
+  - [x] **Daily:** won → Review board; lost → no review.
+- [x] `CLAUDE.md` + `PUZZLES.md` updated
 
 ---
 
 ## #18 — Verify the #17 content
+
+**Status:** Verify done (2026-11-29): 27,908 tiles checked, 178 defs changed, 2,531 aligned across packs (`defs-alignment.tsv`, consistency warnings 2,221 → 0); `content-review/puzzle-issues.md` has 96 entries with "Fix first" tables. Waiting on Brian's review.
 
 Second pass over every entry in `content/defs/`, packs 1–20 and event packs 101–103. Runs after #17 is merged.
 
@@ -379,7 +383,7 @@ Second pass over every entry in `content/defs/`, packs 1–20 and event packs 10
 
 ### Done when
 
-- [ ] All 21 shards reviewed; `content-review/defs-*.md` committed with a summary at the top (tiles checked / changed / flagged)
-- [ ] `content-review/puzzle-issues.md` lists any ambiguous-puzzle findings for Brian
-- [ ] `npm run puzzles` clean, no consistency warnings left unexplained; `npm run build`, `npm test` clean
+- [x] All 21 shards reviewed; `content-review/defs-*.md` committed with a summary at the top (tiles checked / changed / flagged)
+- [x] `content-review/puzzle-issues.md` lists any ambiguous-puzzle findings for Brian
+- [x] `npm run puzzles` clean, no consistency warnings left unexplained; `npm run build`, `npm test` clean
 - [ ] Brian reviews the summary and `puzzle-issues.md`
