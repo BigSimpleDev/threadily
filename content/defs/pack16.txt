@@ -901,7 +901,7 @@ War: A simple kids game where the higher card wins each round.
 Old Maid: A kids game where you try not to be left with the odd queen.
 Slapjack: A kids game where players slap the jacks.
 Klondike: The classic solitaire game, often just called solitaire.
-Spider: A solitaire game played with two decks and eight piles.
+Spider: A solitaire game played with two decks, building runs from king down to ace.
 FreeCell: A solitaire game where all cards are dealt face up.
 Pyramid: A solitaire game that matches cards totaling thirteen.
 Blackjack: A casino game where you try to reach twenty-one without going over.
@@ -967,7 +967,7 @@ Degas: A French painter famed for his ballet dancers.
 Clownfish: A small orange fish with white stripes that lives among anemones.
 Angelfish: A flat, colorful reef fish.
 Parrotfish: A bright reef fish with a beak-like mouth.
-Tang: A flat, colorful reef fish.
+Tang: An oval, brightly colored reef fish with a sharp spine near its tail.
 Hammerhead: A shark with a wide, flat, hammer-shaped head.
 Great white: A large, powerful shark, one of the biggest predators in the sea.
 Mako: A very fast shark.
@@ -1300,7 +1300,7 @@ Zodiac signs: The astrological year has twelve of these.
 Apostles: Jesus chose twelve of these followers.
 
 @ 1582 | Life Science
-Kingdom: The highest rank in biological classification, such as animals or plants.
+Kingdom: A top rank in biological classification, such as animals or plants.
 Phylum: A rank in classification below kingdom.
 Genus: A rank in classification below family and above species.
 Order: A rank in classification between class and family.
@@ -1361,7 +1361,7 @@ Broadway: The long New York avenue famed for its theater district.
 Rivoli: A Paris street with arcades along the Tuileries Garden.
 Montaigne: A Paris avenue lined with luxury fashion houses.
 Haussmann: A grand Paris boulevard named for the city's 19th-century planner.
-La Fayette: A Paris street home to department stores, Galeries Lafayette.
+La Fayette: A long Paris street named for the Marquis de Lafayette.
 Rodeo: A Beverly Hills shopping street in Los Angeles.
 Sunset: A famous Los Angeles boulevard stretching from downtown to the sea.
 Mulholland: A winding Los Angeles road along the Hollywood Hills.
@@ -1631,4 +1631,4 @@ Chartreuse: A bright yellowish green.
 Mustard: A dark, brownish yellow.
 Canary: A bright, light yellow.
 Saffron: A deep orange-yellow.
-Lemon: A bright, light yellow.
+Lemon: A bright, sharp yellow, like the fruit.

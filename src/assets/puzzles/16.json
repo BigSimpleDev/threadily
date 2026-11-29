@@ -4833,7 +4833,7 @@
      "text": "The classic solitaire game, often just called solitaire."
     },
     "Spider": {
-     "text": "A solitaire game played with two decks and eight piles."
+     "text": "A solitaire game played with two decks, building runs from king down to ace."
     },
     "FreeCell": {
      "text": "A solitaire game where all cards are dealt face up."
@@ -5185,7 +5185,7 @@
      "text": "A bright reef fish with a beak-like mouth."
     },
     "Tang": {
-     "text": "A flat, colorful reef fish."
+     "text": "An oval, brightly colored reef fish with a sharp spine near its tail."
     },
     "Hammerhead": {
      "text": "A shark with a wide, flat, hammer-shaped head."
@@ -7041,7 +7041,7 @@
    ],
    "defs": {
     "Kingdom": {
-     "text": "The highest rank in biological classification, such as animals or plants."
+     "text": "A top rank in biological classification, such as animals or plants."
     },
     "Phylum": {
      "text": "A rank in classification below kingdom."
@@ -7339,7 +7339,7 @@
      "text": "A grand Paris boulevard named for the city's 19th-century planner."
     },
     "La Fayette": {
-     "text": "A Paris street home to department stores, Galeries Lafayette."
+     "text": "A long Paris street named for the Marquis de Lafayette."
     },
     "Rodeo": {
      "text": "A Beverly Hills shopping street in Los Angeles."
@@ -8789,7 +8789,7 @@
      "text": "A deep orange-yellow."
     },
     "Lemon": {
-     "text": "A bright, light yellow."
+     "text": "A bright, sharp yellow, like the fruit."
     }
    }
   }
