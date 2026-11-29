@@ -463,3 +463,208 @@ The browser test passed (notes in `agenda_completed.md` #2); this needs Brian's 
 - [x] Confirm or change the provisional answers (5×4 max, 12-char tiles, 14px / 11.5px font, pool shrinks, rows don't collapse).
 
 **Notes (#2b):** Brian checked the 5×4 boards on his Android phone on 2026-10-15 and said they look good. The provisional answers stand: 5×4 max, 12-character tiles, 14px / 11.5px tile font. He also tried the new drag-and-drop on the phone: he lowered the touch hold to 25 ms, and a preview that flew to the top-left corner after each drop is now fixed. **Still to do:** check different screen sizes in the iOS simulator once he's on the Mac.
+
+---
+
+## #17 — Deeper dive: tile definitions, wordplay highlights, review board
+
+**Status:** **Done 2026-11-29.** All 23 packs have complete defs (27,908 tiles); `DEFS_REQUIRED = true` (55bfc85).
+
+**Status:** All done except one box (2026-11-29). Every tile in all 23 packs has a def; build, 150 tests and lint clean; review board, def cards and highlights browser-checked when built and again on 11 puzzles (158 cards, 148 highlights) at 375px. **Blocked:** `DEFS_REQUIRED` stays `false` until Brian swaps the 8 broken wordplay tiles listed at the top of `content-review/puzzle-issues.md`, which are its only errors. Then flip it and move this item.
+
+Covers **every** puzzle: packs 1–20 (2,000 puzzles) **and** event packs 101 Halloween, 102 Thanksgiving, 103 Christmas (20 each). That's ~27,900 tiles, about 13,500 distinct words. Future event packs ship with their defs file.
+
+### A. Content: one entry per tile, in context
+
+Every tile gets a short explanation **in the sense its category uses**. For example, "Rangers" under *Texas* is the MLB team, not park rangers.
+
+- **Normal tile:** a plain definition or identification, ≤ 110 characters.
+  - *"Pancake: A flat, round cake of batter cooked on a griddle."*
+  - *"Rangers: Texas's MLB team, based in Arlington."*
+- **Wordplay tile:** names, matched case-insensitive, that start with `Hides`, `Reversed`, `Anagram`, `Sounds like`, or `Letters in`, contain ` + `, or end in `+ word`, and similar riddle categories.
+  - The entry explains the trick.
+  - Wherever the answer is a substring, it **marks** that part so the board can highlight it.
+
+**Source files.** Entries live in new source files `content/defs/packNN.txt`. One block per puzzle, in the same order as `content/packNN.txt`. The puzzle files themselves are **not touched**.
+
+```text
+# Pack 1 definitions. Blocks follow content/pack01.txt order; the @ line repeats id + title as a check.
+@ 1 | Breakfast or Dessert
+Pancake: A flat, round cake of batter cooked on a griddle.
+Waffle: A crisp batter cake baked in a grid-patterned iron.
+...
+
+@ 214 | Hidden in Plain Sight
+Shindig: [Shin]dig | A lively party. Hides SHIN.
+Shine: [Shin]e | SHIN + E.
+Pigtail: [Pig][tail] | PIG + TAIL. A braid of hair.
+Earth: Anagram of HEART. Also our home planet.
+Knows: Sounds like NOSE.
+```
+
+**Syntax:**
+- `Tile: text` is a plain entry.
+- `Tile: <marked> | text` is a marked entry. `<marked>` is the tile spelled out with `[ ]` around each highlighted part. With the brackets removed, it must equal the tile exactly. More than one `[ ]` is allowed, e.g. `[Pig][tail]`.
+
+**Writing rules:**
+- Plain, family-friendly language, no emoji.
+- Proper nouns are identified neutrally. For `warning=` puzzles, stick to public facts.
+- Never start an entry with the tile word itself.
+- Anagram notes name the source word in CAPS. Reversed notes name the reversed word in CAPS. Hidden and `+` categories mark the hidden part.
+
+### B. Build + validate
+
+`build-puzzles.mjs` reads `content/defs/packNN.txt` when it's present. It merges each block into the matching puzzle as:
+
+```jsonc
+"defs": { "Shindig": { "text": "A lively party. Hides SHIN.", "mark": [[0, 4]] }, "Pancake": { "text": "..." } }
+```
+
+`mark` holds `[start, end)` index pairs into the tile string.
+
+Extend `validate-puzzles.mjs`. A missing defs file is a warning, so packs can land one at a time; it becomes an error in the merge step below.
+
+Errors:
+- the `@` id or title doesn't match the puzzle
+- a def names a tile the puzzle doesn't have, or a tile is missing a def
+- a duplicate tile entry
+- the `[ ]`-stripped spelling ≠ the tile
+- an empty or over-length `text`
+- a wordplay-pattern category tile with no `mark` where the pattern demands one (`Hides` / ` + ` / `+ word`)
+- an `Anagram` note whose CAPS word isn't a true anagram of the tile
+- a `Reversed` note whose CAPS word isn't the tile reversed
+
+Warnings:
+- the same word with different text under the same category name across puzzles (check for consistency)
+
+### C. UI: tap a tile for its meaning
+
+**When a tile is tappable.** Only these tiles respond, and nothing else changes:
+1. tiles in a **locked** (correctly solved) category
+2. tiles **pinned by a hint** (`category.pinned`)
+
+They respond only when that tile has a `defs` entry. They get a subtle affordance, a dotted underline or small ⓘ dot, so players learn they can tap.
+
+A tap shows a **def card** using the `thr-modal` style:
+- the tile word in large type, with marked ranges highlighted in that category's tone color (`thr-tone-{ci}`)
+- the category name
+- the `text`
+- an OK button
+
+It must call `stopPropagation`, so locked-category tap handling and the pinned-tile no-op don't fire.
+
+**Every other tile behaves exactly as today.** That covers pool tiles, unlocked placed tiles, and the wrong-flash. Tapping still places or returns them, and no def opens. This keeps defs from leaking answers.
+
+### D. UI: review the board after winning
+
+The **win** modal (non-daily) gets a **Review board** button.
+
+- It closes the modal and leaves the fully locked board on screen. Every tile is now tappable for its def.
+- A bottom action bar (`thr-review-bar`) holds **Next puzzle / Share / Pack**. These are the same handlers and labels as the modal: practice → Home and no Share; event → the event name.
+- The bar sits above the safe area and doesn't cover the last category row. Add bottom padding to the content while reviewing.
+
+The **daily won** result gets the same Review board button. Its bar shows **Share / Home**.
+- Reopening a solved daily shows the result modal first, as today, then Review board.
+- A **lost** daily gets no review, so the answers aren't revealed.
+
+Header buttons (hint, back) stay disabled during review, as after a win today. Back leaves without the confirm.
+
+### E. Tests
+
+- `board.spec.ts` / `game.component.spec.ts`:
+  - tap eligibility (locked yes, pinned yes, pool no, unlocked placed no, no-def no)
+  - the def card shows the marks
+  - Review board hides the modal and shows the bar
+  - the bar's buttons call `nextPuzzle` / `share` / `backToPack` (daily: `share` / `goHome`)
+  - lost daily has no Review button
+- `scripts/*.test.mjs`:
+  - move the defs parser + mark checks into a small `scripts/defs.mjs` that `build-puzzles.mjs` imports
+  - test parsing, bracket stripping, mark offsets, the anagram check, and the reversed check
+- Update `CLAUDE.md` ("Game data" + "Authoring") and `PUZZLES.md` (defs format and rules).
+
+### Parallel plan (orchestrated, one approach)
+
+1. **Code (one agent, serial):** B + C + D + E. Build `content/defs/pack01.txt` puzzles 1–10 by hand as the fixture.
+   - Commit, so every content shard copies one finished example.
+2. **Content shards** (parallel, Sonnet or better, not Haiku):
+   - one per pack: `pack01`…`pack20`, plus one shard for `101`–`103`. 21 shards, run in waves of ~7.
+   - Each shard writes **only** its own `content/defs/packNN.txt`, so there are no shared files.
+   - It runs `node build-puzzles.mjs NN && node validate-puzzles.mjs`.
+   - It reports counts and any puzzle that looks ambiguous, i.e. a tile that genuinely fits two categories. That goes in `content-review/puzzle-issues.md`. The puzzle file is not edited.
+3. **Merge:**
+   - Raise missing-defs to an error.
+   - Run `npm run puzzles`.
+   - Confirm `git diff --stat content/pack*.txt` is empty.
+
+### Done when
+
+- [x] `content/defs/` covers all 23 packs; every tile has an entry; `npm run puzzles` clean with missing defs as an error
+- [x] No changes to `content/packNN.txt` or puzzle ids/order
+- [x] Only locked or hint-pinned tiles open a def card; marks highlight correctly; pool/unlocked tiles behave as before
+- [x] Review board works from the win modal (normal, practice, event) and the daily-won result; the bar's buttons work; lost daily has no review
+- [x] `npm run build`, `npm test`, `npm run lint` clean
+- [x] **Browser checks** (`npm start` + Claude in Chrome, ~440×956):
+  - [x] **Plain puzzle** (pack 1 #1): lock a category, tap its tiles, confirm pool tiles don't open defs.
+  - [x] **Wordplay puzzle**, both kinds:
+    - one with a `Body part + a letter` / `Hides a body part` category: the highlight shows SHIN in "Shine"
+    - one `Anagram` category
+  - [x] **Hint:** buy a hint, tap the pinned tile before its category is locked.
+  - [x] **Win, then Review board:** tap tiles, then Next / Share / Pack from the bar.
+  - [x] **Event puzzle** (pack 103, window widened temporarily then restored).
+  - [x] **Daily:** won → Review board; lost → no review.
+- [x] `CLAUDE.md` + `PUZZLES.md` updated
+
+---
+
+## #18 — Verify the #17 content
+
+**Status:** **Done 2026-11-29.** Verified in #18 shards; findings fixed in #19.
+
+**Status:** Verify done (2026-11-29): 27,908 tiles checked, 178 defs changed, 2,531 aligned across packs (`defs-alignment.tsv`, consistency warnings 2,221 → 0); `content-review/puzzle-issues.md` has 96 entries with "Fix first" tables. Waiting on Brian's review.
+
+Second pass over every entry in `content/defs/`, packs 1–20 and event packs 101–103. Runs after #17 is merged.
+
+- **Cross-review:** each shard is checked by a different agent than wrote it. Same 21 shards as #17. Sonnet or better.
+- **Check each entry for:**
+  1. **Right sense.** The def matches the meaning the category uses, not the herring's meaning ("Bass" under *Fish* is the fish, not the instrument).
+  2. **Accuracy.** Proper nouns (teams, cities, people, brands) are correctly identified, and facts are current.
+  3. **Wordplay is right:**
+     - marks sit on the exact hidden or added part (SHIN in "Shindig", not "Shind")
+     - anagram and reversed words are real
+     - sounds-like pairs are genuine homophones in common US speech
+  4. **Rules:** ≤ 110 characters, plain, family-friendly, doesn't start with the tile word, neutral on `warning=` puzzles.
+  5. **Consistency.** Act on the validator's "same word, same category name, different text" warnings: align them unless the difference is deliberate.
+- **Fix in place:** only `content/defs/packNN.txt`. Then run `node build-puzzles.mjs NN && node validate-puzzles.mjs`.
+- **Log every change** in `content-review/defs-<shard>.md`: puzzle id / tile, old, new, one-line reason.
+  - Puzzles where a tile truly fits two categories go to `content-review/puzzle-issues.md` with a proposed fix. Don't edit the puzzle.
+- **Browser spot-check:** per shard, open 2 changed puzzles, solve them, use Review board, and confirm the def cards and highlights render.
+
+### Done when
+
+- [x] All 21 shards reviewed; `content-review/defs-*.md` committed with a summary at the top (tiles checked / changed / flagged)
+- [x] `content-review/puzzle-issues.md` lists any ambiguous-puzzle findings for Brian
+- [x] `npm run puzzles` clean, no consistency warnings left unexplained; `npm run build`, `npm test` clean
+- [x] Brian reviews the summary and `puzzle-issues.md`
+
+---
+
+## #19 — Fix the #18 puzzle findings, then require defs
+
+**Status:** **Done 2026-11-29.** 3 fix shards (fixes-packs01-07, 08-14, 15-20-events) plus orchestrator touch-ups; npm run puzzles 0 errors / 0 warnings with defs required; browser check of 9 changed puzzles (368, 480, 558, 1057, 1100, 1288, 1508, 1714, 10216) clean at 375px; build, 150+18 tests, lint clean.
+
+Brian reviewed `content-review/puzzle-issues.md`, approved the proposed swaps, and approved fixing everything else (2026-11-29). The family-friendly items must be fixed.
+
+- **Broken wordplay tiles:** swap the 8 tiles as proposed, with marked defs.
+- **Everything else:** swap tiles, or rename categories, for the uncaught errors, double fits, weak homophones and obscure tiles.
+  - Each new tile fits only its own category, is well known, and is 12 characters or fewer.
+  - Each new tile gets a def; reuse the existing text when the same tile already sits under the same category name.
+- **Verify on the web:** confirm any fact a fix relies on, with the URL logged.
+- **Shards:** 3 (packs 1–7, 8–14, 15–20 + events); each logs to `content-review/fixes-<shard>.md`.
+- **Then:** set `DEFS_REQUIRED = true` in `scripts/defs.mjs`, and close #17.
+
+### Done when
+
+- [x] Every entry fixed; `fixes-*.md` committed
+- [x] `npm run puzzles` clean with `DEFS_REQUIRED = true`: 0 errors, 0 consistency warnings
+- [x] Browser spot-check of new wordplay marks and replaced tiles
+- [x] `npm run build`, `npm test`, `npm run lint` clean
