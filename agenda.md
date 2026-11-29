@@ -387,3 +387,24 @@ Second pass over every entry in `content/defs/`, packs 1–20 and event packs 10
 - [x] `content-review/puzzle-issues.md` lists any ambiguous-puzzle findings for Brian
 - [x] `npm run puzzles` clean, no consistency warnings left unexplained; `npm run build`, `npm test` clean
 - [x] Brian reviews the summary and `puzzle-issues.md`
+
+---
+
+## #19 — Fix the #18 puzzle findings, then require defs
+
+Brian reviewed `content-review/puzzle-issues.md`, approved the proposed swaps, and approved fixing everything else (2026-11-29). The family-friendly items must be fixed.
+
+- **Broken wordplay tiles:** swap the 8 tiles as proposed, with marked defs.
+- **Everything else:** swap tiles, or rename categories, for the uncaught errors, double fits, weak homophones and obscure tiles.
+  - Each new tile fits only its own category, is well known, and is 12 characters or fewer.
+  - Each new tile gets a def; reuse the existing text when the same tile already sits under the same category name.
+- **Verify on the web:** confirm any fact a fix relies on, with the URL logged.
+- **Shards:** 3 (packs 1–7, 8–14, 15–20 + events); each logs to `content-review/fixes-<shard>.md`.
+- **Then:** set `DEFS_REQUIRED = true` in `scripts/defs.mjs`, and close #17.
+
+### Done when
+
+- [ ] Every entry fixed; `fixes-*.md` committed
+- [ ] `npm run puzzles` clean with `DEFS_REQUIRED = true`: 0 errors, 0 consistency warnings
+- [ ] Browser spot-check of new wordplay marks and replaced tiles
+- [ ] `npm run build`, `npm test`, `npm run lint` clean
