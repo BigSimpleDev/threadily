@@ -1330,7 +1330,7 @@
      "text": "Sounds like HOSE. Garden tools for digging weeds."
     },
     "Close": {
-     "text": "Sounds like CLOTHES. To shut, or to be near."
+     "text": "Sounds like CLOTHES. To shut a door or lid."
     },
     "Mince": {
      "text": "Sounds like MINTS. To chop into tiny pieces."
@@ -1492,10 +1492,10 @@
      "text": "As in cutting board. A surface for chopping food."
     },
     "Chalk": {
-     "text": "Completes CHALKBOARD. A soft white stick for writing on a board."
+     "text": "Completes CHALKBOARD. A dark panel that you write on with chalk."
     },
     "Card": {
-     "text": "Completes CARDBOARD. A small rectangle of stiff paper."
+     "text": "Completes CARDBOARD. A thick, stiff paper used for boxes and packaging."
     },
     "Sleeping": {
      "text": "As in sleeping bag. A padded sack for camping."
@@ -5790,7 +5790,7 @@
      "text": "Writing in verse. Hides POE.",
      "mark": [
       [
-       1,
+       0,
        3
       ]
      ]
@@ -8389,10 +8389,10 @@
      "text": "Completes SNOWBALL, a ball of packed snow."
     },
     "Burn": {
-     "text": "Completes SUNBURN. To be damaged by fire or heat."
+     "text": "Completes SUNBURN. Red, sore skin caused by too much sun."
     },
     "Dial": {
-     "text": "Completes SUNDIAL. The face of a clock or phone."
+     "text": "Completes SUNDIAL. A flat plate that tells time by the shadow of the Sun."
     },
     "Tan": {
      "text": "Completes SUNTAN, skin darkened by the sun."

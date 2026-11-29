@@ -221,7 +221,7 @@ Cellar: Sounds like SELLER. A person who sells things.
 Shoo: Sounds like SHOE. To wave something away.
 Genes: Sounds like JEANS. Units of heredity inside living cells.
 Hoes: Sounds like HOSE. Garden tools for digging weeds.
-Close: Sounds like CLOTHES. To shut, or to be near.
+Close: Sounds like CLOTHES. To shut a door or lid.
 Mince: Sounds like MINTS. To chop into tiny pieces.
 Carmel: Sounds like CARAMEL. A seaside city in California.
 Kandy: Sounds like CANDY. A city in Sri Lanka.
@@ -252,8 +252,8 @@ Home: As in home plate. The base a baseball runner must reach to score.
 Dinner: As in dinner plate. The large dish a meal is served on.
 Dart: As in dartboard. A target for throwing small pointed darts.
 Cutting: As in cutting board. A surface for chopping food.
-Chalk: Completes CHALKBOARD. A soft white stick for writing on a board.
-Card: Completes CARDBOARD. A small rectangle of stiff paper.
+Chalk: Completes CHALKBOARD. A dark panel that you write on with chalk.
+Card: Completes CARDBOARD. A thick, stiff paper used for boxes and packaging.
 Sleeping: As in sleeping bag. A padded sack for camping.
 Tea: As in tea bag. A small pouch of leaves steeped in hot water.
 Punching: As in punching bag. A heavy bag hit for boxing practice.
@@ -1005,7 +1005,7 @@ Verdict: [Verdi]ct | A jury's final decision. Hides VERDI.
 Popeye: [Pope]ye | A cartoon sailor who loves spinach. Hides POPE.
 Shawl: [Shaw]l | A wrap worn over the shoulders. Hides SHAW.
 Compound: Com[pound] | A mixture of parts, or a fenced area. Hides POUND.
-Poetry: P[oe]try | Writing in verse. Hides POE.
+Poetry: [Poe]try | Writing in verse. Hides POE.
 Grasshopper: Grass[hopper] | A jumping insect with strong back legs. Hides HOPPER.
 Sharp: Sh[arp] | Having a fine edge or point. Hides ARP.
 Coleslaw: [Cole]slaw | A salad of shredded cabbage in dressing. Hides COLE.
@@ -1472,8 +1472,8 @@ Flake: Completes SNOWFLAKE, a single crystal of snow.
 Plow: Completes Snow___: snowplow, a truck that clears roads.
 Drift: Completes Snow___: snowdrift, a pile of snow blown by wind.
 Ball: Completes SNOWBALL, a ball of packed snow.
-Burn: Completes SUNBURN. To be damaged by fire or heat.
-Dial: Completes SUNDIAL. The face of a clock or phone.
+Burn: Completes SUNBURN. Red, sore skin caused by too much sun.
+Dial: Completes SUNDIAL. A flat plate that tells time by the shadow of the Sun.
 Tan: Completes SUNTAN, skin darkened by the sun.
 Stroke: Completes Sun___: sunstroke, illness from too much heat.
 
