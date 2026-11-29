@@ -152,7 +152,7 @@ Occupy: Oc[cup]y | To fill or take up space. Hides CUP.
 Solid: So[lid] | Firm and hard, not liquid or gas. Hides LID.
 Scrabble: S[crab]ble | To scratch or scramble about. Hides CRAB.
 Lurching: L[urchin]g | Staggering or swaying suddenly. Hides URCHIN.
-Exclaim: To cry out suddenly. (Hides CLAIM, not a sea creature.)
+Proclamation: Pro[clam]ation | An official public announcement. Hides CLAM.
 Encode: En[cod]e | To turn a message into a secret code. Hides COD.
 Strain: St[rain] | To push hard, or to separate liquid from solids. Hides RAIN.
 Chemist: Che[mist] | A scientist who studies substances, or a pharmacist. Hides MIST.
@@ -222,7 +222,7 @@ Shoo: Sounds like SHOE. To wave something away.
 Genes: Sounds like JEANS. Units of heredity inside living cells.
 Hoes: Sounds like HOSE. Garden tools for digging weeds.
 Close: Sounds like CLOTHES. To shut a door or lid.
-Mince: Sounds like MINTS. To chop into tiny pieces.
+Sunday: Sounds like SUNDAE, ice cream with sauce and toppings. A day of the week.
 Carmel: Sounds like CARAMEL. A seaside city in California.
 Kandy: Sounds like CANDY. A city in Sri Lanka.
 Suite: Sounds like SWEET. A set of connected rooms.
@@ -461,7 +461,7 @@ Check: Sounds like CZECH. A mark of approval, or a bank payment.
 Roam: Sounds like ROME. To wander freely.
 Leads: Sounds like LEEDS. Guides; goes in front.
 Soul: Sounds like SEOUL. The spirit of a person.
-Peeking: Sounds like PEKING. Looking quickly or secretly.
+Burn: Sounds like BERN, the capital of Switzerland. To be on fire.
 Sane: Sounds like SEINE. Mentally healthy and reasonable.
 Poe: Sounds like PO. The American author of "The Raven".
 Roan: Sounds like RHONE. A horse with a mixed-color coat.
@@ -755,7 +755,7 @@ Leaf blower: A machine that blows leaves into piles.
 Author: Au[thor] | Hides THOR. A person who writes a book.
 Coding: C[odin]g | Hides ODIN. Writing computer instructions.
 Squares: Squ[ares] | Hides ARES. Shapes with four equal sides.
-Crisis: Cr[isis] | Hides ISIS. A time of great danger or trouble.
+Erosion: [Eros]ion | Hides EROS, a Greek god of love. Wearing away of land by wind and water.
 Mascot: Mas[cot] | Hides COT. A person or animal that represents a team.
 Stable: S[table] | Hides TABLE. Steady and not likely to change.
 Scribe: S[crib]e | Hides CRIB. A person who copies documents by hand.
@@ -1255,27 +1255,27 @@ Midwife: A person trained to help with childbirth.
 Orderly: A hospital worker who helps move and care for patients.
 Phlebotomist: A health worker who draws blood.
 
-@ 1278 | Bottoms Up
-Tom Collins: A tall gin drink with lemon juice, sugar, and soda water.
-Bramble: A gin cocktail with blackberry liqueur and lemon.
-French 75: A gin and champagne cocktail with lemon.
-Gin fizz: A gin cocktail with lemon, sugar, and soda.
-Daiquiri: A rum cocktail with lime juice and sugar.
-Mai tai: A rum cocktail with lime and orange flavors.
-Painkiller: A rum cocktail with pineapple, orange, and coconut cream.
-Hurricane: A fruity rum cocktail from New Orleans.
-Margarita: A tequila cocktail with lime and orange liqueur.
-Paloma: A tequila drink with grapefruit soda.
-Batanga: A tequila cocktail with cola and lime.
-El Diablo: A tequila cocktail with ginger beer and cassis.
-Manhattan: A whiskey cocktail with sweet vermouth and bitters.
-Boulevardier: A whiskey cocktail with sweet vermouth and Campari.
-Rob Roy: A Scotch whisky cocktail with sweet vermouth.
-Sazerac: A whiskey cocktail from New Orleans.
-Moscow mule: A vodka cocktail with ginger beer and lime.
-Cosmopolitan: A pink vodka cocktail with cranberry and lime.
-Screwdriver: A vodka and orange juice drink.
-Bloody Mary: A vodka cocktail with tomato juice and spices.
+@ 1278 | Sip It Up
+Latte: Espresso mixed with lots of steamed milk.
+Mocha: A coffee drink flavored with chocolate.
+Americano: Espresso diluted with hot water.
+Cappuccino: An espresso drink topped with thick foamy milk.
+Chai: A spiced tea made with milk.
+Earl Grey: A black tea flavored with bergamot.
+Sencha: A popular green tea from Japan.
+Assam: A strong, malty black tea from India.
+Lassi: A yogurt drink from India.
+Kefir: A tangy fermented milk drink.
+Hot cocoa: A warm chocolate drink.
+Buttermilk: The tangy liquid left after churning butter, or a cultured milk drink.
+Slushie: A cup of flavored shaved ice and syrup.
+Smoothie: A thick fruit drink blended with ice or yogurt.
+Sorbet: A frozen dessert of sweetened fruit, with no dairy.
+Granita: A semi-frozen Italian dessert of icy crystals and fruit or coffee.
+Lemonade: A sweet, tangy drink made from lemon juice, sugar, and water.
+Limeade: A sweet, tangy drink made from lime juice, sugar, and water.
+Orangeade: A sweet drink made from orange juice, sugar, and water.
+Squash: A British fruit syrup that is mixed with water to drink.
 
 @ 1279 | Prepositions
 Moon: As in over the moon. Extremely happy.
@@ -1442,7 +1442,7 @@ Sultana: [Sultan]a | A kind of raisin. Hides SULTAN.
 Smirking: Smir[king] | Smiling in a smug way. Hides KING.
 Rhombus: [Rho]mbus | RHO, a Greek letter, is hidden inside. Also a diamond shape.
 Restaurant: Res[tau]rant | A place to eat out. Hides TAU.
-Deltoid: Relating to a triangular shoulder muscle. (No Greek letter hides inside.)
+Sapphire: Sap[phi]re | A deep blue gemstone. Hides PHI.
 Taxing: Ta[xi]ng | Very demanding. Hides XI.
 
 @ 1289 | Saucy

@@ -433,11 +433,11 @@ Enlist: Anagram of LISTEN. To join the armed forces.
 Tinsel: Anagram of LISTEN. Shiny, glittering strands used as decoration.
 Inlets: Anagram of LISTEN. Narrow bays or openings in a shore.
 
-@ 1029 | Last Call
-Negroni: A bitter orange-red cocktail of gin, Campari, and sweet vermouth.
-Mojito: A Cuban cocktail of rum, mint, lime, and soda.
-Sidecar: A cocktail of brandy, orange liqueur, and lemon juice.
-Gimlet: A cocktail of gin and lime juice.
+@ 1029 | Cup of Something
+Cola: A dark, caramel-colored soda.
+Root beer: A sweet, foamy soda flavored with roots and spices.
+Cream soda: A sweet vanilla-flavored soda.
+Ginger ale: A fizzy soda flavored with ginger.
 Cortado: Espresso cut with a little warm milk.
 Macchiato: Espresso marked with a small spot of milk foam.
 Flat white: Espresso with steamed milk and a thin layer of microfoam.
@@ -446,10 +446,10 @@ Oolong: A Chinese tea partly oxidized, between green and black.
 Darjeeling: A light tea from northern India.
 Rooibos: A red, caffeine-free tea from South Africa.
 Matcha: A bright green tea powder whisked into hot water.
-Stout: A dark, rich beer made with roasted malt.
-Porter: A dark beer with a roasted malt flavor.
-Lager: A crisp beer fermented cold and aged.
-Saison: A fruity, peppery Belgian farmhouse ale.
+Prune: A juice made from dried plums.
+Cranberry: A tart, ruby-red juice.
+Grapefruit: A tangy juice from a large yellow citrus fruit.
+Pomegranate: A tart, deep red juice from a fruit full of seeds.
 
 @ 1030 | Fill in the Blank
 Lumber: Completes LUMBERJACK, a person who cuts down trees.
@@ -521,7 +521,7 @@ Scow: Drop the S to leave COW. A flat-bottomed boat for hauling cargo.
 Bowl: Drop the B to leave OWL. A deep, round dish.
 Pant: Drop the P to leave ANT. To breathe in quick, short gasps.
 Bred: Drop the B to leave RED. Raised on purpose, as animals are.
-Scream: Drop the S to leave CREAM. A loud, high-pitched cry.
+Trust: Drop the T to leave RUST, a reddish-brown color. Firm belief in someone.
 Prose: Drop the P to leave ROSE. Ordinary writing, not poetry.
 Clime: Drop the C to leave LIME. A region's climate or weather.
 
@@ -893,7 +893,7 @@ Lyme: Sounds like LIME. A tick-borne disease.
 Leak: Sounds like LEEK, an onion-family vegetable.
 Beat: Sounds like BEET, a deep red root vegetable.
 Carat: Sounds like CARROT, an orange root vegetable.
-Maze: Sounds like MAIZE, another word for corn. A puzzle of winding paths.
+Let us: Sounds like LETTUCE, a leafy salad vegetable. Also a polite way to suggest doing something.
 
 @ 1058 | Sound Effects
 Bray: The loud call of a donkey.
@@ -922,7 +922,7 @@ Print: Completes BLUEPRINT, a detailed plan or design drawing.
 Bell: Completes BLUEBELL, a woodland flower with blue bell-shaped blooms.
 Bottle: Completes BLUEBOTTLE, a large buzzing blue-green fly.
 Chip: Completes BLUE CHIP, a reliable, valuable stock or company.
-Neck: Completes REDNECK, a slang word, sometimes insulting, for a rural working-class person.
+Carpet: Completes RED CARPET, the rolled-out floor covering for VIP arrivals.
 Tape: Completes RED TAPE, excessive bureaucratic rules.
 Handed: Completes RED-HANDED, caught in the act of doing something wrong.
 Herring: Completes RED HERRING, a misleading clue.
@@ -953,15 +953,15 @@ Romeo: [Rome]o | Hides ROME. Juliet's love in Shakespeare's play.
 Senile: Se[nile] | Hides NILE, a river in Africa.
 Industry: [Indus]try | Hides INDUS, a river in Pakistan.
 Plural: Pl[ural] | Hides URAL. More than one.
-Coder: C[oder] | Hides ODER, a river in central Europe.
+Pardon: Par[don] | Hides DON, a river in Russia. To forgive or excuse.
 Satin: Sa[tin] | Hides TIN. A smooth, glossy fabric.
 Environs: Env[iron]s | Hides IRON. The surrounding area or neighborhood.
 Mislead: Mis[lead] | Hides LEAD. To guide someone in the wrong direction.
 Marigold: Mari[gold] | A bright yellow-orange garden flower. Hides GOLD, a metal.
 Signature: Si[gnat]ure | A person's name written in their own hand. Hides GNAT.
 Behemoth: Behe[moth] | Something enormous. Hides MOTH.
-Dynamite: Dyna[mite] | Hides MITE. A powerful explosive.
-Lipstick: Lips[tick] | Hides TICK. A waxy stick of lip color.
+Giant: Gi[ant] | Hides ANT. A huge, tall being in fairy tales.
+Flyer: [Fly]er | Hides FLY. A paper handout advertising an event.
 
 @ 1062 | Heavy Hitters
 Jab: In boxing, a quick, straight punch with the lead hand.
@@ -1094,7 +1094,7 @@ Reign: Sounds like RAIN. The time a monarch rules.
 Hale: Sounds like HAIL. Healthy and strong.
 Missed: Sounds like MIST. Failed to hit or catch.
 Whether: Sounds like WEATHER. A word that introduces a choice.
-Prints: Sounds like PRINCE. Marks or copies made by pressing or stamping.
+Night: Sounds like KNIGHT, an armored soldier who serves a king. The dark hours after sunset.
 Air: Sounds like HEIR. The mixture of gases we breathe.
 Thrown: Sounds like THRONE. Tossed through the air.
 Rain: Sounds like REIGN. Water falling in drops from clouds.
@@ -1565,7 +1565,7 @@ Protest: [Pro]test | PRO + TEST. A public show of disagreement.
 Profile: [Pro]file | PRO + FILE. A short description of a person, or a side view.
 Product: [Pro]duct | PRO + DUCT. Something made or sold.
 Contour: [Con]tour | CON + TOUR. The outline of a shape.
-Concrete: [Con]crete | CON + CRETE. A hard building material of cement and gravel.
+Contest: [Con]test | CON + TEST. A competition to see who wins.
 Convent: [Con]vent | CON + VENT. A home for nuns.
 Consign: [Con]sign | CON + SIGN. To hand over or entrust to someone.
 Carpet: [Car]pet | CAR + PET. A woven floor covering.
@@ -1636,7 +1636,7 @@ Angel: An[gel] | Spells LEG backward. A heavenly messenger with wings.
 Israel: Is[rae]l | Spells EAR backward. A country in the Middle East.
 Pilot: [Pil]ot | Spells LIP backward. A person who flies an aircraft.
 Smug: S[mug] | Spells GUM backward. Annoyingly pleased with oneself.
-Regalia: [Regal]ia | Spells LAGER backward. Ceremonial clothes and symbols of royalty.
-Murky: [Mur]ky | Spells RUM backward. Dark, cloudy, and hard to see through.
-Elate: [Ela]te | Spells ALE backward. To fill with joy.
-Tropic: [Trop]ic | Spells PORT backward. A warm region near the equator.
+Racket: [Rac]ket | Spells CAR backward. A bat with strings, or a loud noise.
+Subtle: [Sub]tle | Spells BUS backward. Slight and not obvious.
+Navy: [Nav]y | Spells VAN backward. A country's sea force, or a dark blue.
+Bacon: [Bac]on | Spells CAB backward. Salty strips of cured pork.

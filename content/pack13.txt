@@ -60,7 +60,7 @@ Salty snacks: Pretzels, Potato chips, Olives, Pickles
 
 @ 5 | Kitchen Drawer
 Hides cookware: Company, Awoke, Occupy, Solid
-Hides sea life: Scrabble, Lurching, Exclaim, Encode
+Hides sea life: Scrabble, Lurching, Proclamation, Encode
 Hides weather: Strain, Chemist, Window, Nightingale
 Hides jewelry: Spring, Opinion, Student, Abandon
 note=pan, wok, cup, lid / crab, urchin, clam, cod / rain, mist, wind, gale / ring, pin, stud, band
@@ -88,8 +88,8 @@ Hand tools: Lathe, Plane, Drawknife, Spokeshave
 @ 5 | Say What?
 Sounds like a job: Fryer, Made, Barred, Cellar
 Sounds like a garment: Shoo, Genes, Hoes, Close
-Sounds like a sweet: Mince, Carmel, Kandy, Suite
-note=friar, maid, bard, seller / shoe, jeans, hose, clothes / mints, caramel, candy, sweet
+Sounds like a sweet: Sunday, Carmel, Kandy, Suite
+note=friar, maid, bard, seller / shoe, jeans, hose, clothes / sundae, caramel, candy, sweet
 
 @ 2 | City Life
 Buildings: Skyscraper, Townhouse, Loft, Penthouse
@@ -177,7 +177,7 @@ Makeup: Glitter, Face paint, Lipstick, Rouge
 
 @ 5 | Globe Talk
 Sounds like a country: Grease, Chilly, Wails, Check
-Sounds like a city: Roam, Leads, Soul, Peeking
+Sounds like a city: Roam, Leads, Soul, Burn
 Sounds like a river: Sane, Poe, Roan, Tine
 Sounds like an island: Sky, White, Roads, Cos
 note=Greece, Chile, Wales, Czech / Rome, Leeds, Seoul, Peking / Seine, Po, Rhone, Tyne / Skye, Wight, Rhodes, Kos
@@ -287,11 +287,11 @@ Bedroom: Dresser, Nightstand, Headboard, Duvet
 Garage: Workbench, Car jack, Oil pan, Leaf blower
 
 @ 5 | Hidden Gods and Goods
-Hides a god: Author, Coding, Squares, Crisis
+Hides a god: Author, Coding, Squares, Erosion
 Hides furniture: Mascot, Stable, Scribe, Embed
 Hides a fabric: Palace, Accord, Toilet, Blame
 Hides a vessel: Turnip, Elevator, Jugular, Fewer
-note=Thor, Odin, Ares, Isis / cot, table, crib, bed / lace, cord, toile, lame / urn, vat, jug, ewer
+note=Thor, Odin, Ares, Eros / cot, table, crib, bed / lace, cord, toile, lame / urn, vat, jug, ewer
 
 @ 2 | Road Rules
 Road signs: Yield, Merge, Detour, Slow
@@ -476,13 +476,13 @@ Ship jobs: Deckhand, Navigator, Helmsman, Stoker
 Medical jobs: Paramedic, Midwife, Orderly, Phlebotomist
 ~ Cooper, Fletcher, Chandler
 
-@ 4 | Bottoms Up
-Gin cocktails: Tom Collins, Bramble, French 75, Gin fizz
-Rum cocktails: Daiquiri, Mai tai, Painkiller, Hurricane
-Tequila cocktails: Margarita, Paloma, Batanga, El Diablo
-Whiskey cocktails: Manhattan, Boulevardier, Rob Roy, Sazerac
-Vodka cocktails: Moscow mule, Cosmopolitan, Screwdriver, Bloody Mary
-~ Hurricane, Screwdriver, Manhattan
+@ 4 | Sip It Up
+Coffee drinks: Latte, Mocha, Americano, Cappuccino
+Teas: Chai, Earl Grey, Sencha, Assam
+Milk drinks: Lassi, Kefir, Hot cocoa, Buttermilk
+Icy treats: Slushie, Smoothie, Sorbet, Granita
+Citrus drinks: Lemonade, Limeade, Orangeade, Squash
+~ Mocha, Squash
 
 @ 3 | Prepositions
 Over the ___: Moon, Hill, Top, Rainbow
@@ -545,8 +545,8 @@ Shoe parts: Insole, Eyelet, Welt, Vamp
 Hides land: Escape, Aisle, Speak, Valet
 Hides an appliance: Woven, Orange, Hobby, Ironic
 Hides a royal: Pearl, Madame, Sultana, Smirking
-Hides a Greek letter: Rhombus, Restaurant, Deltoid, Taxing
-note=cape, isle, peak, vale / oven, range, hob, iron / earl, dame, sultan, king / rho, tau, delta, xi
+Hides a Greek letter: Rhombus, Restaurant, Sapphire, Taxing
+note=cape, isle, peak, vale / oven, range, hob, iron / earl, dame, sultan, king / rho, tau, phi, xi
 
 @ 3 | Saucy
 Asian sauces: Hoisin, Oyster, Teriyaki, Ponzu

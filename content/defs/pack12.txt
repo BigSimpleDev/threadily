@@ -110,9 +110,9 @@ Fur: Sounds like FIR, an evergreen tree.
 Beach: Sounds like BEECH, a tree with smooth gray bark.
 You: Sounds like YEW, an evergreen tree with red berries.
 Plain: Sounds like PLANE, a tree with mottled bark.
-Might: Sounds like MITE, a tiny crawling pest related to spiders.
+Flee: Sounds like FLEA, a tiny jumping insect that bites.
 Aunt: Sounds like ANT, a small colony-living insect.
-Tic: Sounds like TICK, a small blood-sucking pest related to spiders.
+Nat: Sounds like GNAT, a tiny biting fly. Also a short name for Nathan.
 Be: Sounds like BEE, a flying insect that makes honey.
 Flocks: Sounds like PHLOX, a plant with clusters of small flowers.
 Two lips: Sounds like TULIPS, spring flowers shaped like cups.
@@ -304,7 +304,7 @@ Freestyle: A swimming stroke where any style may be used, usually the front craw
 @ 1121 | Ending Credits
 Splash: Spl[ash] | To scatter water. Ends with ASH, a tree.
 Cloak: Cl[oak] | A loose, sleeveless outer cape. Ends with OAK, a tree.
-Realm: A kingdom or domain.
+Overwhelm: Overwh[elm] | To overpower or flood with too much. Ends with ELM, a tree.
 Spine: S[pine] | The backbone. Ends with PINE, a tree.
 Pattern: Pat[tern] | A repeated design. Ends with TERN, a seabird.
 Escrow: Es[crow] | Money or property held by a third party until a deal closes. Ends with CROW.
@@ -427,7 +427,7 @@ Browse: Sounds like BROWS, the hair arches above the eyes.
 Slay: Sounds like SLEIGH, a vehicle that glides over snow.
 Buss: Sounds like BUS, a large road vehicle for passengers.
 Plain: Sounds like PLANE, a flying vehicle.
-Coup: Sounds like COUPE, a two-door car.
+Fairy: Sounds like FERRY, a boat that carries passengers and cars.
 Sunday: Sounds like SUNDAE, ice cream with toppings.
 Tort: Sounds like TORTE, a rich layered cake.
 Moose: Sounds like MOUSSE, a light, fluffy dessert.
@@ -558,7 +558,7 @@ Busy: [Bus]y | Having a lot to do. Starts with BUS.
 Trampoline: [Tram]poline | A springy mat for bouncing. Starts with TRAM, a streetcar.
 Antique: [Ant]ique | A valuable old object. Starts with ANT, an insect.
 Mother: [Moth]er | A female parent. Starts with MOTH, an insect.
-Ticket: [Tick]et | A pass for entry or travel. Starts with TICK.
+Flyer: [Fly]er | A paper handout advertising an event. Starts with FLY.
 Beer: [Bee]r | A fermented malt drink. Starts with BEE.
 Shadow: [Shad]ow | A dark shape cast by blocking light. Starts with SHAD, a fish.
 Solemn: [Sole]mn | Serious and formal. Starts with SOLE, a flatfish.
@@ -767,10 +767,10 @@ Slung: S[lung] | Hung or thrown loosely. S + LUNG.
 Spine: S[pine] | The backbone. S + PINE.
 Sash: S[ash] | A wide band worn around the waist or over a shoulder. S + ASH.
 Soak: S[oak] | To leave something in liquid. S + OAK.
-Slime: S[lime] | Thick, gooey goo. S + LIME.
+Steak: S[teak] | A thick slice of meat. S + TEAK.
 Scat: S[cat] | Jazz singing with nonsense syllables. S + CAT.
 Scow: S[cow] | A flat-bottomed boat. S + COW.
-Snag: S[nag] | A hidden problem, or a rough catch. S + NAG, an old horse.
+Share: S[hare] | A portion, or to give part to others. S + HARE.
 Stick: S[tick] | A thin piece of wood. S + TICK.
 Sale: S[ale] | A time of reduced prices. S + ALE.
 Sport: S[port] | A game or physical contest. S + PORT.
@@ -1579,7 +1579,7 @@ Engulf: En[gulf] | To swallow up completely. Hides GULF.
 Debrief: De[brie]f | To question someone after an event. Hides BRIE, a soft cheese.
 Fetal: [Feta]l | Relating to an unborn baby. Hides FETA, a crumbly cheese.
 Edamame: [Edam]ame | Young soybeans in pods. Hides EDAM, a mild cheese.
-Hebrides: A group of islands off Scotland's west coast.
+Jacket: [Jack]et | A short coat. Hides JACK, a mild cheese.
 Smooth: S[moo]th | Even and without bumps. Hides MOO.
 Spurred: S[purr]ed | Urged on or encouraged. Hides PURR.
 Neighbor: [Neigh]bor | A person who lives next door. Hides NEIGH.

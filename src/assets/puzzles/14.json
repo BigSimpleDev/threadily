@@ -7286,7 +7286,7 @@
       "Damson",
       "Greengage",
       "Mirabelle",
-      "Satsuma"
+      "Victoria"
      ]
     }
    ],
@@ -7348,8 +7348,8 @@
     "Mirabelle": {
      "text": "A small, golden, sweet plum from France."
     },
-    "Satsuma": {
-     "text": "A Japanese plum variety with dark red flesh."
+    "Victoria": {
+     "text": "A sweet, red-yellow English plum, the most popular in Britain."
     }
    }
   },
@@ -7464,12 +7464,12 @@
      ]
     },
     {
-     "name": "Drunk",
+     "name": "Excited",
      "tiles": [
-      "Pickled",
-      "Stewed",
-      "Plastered",
-      "Hammered"
+      "Pumped",
+      "Stoked",
+      "Psyched",
+      "Jazzed"
      ]
     },
     {
@@ -7478,7 +7478,7 @@
       "Beat",
       "Bushed",
       "Pooped",
-      "Spent"
+      "Wiped"
      ]
     },
     {
@@ -7493,8 +7493,8 @@
    ],
    "herrings": [
     "Bananas",
-    "Pickled",
-    "Stewed"
+    "Crackers",
+    "Busted"
    ],
    "defs": {
     "Bananas": {
@@ -7509,17 +7509,17 @@
     "Batty": {
      "text": "Slang for crazy or odd."
     },
-    "Pickled": {
-     "text": "Slang for intoxicated."
+    "Pumped": {
+     "text": "Slang for very excited and full of energy."
     },
-    "Stewed": {
-     "text": "Slang for intoxicated."
+    "Stoked": {
+     "text": "Slang for thrilled and eager."
     },
-    "Plastered": {
-     "text": "Slang for intoxicated."
+    "Psyched": {
+     "text": "Slang for excited and ready."
     },
-    "Hammered": {
-     "text": "Slang for intoxicated."
+    "Jazzed": {
+     "text": "Slang for thrilled and enthusiastic."
     },
     "Beat": {
      "text": "Slang for very tired."
@@ -7530,8 +7530,8 @@
     "Pooped": {
      "text": "Slang for worn out."
     },
-    "Spent": {
-     "text": "Exhausted and out of energy."
+    "Wiped": {
+     "text": "Slang for very tired."
     },
     "Strapped": {
      "text": "Slang for short of money."
@@ -8820,7 +8820,7 @@
       "Bug",
       "Fly",
       "Drone",
-      "Beetle"
+      "Louse"
      ]
     },
     {
@@ -8874,8 +8874,8 @@
     "Drone": {
      "text": "A male bee, or to make a low, steady hum."
     },
-    "Beetle": {
-     "text": "An insect with hard wing covers, or to scurry along."
+    "Louse": {
+     "text": "A tiny biting insect, or (louse up) to spoil something."
     },
     "Badger": {
      "text": "A burrowing striped mammal, or to pester."

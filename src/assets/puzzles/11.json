@@ -2445,15 +2445,15 @@
   {
    "id": 1029,
    "rating": 3,
-   "title": "Last Call",
+   "title": "Cup of Something",
    "categories": [
     {
-     "name": "Cocktails",
+     "name": "Sodas",
      "tiles": [
-      "Negroni",
-      "Mojito",
-      "Sidecar",
-      "Gimlet"
+      "Cola",
+      "Root beer",
+      "Cream soda",
+      "Ginger ale"
      ]
     },
     {
@@ -2475,31 +2475,31 @@
      ]
     },
     {
-     "name": "Beers",
+     "name": "Juices",
      "tiles": [
-      "Stout",
-      "Porter",
-      "Lager",
-      "Saison"
+      "Prune",
+      "Cranberry",
+      "Grapefruit",
+      "Pomegranate"
      ]
     }
    ],
    "herrings": [
-    "Porter",
-    "Sidecar"
+    "Root beer",
+    "Ginger ale"
    ],
    "defs": {
-    "Negroni": {
-     "text": "A bitter orange-red cocktail of gin, Campari, and sweet vermouth."
+    "Cola": {
+     "text": "A dark, caramel-colored soda."
     },
-    "Mojito": {
-     "text": "A Cuban cocktail of rum, mint, lime, and soda."
+    "Root beer": {
+     "text": "A sweet, foamy soda flavored with roots and spices."
     },
-    "Sidecar": {
-     "text": "A cocktail of brandy, orange liqueur, and lemon juice."
+    "Cream soda": {
+     "text": "A sweet vanilla-flavored soda."
     },
-    "Gimlet": {
-     "text": "A cocktail of gin and lime juice."
+    "Ginger ale": {
+     "text": "A fizzy soda flavored with ginger."
     },
     "Cortado": {
      "text": "Espresso cut with a little warm milk."
@@ -2525,17 +2525,17 @@
     "Matcha": {
      "text": "A bright green tea powder whisked into hot water."
     },
-    "Stout": {
-     "text": "A dark, rich beer made with roasted malt."
+    "Prune": {
+     "text": "A juice made from dried plums."
     },
-    "Porter": {
-     "text": "A dark beer with a roasted malt flavor."
+    "Cranberry": {
+     "text": "A tart, ruby-red juice."
     },
-    "Lager": {
-     "text": "A crisp beer fermented cold and aged."
+    "Grapefruit": {
+     "text": "A tangy juice from a large yellow citrus fruit."
     },
-    "Saison": {
-     "text": "A fruity, peppery Belgian farmhouse ale."
+    "Pomegranate": {
+     "text": "A tart, deep red juice from a fruit full of seeds."
     }
    }
   },
@@ -2882,13 +2882,13 @@
      "name": "Leaves a color",
      "tiles": [
       "Bred",
-      "Scream",
+      "Trust",
       "Prose",
       "Clime"
      ]
     }
    ],
-   "note": "ear, hip, arm, lip / rat, cow, owl, ant / red, cream, rose, lime",
+   "note": "ear, hip, arm, lip / rat, cow, owl, ant / red, rust, rose, lime",
    "defs": {
     "Bear": {
      "text": "Drop the B to leave EAR. A large furry animal."
@@ -2917,8 +2917,8 @@
     "Bred": {
      "text": "Drop the B to leave RED. Raised on purpose, as animals are."
     },
-    "Scream": {
-     "text": "Drop the S to leave CREAM. A loud, high-pitched cry."
+    "Trust": {
+     "text": "Drop the T to leave RUST, a reddish-brown color. Firm belief in someone."
     },
     "Prose": {
      "text": "Drop the P to leave ROSE. Ordinary writing, not poetry."
@@ -4908,11 +4908,11 @@
       "Leak",
       "Beat",
       "Carat",
-      "Maze"
+      "Let us"
      ]
     }
    ],
-   "note": "deer, horse, moose, flea / heel, nose, navel, eye / blue, red, rose, lime / leek, beet, carrot, maize",
+   "note": "deer, horse, moose, flea / heel, nose, navel, eye / blue, red, rose, lime / leek, beet, carrot, lettuce",
    "defs": {
     "Dear": {
      "text": "Sounds like DEER. Loved, or a greeting in a letter."
@@ -4959,8 +4959,8 @@
     "Carat": {
      "text": "Sounds like CARROT, an orange root vegetable."
     },
-    "Maze": {
-     "text": "Sounds like MAIZE, another word for corn. A puzzle of winding paths."
+    "Let us": {
+     "text": "Sounds like LETTUCE, a leafy salad vegetable. Also a polite way to suggest doing something."
     }
    }
   },
@@ -5075,7 +5075,7 @@
     {
      "name": "Red___",
      "tiles": [
-      "Neck",
+      "Carpet",
       "Tape",
       "Handed",
       "Herring"
@@ -5119,8 +5119,8 @@
     "Chip": {
      "text": "Completes BLUE CHIP, a reliable, valuable stock or company."
     },
-    "Neck": {
-     "text": "Completes REDNECK, a slang word, sometimes insulting, for a rural working-class person."
+    "Carpet": {
+     "text": "Completes RED CARPET, the rolled-out floor covering for VIP arrivals."
     },
     "Tape": {
      "text": "Completes RED TAPE, excessive bureaucratic rules."
@@ -5249,7 +5249,7 @@
       "Senile",
       "Industry",
       "Plural",
-      "Coder"
+      "Pardon"
      ]
     },
     {
@@ -5266,12 +5266,12 @@
      "tiles": [
       "Signature",
       "Behemoth",
-      "Dynamite",
-      "Lipstick"
+      "Giant",
+      "Flyer"
      ]
     }
    ],
-   "note": "Riga, Lima, Bern, Rome / Nile, Indus, Ural, Oder / tin, iron, lead, gold / gnat, moth, mite, tick",
+   "note": "Riga, Lima, Bern, Rome / Nile, Indus, Ural, Don / tin, iron, lead, gold / gnat, moth, ant, fly",
    "defs": {
     "Rigatoni": {
      "text": "Hides RIGA. Wide, ridged tube-shaped pasta.",
@@ -5336,12 +5336,12 @@
       ]
      ]
     },
-    "Coder": {
-     "text": "Hides ODER, a river in central Europe.",
+    "Pardon": {
+     "text": "Hides DON, a river in Russia. To forgive or excuse.",
      "mark": [
       [
-       1,
-       5
+       3,
+       6
       ]
      ]
     },
@@ -5399,21 +5399,21 @@
       ]
      ]
     },
-    "Dynamite": {
-     "text": "Hides MITE. A powerful explosive.",
+    "Giant": {
+     "text": "Hides ANT. A huge, tall being in fairy tales.",
      "mark": [
       [
-       4,
-       8
+       2,
+       5
       ]
      ]
     },
-    "Lipstick": {
-     "text": "Hides TICK. A waxy stick of lip color.",
+    "Flyer": {
+     "text": "Hides FLY. A paper handout advertising an event.",
      "mark": [
       [
-       4,
-       8
+       0,
+       3
       ]
      ]
     }
@@ -6101,9 +6101,9 @@
      ]
     },
     {
-     "name": "Sounds like royalty",
+     "name": "Royal homophones",
      "tiles": [
-      "Prints",
+      "Night",
       "Air",
       "Thrown",
       "Rain"
@@ -6128,7 +6128,7 @@
      ]
     }
    ],
-   "note": "rain, hail, mist, weather / prince, heir, throne, reign / whale, sole, plaice, mussel / pear, plum, currant, berry",
+   "note": "rain, hail, mist, weather / knight, heir, throne, reign / whale, sole, plaice, mussel / pear, plum, currant, berry",
    "defs": {
     "Reign": {
      "text": "Sounds like RAIN. The time a monarch rules."
@@ -6142,8 +6142,8 @@
     "Whether": {
      "text": "Sounds like WEATHER. A word that introduces a choice."
     },
-    "Prints": {
-     "text": "Sounds like PRINCE. Marks or copies made by pressing or stamping."
+    "Night": {
+     "text": "Sounds like KNIGHT, an armored soldier who serves a king. The dark hours after sunset."
     },
     "Air": {
      "text": "Sounds like HEIR. The mixture of gases we breathe."
@@ -8871,7 +8871,7 @@
      "name": "Con + word",
      "tiles": [
       "Contour",
-      "Concrete",
+      "Contest",
       "Convent",
       "Consign"
      ]
@@ -8932,8 +8932,8 @@
       ]
      ]
     },
-    "Concrete": {
-     "text": "CON + CRETE. A hard building material of cement and gravel.",
+    "Contest": {
+     "text": "CON + TEST. A competition to see who wins.",
      "mark": [
       [
        0,
@@ -9288,16 +9288,16 @@
      ]
     },
     {
-     "name": "Backward drink inside",
+     "name": "Backward vehicle in",
      "tiles": [
-      "Regalia",
-      "Murky",
-      "Elate",
-      "Tropic"
+      "Racket",
+      "Subtle",
+      "Navy",
+      "Bacon"
      ]
     }
    ],
-   "note": "cat, emu, asp, ram / ten, two, one, six / leg, ear, lip, gum / lager, rum, ale, port",
+   "note": "cat, emu, asp, ram / ten, two, one, six / leg, ear, lip, gum / car, bus, van, cab",
    "defs": {
     "Tactic": {
      "text": "Spells CAT backward. A planned move toward a goal.",
@@ -9407,17 +9407,8 @@
       ]
      ]
     },
-    "Regalia": {
-     "text": "Spells LAGER backward. Ceremonial clothes and symbols of royalty.",
-     "mark": [
-      [
-       0,
-       5
-      ]
-     ]
-    },
-    "Murky": {
-     "text": "Spells RUM backward. Dark, cloudy, and hard to see through.",
+    "Racket": {
+     "text": "Spells CAR backward. A bat with strings, or a loud noise.",
      "mark": [
       [
        0,
@@ -9425,8 +9416,8 @@
       ]
      ]
     },
-    "Elate": {
-     "text": "Spells ALE backward. To fill with joy.",
+    "Subtle": {
+     "text": "Spells BUS backward. Slight and not obvious.",
      "mark": [
       [
        0,
@@ -9434,12 +9425,21 @@
       ]
      ]
     },
-    "Tropic": {
-     "text": "Spells PORT backward. A warm region near the equator.",
+    "Navy": {
+     "text": "Spells VAN backward. A country's sea force, or a dark blue.",
      "mark": [
       [
        0,
-       4
+       3
+      ]
+     ]
+    },
+    "Bacon": {
+     "text": "Spells CAB backward. Salty strips of cured pork.",
+     "mark": [
+      [
+       0,
+       3
       ]
      ]
     }

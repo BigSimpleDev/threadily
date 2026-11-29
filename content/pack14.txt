@@ -498,7 +498,7 @@ Potatoes: Russet, Yukon Gold, Fingerling, Kennebec
 Apples: Pink Lady, Jonagold, McIntosh, Cortland
 Pears: Bosc, Anjou, Bartlett, Comice
 Grapes: Concord, Thompson, Muscat, Zinfandel
-Plums: Damson, Greengage, Mirabelle, Satsuma
+Plums: Damson, Greengage, Mirabelle, Victoria
 
 @ 3 | Haunted House
 Spirits: Ghost, Poltergeist, Specter, Wraith
@@ -509,10 +509,10 @@ Witch gear: Broom, Cauldron, Spellbook, Familiar
 
 @ 4 | Slang Thesaurus
 Crazy: Bananas, Nuts, Crackers, Batty
-Drunk: Pickled, Stewed, Plastered, Hammered
-Tired: Beat, Bushed, Pooped, Spent
+Excited: Pumped, Stoked, Psyched, Jazzed
+Tired: Beat, Bushed, Pooped, Wiped
 Broke: Strapped, Skint, Busted, Hard up
-~ Bananas, Pickled, Stewed
+~ Bananas, Crackers, Busted
 
 @ 1 | Shoes or Hats
 Shoes: Sneakers, Sandals, Boots, Loafers
@@ -598,7 +598,7 @@ note=carp, cod, eel, pike / owl, tern, raven, hen / ant, gnat, moth, bee / cat, 
 @ 5 | Animal Instincts
 Fish, also a verb: Flounder, Carp, Skate, Smelt
 Bird, also a verb: Swallow, Grouse, Crane, Duck
-Insect, also a verb: Bug, Fly, Drone, Beetle
+Insect, also a verb: Bug, Fly, Drone, Louse
 Mammal, also a verb: Badger, Ferret, Weasel, Wolf
 ~ Carp, Grouse, Bug, Badger
 note=carp/grouse both mean complain; bug/badger both mean pester

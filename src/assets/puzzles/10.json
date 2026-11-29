@@ -1354,12 +1354,12 @@
      ]
     },
     {
-     "name": "Crack___",
+     "name": "Slap___",
      "tiles": [
-      "Pot",
-      "Down",
-      "Head",
-      "Whip"
+      "Stick",
+      "Dash",
+      "Happy",
+      "Jack"
      ]
     }
    ],
@@ -1388,17 +1388,17 @@
     "Chat": {
      "text": "Completes \"Snap___\": a photo-sharing messaging app."
     },
-    "Pot": {
-     "text": "Completes \"Crack___\": slang for a wild, eccentric person."
+    "Stick": {
+     "text": "Completes \"Slap___\": SLAPSTICK, loud, silly comedy full of pratfalls."
     },
-    "Down": {
-     "text": "Completes \"Crack___\": a strict crackdown by authorities."
+    "Dash": {
+     "text": "Completes \"Slap___\": SLAPDASH, done in a quick, careless way."
     },
-    "Head": {
-     "text": "Completes \"Crack___\": a rude slang term."
+    "Happy": {
+     "text": "Completes \"Slap___\": SLAPHAPPY, silly and giddy, often from being tired."
     },
-    "Whip": {
-     "text": "Completes \"Crack___\": a lash that makes a sharp snapping sound."
+    "Jack": {
+     "text": "Completes \"Slap___\": SLAPJACK, a card game where players slap the jacks."
     }
    }
   },

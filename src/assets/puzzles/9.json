@@ -4380,12 +4380,12 @@
      ]
     },
     {
-     "name": "Dime ___",
+     "name": "Quarter ___",
      "tiles": [
-      "Store",
-      "Novel",
-      "Bag",
-      "Piece"
+      "Deck",
+      "Horse",
+      "Master",
+      "Final"
      ]
     }
    ],
@@ -4414,17 +4414,17 @@
     "Odeon": {
      "text": "As in \"Nickelodeon\", an early movie theater and a kids' TV channel."
     },
-    "Store": {
-     "text": "As in \"Dime store\", a shop that sells cheap goods."
+    "Deck": {
+     "text": "As in \"Quarterdeck\", the rear part of a ship's upper deck."
     },
-    "Novel": {
-     "text": "As in \"Dime novel\", a cheap, sensational paperback story."
+    "Horse": {
+     "text": "As in \"Quarter horse\", a sturdy breed built for fast short sprints."
     },
-    "Bag": {
-     "text": "As in \"Dime bag\", old slang for a small bag of goods priced at ten dollars."
+    "Master": {
+     "text": "As in \"Quartermaster\", an officer who looks after supplies."
     },
-    "Piece": {
-     "text": "As in \"Dime piece\", slang for a very good-looking person."
+    "Final": {
+     "text": "As in \"Quarterfinal\", one of the four matches before the semifinals."
     }
    }
   },

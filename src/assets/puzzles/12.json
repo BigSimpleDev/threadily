@@ -567,9 +567,9 @@
     {
      "name": "Sounds like an insect",
      "tiles": [
-      "Might",
+      "Flee",
       "Aunt",
-      "Tic",
+      "Nat",
       "Be"
      ]
     },
@@ -592,7 +592,7 @@
      ]
     }
    ],
-   "note": "fir, beech, yew, plane / mite, ant, tick, bee / phlox, tulips, rose, lily / bear, boar, lynx, doe",
+   "note": "fir, beech, yew, plane / flea, ant, gnat, bee / phlox, tulips, rose, lily / bear, boar, lynx, doe",
    "defs": {
     "Fur": {
      "text": "Sounds like FIR, an evergreen tree."
@@ -606,14 +606,14 @@
     "Plain": {
      "text": "Sounds like PLANE, a tree with mottled bark."
     },
-    "Might": {
-     "text": "Sounds like MITE, a tiny crawling pest related to spiders."
+    "Flee": {
+     "text": "Sounds like FLEA, a tiny jumping insect that bites."
     },
     "Aunt": {
      "text": "Sounds like ANT, a small colony-living insect."
     },
-    "Tic": {
-     "text": "Sounds like TICK, a small blood-sucking pest related to spiders."
+    "Nat": {
+     "text": "Sounds like GNAT, a tiny biting fly. Also a short name for Nathan."
     },
     "Be": {
      "text": "Sounds like BEE, a flying insect that makes honey."
@@ -1693,7 +1693,7 @@
      "tiles": [
       "Splash",
       "Cloak",
-      "Realm",
+      "Overwhelm",
       "Spine"
      ]
     },
@@ -1745,8 +1745,14 @@
       ]
      ]
     },
-    "Realm": {
-     "text": "A kingdom or domain."
+    "Overwhelm": {
+     "text": "To overpower or flood with too much. Ends with ELM, a tree.",
+     "mark": [
+      [
+       6,
+       9
+      ]
+     ]
     },
     "Spine": {
      "text": "The backbone. Ends with PINE, a tree.",
@@ -2402,7 +2408,7 @@
       "Slay",
       "Buss",
       "Plain",
-      "Coup"
+      "Fairy"
      ]
     },
     {
@@ -2450,8 +2456,8 @@
     "Plain": {
      "text": "Sounds like PLANE, a flying vehicle."
     },
-    "Coup": {
-     "text": "Sounds like COUPE, a two-door car."
+    "Fairy": {
+     "text": "Sounds like FERRY, a boat that carries passengers and cars."
     },
     "Sunday": {
      "text": "Sounds like SUNDAE, ice cream with toppings."
@@ -3108,7 +3114,7 @@
      "tiles": [
       "Antique",
       "Mother",
-      "Ticket",
+      "Flyer",
       "Beer"
      ]
     },
@@ -3131,7 +3137,7 @@
      ]
     }
    ],
-   "note": "van, cab, bus, tram / ant, moth, tick, bee / shad, sole, perch, cod / tea, gin, rum, port",
+   "note": "van, cab, bus, tram / ant, moth, fly, bee / shad, sole, perch, cod / tea, gin, rum, port",
    "defs": {
     "Vanish": {
      "text": "To disappear. Starts with VAN, a vehicle.",
@@ -3187,12 +3193,12 @@
       ]
      ]
     },
-    "Ticket": {
-     "text": "A pass for entry or travel. Starts with TICK.",
+    "Flyer": {
+     "text": "A paper handout advertising an event. Starts with FLY.",
      "mark": [
       [
        0,
-       4
+       3
       ]
      ]
     },
@@ -4305,7 +4311,7 @@
       "Spine",
       "Sash",
       "Soak",
-      "Slime"
+      "Steak"
      ]
     },
     {
@@ -4313,7 +4319,7 @@
      "tiles": [
       "Scat",
       "Scow",
-      "Snag",
+      "Share",
       "Stick"
      ]
     },
@@ -4331,7 +4337,7 @@
     "Spine",
     "Swine"
    ],
-   "note": "ear, hip, lip, lung / pine, ash, oak, lime / cat, cow, nag, tick / ale, port, wine, nog",
+   "note": "ear, hip, lip, lung / pine, ash, oak, teak / cat, cow, hare, tick / ale, port, wine, nog",
    "defs": {
     "Sear": {
      "text": "To brown the surface of food quickly. S + EAR.",
@@ -4396,8 +4402,8 @@
       ]
      ]
     },
-    "Slime": {
-     "text": "Thick, gooey goo. S + LIME.",
+    "Steak": {
+     "text": "A thick slice of meat. S + TEAK.",
      "mark": [
       [
        1,
@@ -4423,12 +4429,12 @@
       ]
      ]
     },
-    "Snag": {
-     "text": "A hidden problem, or a rough catch. S + NAG, an old horse.",
+    "Share": {
+     "text": "A portion, or to give part to others. S + HARE.",
      "mark": [
       [
        1,
-       4
+       5
       ]
      ]
     },
@@ -8950,7 +8956,7 @@
       "Debrief",
       "Fetal",
       "Edamame",
-      "Hebrides"
+      "Jacket"
      ]
     },
     {
@@ -8963,7 +8969,7 @@
      ]
     }
    ],
-   "note": "sage, basil, chive, rue / lake, cove, pond, gulf / brie, feta, edam, brie / moo, purr, neigh, bark",
+   "note": "sage, basil, chive, rue / lake, cove, pond, gulf / brie, feta, edam, jack / moo, purr, neigh, bark",
    "defs": {
     "Passage": {
      "text": "A narrow way through, or a part of a text. Hides SAGE, an herb.",
@@ -9064,8 +9070,14 @@
       ]
      ]
     },
-    "Hebrides": {
-     "text": "A group of islands off Scotland's west coast."
+    "Jacket": {
+     "text": "A short coat. Hides JACK, a mild cheese.",
+     "mark": [
+      [
+       0,
+       4
+      ]
+     ]
     },
     "Smooth": {
      "text": "Even and without bumps. Hides MOO.",
