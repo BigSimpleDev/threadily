@@ -102,7 +102,7 @@
      "text": "North America's tallest peak, in Alaska, once called Mount McKinley."
     },
     "Olympus": {
-     "text": "A mountain range on Washington's Olympic Peninsula, home to Mount Olympus."
+     "text": "Mount Olympus, the highest peak of Washington's Olympic Mountains."
     }
    }
   },
@@ -2438,7 +2438,7 @@
      "text": "Cloth sewn on the elbow of a sleeve, often on a jacket."
     },
     "Length": {
-     "text": "The distance from elbow to fingertips, or elbow-length."
+     "text": "The span from elbow to fingertips, or a sleeve or glove that reaches the elbow."
     },
     "Throb": {
      "text": "A strong, steady beat of the heart; heart throb."
@@ -3184,7 +3184,7 @@
      "text": "Timetable, a schedule of times."
     },
     "Vege": {
-     "text": "Vegetable, a plant food, said with \"table\" as in vegetable."
+     "text": "Completes VEGETABLE, a plant food. The \"table\" is just the end of the word."
     },
     "Coffee": {
      "text": "Makes a coffee table, a low table in front of a sofa."
@@ -5450,7 +5450,7 @@
      "text": "An insect that chirps by rubbing its wings together."
     },
     "Tick": {
-     "text": "A tiny crawling arachnid that sucks blood; often grouped with insects."
+     "text": "A tiny blood-sucking pest that clings to skin; really an arachnid, not an insect."
     },
     "Bug": {
      "text": "An insect, or one of the true bugs such as a stink bug."
@@ -5875,7 +5875,7 @@
      "text": "A coarse-grained salt used in cooking."
     },
     "Himalayan": {
-     "text": "A pink salt mined near the Himalayas."
+     "text": "A pink rock salt sold as Himalayan, mostly mined in Pakistan."
     },
     "Fleur de sel": {
      "text": "A delicate French sea salt used to finish dishes."
@@ -5977,7 +5977,7 @@
      "text": "A loud horn that warns ships in foggy weather."
     },
     "Long": {
-     "text": "A large wild goat or cattle with long horns."
+     "text": "Longhorn, a breed of cattle with very long horns, as in Texas longhorn."
     }
    }
   },
@@ -7228,7 +7228,7 @@
      "text": "Sounds like HAWK, a bird of prey."
     },
     "Minor": {
-     "text": "Sounds like MYNA, a talking bird."
+     "text": "Sounds close to MYNA, a talking bird."
     },
     "Two can": {
      "text": "Sounds like TOUCAN, a bird with a large colorful bill."
@@ -7249,13 +7249,13 @@
      "text": "Sounds like BASS, a fish."
     },
     "Hearing": {
-     "text": "Sounds like HERRING, a small silvery fish."
+     "text": "Sounds close to HERRING, a small silvery fish."
     },
     "Wail": {
      "text": "Sounds like WHALE, a huge ocean mammal."
     },
     "Tuner": {
-     "text": "Sounds like TUNA, a big ocean fish."
+     "text": "Sounds close to TUNA, a big ocean fish."
     }
    }
   },
