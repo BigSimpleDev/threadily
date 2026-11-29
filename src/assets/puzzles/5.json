@@ -393,7 +393,7 @@
      "text": "A sea creature with a hard shell and pincers that walks sideways."
     },
     "Squid": {
-     "text": "A sea animal with a long body and ten arms that swims by jet propulsion."
+     "text": "A sea animal with a long body, eight arms, and two tentacles that swims by jet propulsion."
     },
     "Eagle": {
      "text": "A large bird of prey with keen eyesight and a hooked beak."
@@ -1778,7 +1778,7 @@
      "text": "A condition where the arches are low and the soles touch the ground."
     },
     "Bread": {
-     "text": "Unleavened bread baked thin, like pita or naan."
+     "text": "A thin, flat loaf, like pita or naan."
     },
     "Shooter": {
      "text": "A person who aims with great accuracy."
@@ -2652,7 +2652,7 @@
      "text": "To briefly show a hint of a grin, as if forced."
     },
     "Beans": {
-     "text": "To reveal a secret by accident."
+     "text": "To reveal a secret, often by accident."
     },
     "Tea": {
      "text": "To share the latest gossip."
@@ -2722,7 +2722,7 @@
      "text": "A small metal piece with a threaded hole that screws onto a bolt."
     },
     "Rivet": {
-     "text": "A metal pin hammered flat on both ends to join plates."
+     "text": "A metal pin with a head, hammered flat on the other end to join plates."
     },
     "Anchor": {
      "text": "A plug set in a wall to hold a screw in place."
@@ -2836,7 +2836,7 @@
      "text": "The Academy Award statuette."
     },
     "Golden Globe": {
-     "text": "A film and television award given by journalists in Hollywood."
+     "text": "A yearly award honoring film and television."
     },
     "BAFTA": {
      "text": "The British Academy of Film and Television Arts award."
@@ -3725,7 +3725,7 @@
      "text": "Pleasant, clear conditions, as in a friend who only helps when things go well."
     },
     "Fall": {
-     "text": "A drop with no parachute opening or air resistance."
+     "text": "A fall driven by gravity alone, as before a skydiver opens a parachute."
     },
     "Lance": {
      "text": "Working on your own, rather than for one employer."
@@ -6443,13 +6443,7 @@
      ]
     },
     "Javelin": {
-     "text": "A light spear thrown in track and field.",
-     "mark": [
-      [
-       0,
-       3
-      ]
-     ]
+     "text": "A light spear thrown in track and field."
     },
     "Capricorn": {
      "text": "Hides CAPRI, an island in Italy.",
@@ -6958,7 +6952,7 @@
      "text": "Robert Frost, American poet of \"The Road Not Taken.\""
     },
     "Dickinson": {
-     "text": "Emily Dickinson, American poet known for short, dashing verses."
+     "text": "Emily Dickinson, American poet known for short, dash-filled verses."
     },
     "Whitman": {
      "text": "Walt Whitman, American poet of \"Leaves of Grass.\""
@@ -7394,7 +7388,7 @@
      "text": "A figure skating jump that uses a toe pick for takeoff."
     },
     "Method": {
-     "text": "A snowboard grab where the back hand grabs the heel edge."
+     "text": "A snowboard grab with the board arched behind the rider, held at the heel edge."
     },
     "Indy": {
      "text": "A snowboard grab with the back hand on the toe edge between the feet."
@@ -7730,7 +7724,7 @@
      "text": "A flightless bird from New Zealand."
     },
     "Steamer duck": {
-     "text": "A heavy South American duck that cannot fly."
+     "text": "A heavy South American duck, most species of which cannot fly."
     }
    }
   },
@@ -7823,7 +7817,7 @@
      "text": "A shiny green beetle once used in medicine."
     },
     "Rice": {
-     "text": "A savory rice dish like paella."
+     "text": "A seasoned rice side dish cooked with tomato."
     }
    }
   },
