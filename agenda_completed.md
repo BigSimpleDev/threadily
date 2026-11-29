@@ -668,3 +668,49 @@ Brian reviewed `content-review/puzzle-issues.md`, approved the proposed swaps, a
 - [x] `npm run puzzles` clean with `DEFS_REQUIRED = true`: 0 errors, 0 consistency warnings
 - [x] Browser spot-check of new wordplay marks and replaced tiles
 - [x] `npm run build`, `npm test`, `npm run lint` clean
+
+---
+
+## #9b — Brian: store/console setup + OK the site edits
+
+**Status:** **Done 2026-11-29.** Complete (confirmed by Brian).
+
+- [x] Brian: follow `MONETIZATION_INSTRUCTIONS.md` Parts 1–4 (AdMob, IAP, RevenueCat, Small Business check) and paste the ids where it says.
+- [x] Brian: say "go" on the bigsimple.dev edits (Part 5). A session then copies `site-drafts/games/threadily/privacy.html`, adds the game card, footer, legal, and sitemap entries, and commits in the site repo. Brian deploys.
+
+---
+
+## #16 — Demo mode for marketing videos
+
+**Status:** **Done 2026-11-29.** Complete (confirmed by Brian).
+
+For the automated video generator in the bigsimplesite repo
+(`marketing/automation`, marketing agenda D.9.1). The runner writes
+`src/assets/demo/scenario.json`, runs `npm run build:demo`, and records the
+iOS Simulator while `DemoService` plays by itself. The contract (scenario
+format and the `DEMO_*` console lines) is in that folder's README. Ported from
+Decryptly's agenda #9.
+
+### Done (2026-11-18)
+
+- [x] `src/environments/environment.demo.ts` (`demo: true`); `demo: false` in the
+      prod and dev files. `demo` configuration in `angular.json` and
+      `npm run build:demo`. Production builds ignore `src/assets/demo/**`; the
+      folder is gitignored.
+- [x] `DemoService` (`src/app/services/demo.service.ts`): seeds ad-free, tutorial
+      seen, coins and theme; opens `/play/:pack/:index`; solves by tapping a row,
+      its tiles, then Lock In (`tapCategory` / `tapPoolTile` / `lock`). Optional
+      scripted mistake (e.g. a herring → "One away…"). Touch dots;
+      `DEMO_PUZZLE` / `DEMO_START` / `DEMO_DONE` / `DEMO_ERROR`. Random mode: an
+      unplayed 12- or 16-tile board without a `warning`, no planned mistake.
+- [x] Demo build: no splash, no `AdService.init()`, no RevenueCat.
+- [x] `SceneDelegate.swift` skips the ATT prompt on `-bsdDemoSkipATT`, inside
+      `#if targetEnvironment(simulator)` only.
+- [x] Checked: `ng lint` clean, full Karma suite 136/136 (incl.
+      `demo.service.spec.ts`), demo + production builds; played in headless
+      Chrome at 440×956 (random solve 9.8 s; pack 1 #24 with the Chain
+      herring as a planned "One away…" 15.6 s).
+
+### Still to do
+
+- [x] First real Simulator run from the runner; tune `cropY` in its config.
