@@ -1,6 +1,6 @@
 import { puzzle } from '../entities/entities';
 import {
-    addHearts, board_state, canShowDef, categoryOf, hint, isWon, lockIn, markSegments, newBoard, place, shuffle,
+    addHearts, board_state, boardFits, canShowDef, categoryOf, hint, isWon, lockIn, markSegments, newBoard, place, shuffle,
     solvedBoard, unplace
 } from './board';
 
@@ -240,6 +240,23 @@ describe('board rules', () => {
             expect(b.pool).toEqual([]);
             expect(b.categories[1].slots).toEqual(P.categories[1].tiles);
             expect(b.hearts).toBe(2);
+        });
+    });
+
+    describe('boardFits (resume guard)', () => {
+        it('accepts a board of this puzzle mid-play, including a JSON round trip', () => {
+            const mid = lockIn(fill(s, 0, ['Hearts', 'Spades', 'Rummy', 'Solitaire']), 0).state;
+            expect(boardFits(mid, P)).toBeTrue();
+            expect(boardFits(JSON.parse(JSON.stringify(place(mid, 'Tree', 1))), P)).toBeTrue();
+        });
+
+        it('rejects another puzzle, a changed answer key, or lost / duplicated tiles', () => {
+            expect(boardFits({ ...s, puzzleId: 8 }, P)).toBeFalse();
+            const edited: puzzle = { ...P, categories: [P.categories[0], P.categories[1], { name: 'Yoga poses', tiles: ['Cobra', 'Warrior', 'Tree', 'Lotus'] }] };
+            expect(boardFits(s, edited)).toBeFalse();
+            expect(boardFits({ ...s, pool: s.pool.slice(1) }, P)).toBeFalse();
+            expect(boardFits({ ...s, pool: [...s.pool, s.pool[0]] }, P)).toBeFalse();
+            expect(boardFits({ ...s, categories: s.categories.slice(1) }, P)).toBeFalse();
         });
     });
 });

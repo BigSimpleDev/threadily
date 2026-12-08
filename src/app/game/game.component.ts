@@ -18,11 +18,12 @@ import { DemoService } from '../services/demo.service';
 import { EventService } from '../services/event.service';
 import { GachaService } from '../services/gacha.service';
 import { DailyService, daily_result } from '../services/daily.service';
+import { ResumeService, resume_state } from '../services/resume.service';
 import { ShareService, attempt, buildShareText, dailyShareHeader, puzzleShareHeader, share_result } from '../services/share.service';
 import { SAMPLE_PUZZLES } from './samples';
 import { HOW_TO_STEPS } from '../entities/how-to';
 import {
-  addHearts, board_state, canShowDef, def_segment, hint, isFull, isWon, lockIn, markSegments, newBoard, place,
+  addHearts, board_state, boardFits, canShowDef, def_segment, hint, isFull, isWon, lockIn, markSegments, newBoard, place,
   solvedBoard, unplace
 } from './board';
 
@@ -52,6 +53,7 @@ export class GameComponent implements OnInit {
   private toastCtrl = inject(ToastController);
   private destroyRef = inject(DestroyRef);
   private demoSvc = inject(DemoService);
+  private resumeSvc = inject(ResumeService);
 
   readonly HINT_COST = HINT_COST;
   readonly AD_HEARTS_GRANT = AD_HEARTS_GRANT;
@@ -188,6 +190,14 @@ export class GameComponent implements OnInit {
         this.goHome();
         return;
       }
+      // A board left mid-play (the app was closed in the background) picks up
+      // where it was. Its energy was spent when it first started.
+      const saved = this.savedFor(p);
+      if (saved) {
+        if (!this.event()) this.lstoreSvc.setCurrent(this.pack(), this.index());
+        this.start(p, saved);
+        return;
+      }
       // Charge energy to begin; block if the player can't afford it.
       if (!this.energySvc.spendForGame(this.energyCost())) {
         this.puzzle.set(p);
@@ -222,27 +232,71 @@ export class GameComponent implements OnInit {
         this.dailyResult.set(done);
         return;
       }
+      const saved = this.savedFor(ref.puzzle);
+      if (saved) {
+        this.start(ref.puzzle, saved);
+        return;
+      }
       // Free to start — no energy, and it never moves the Continue pointer.
       await this.adSvc.maybeShowInterstitial();
       this.start(ref.puzzle);
     });
   }
 
-  private start(p: puzzle) {
+  // `saved` resumes a board from an earlier session instead of dealing anew.
+  private start(p: puzzle, saved?: resume_state) {
     this.puzzle.set(p);
     const first = this.pack() === 1 && this.index() === 0;
     this.tutorial.set(first && !this.daily() && !this.lstoreSvc.get(LOCAL_STORAGE_KEYS.TutorialSeen) ? 0 : -1);
-    this.board.set(newBoard(p, STARTING_HEARTS));
+    this.board.set(saved?.board ?? newBoard(p, STARTING_HEARTS));
     this.selectedTile.set(null);
     this.activeCat.set(-1);
     this.won.set(false);
     this.outOfHearts.set(false);
-    this.mistakes.set(0);
-    this.attempts.set([]);
-    this.hintsUsed.set(0);
-    this.adContinues.set(0);
+    this.mistakes.set(saved?.mistakes ?? 0);
+    this.attempts.set(saved?.attempts ?? []);
+    this.hintsUsed.set(saved?.hintsUsed ?? 0);
+    this.adContinues.set(saved?.adContinues ?? 0);
+    // Saving the fresh board here is what replaces another puzzle's save.
+    this.saveProgress();
+    if (saved) {
+      // Closed during the beat between the last lock and the win card.
+      if (isWon(saved.board)) this.userWon();
+      else if (saved.board.hearts <= 0) this.outOfHearts.set(true);
+    }
     // Demo build only (marketing videos): hands the board to the scripted solve.
     this.demoSvc.attach(this);
+  }
+
+  // ── Resume ──────────────────────────────────────────────────
+  private resumeTarget() {
+    return { daily: this.daily(), day: this.dailyDay(), pack: this.pack(), index: this.index() };
+  }
+
+  // This puzzle's saved board, if there is one and it still fits the puzzle.
+  private savedFor(p: puzzle): resume_state | null {
+    if (this.practice()) return null;
+    const s = this.resumeSvc.loadFor(this.resumeTarget());
+    return s && boardFits(s.board, p) ? s : null;
+  }
+
+  // Called after every move. Practice boards and finished boards are never kept.
+  private saveProgress() {
+    const board = this.board();
+    if (!board || this.practice() || this.won() || this.dailyResult() || this.reviewing()) return;
+    this.resumeSvc.save({
+      ...this.resumeTarget(),
+      board,
+      attempts: this.attempts(),
+      hintsUsed: this.hintsUsed(),
+      adContinues: this.adContinues(),
+      mistakes: this.mistakes()
+    });
+  }
+
+  // Only ever drops this board's save, never another puzzle's.
+  private clearProgress() {
+    if (this.resumeSvc.loadFor(this.resumeTarget())) this.resumeSvc.clear();
   }
 
   get playable(): boolean {
@@ -258,6 +312,7 @@ export class GameComponent implements OnInit {
       this.board.set(place(b, tile, ac));
       this.selectedTile.set(null);
       this.tutorialAdvance(0);
+      this.saveProgress();
       return;
     }
     this.selectedTile.set(this.selectedTile() === tile ? null : tile);
@@ -276,6 +331,7 @@ export class GameComponent implements OnInit {
       this.selectedTile.set(null);
       this.activeCat.set(ci);
       this.tutorialAdvance(0);
+      this.saveProgress();
       return;
     }
     this.activeCat.set(this.activeCat() === ci ? -1 : ci);
@@ -291,6 +347,7 @@ export class GameComponent implements OnInit {
     }
     if (!this.playable) return;
     this.board.set(unplace(b, tile));
+    this.saveProgress();
   }
 
   // ── Definitions ─────────────────────────────────────────────
@@ -327,12 +384,14 @@ export class GameComponent implements OnInit {
     if (!b || !this.playable || !e.isPointerOverContainer || to === e.previousContainer.data) return;
     if (to < 0) {
       this.board.set(unplace(b, e.item.data));
+      this.saveProgress();
       return;
     }
     this.board.set(place(b, e.item.data, to));
     this.selectedTile.set(null);
     this.activeCat.set(to);
     this.tutorialAdvance(0);
+    this.saveProgress();
   }
 
   // ── Lock In ─────────────────────────────────────────────────
@@ -368,6 +427,7 @@ export class GameComponent implements OnInit {
         this.toast('Already guessed');
         break;
     }
+    this.saveProgress();
   }
 
   private missed(ci: number, state: board_state, guessed: string[]) {
@@ -436,6 +496,7 @@ export class GameComponent implements OnInit {
     this.won.set(true);
     if (this.tutorial() >= 0) this.tutorialDone();
     if (this.practice()) return;
+    this.clearProgress();
     const first = !this.lstoreSvc.isSolved(p.id);
     const coins = first ? COINS_FIRST_CLEAR : Math.max(1, Math.floor(COINS_FIRST_CLEAR * REPLAY_COIN_MULTIPLIER));
     this.firstClear.set(first);
@@ -502,11 +563,13 @@ export class GameComponent implements OnInit {
     this.board.set(addHearts(b, AD_HEARTS_GRANT));
     this.adContinues.update(n => n + 1);
     this.outOfHearts.set(false);
+    this.saveProgress();
   }
 
   // Energy was spent at the start, so giving up just leaves. Giving up the
   // daily records the loss and shows its result card.
   giveUp() {
+    this.clearProgress();
     if (this.daily()) {
       this.outOfHearts.set(false);
       this.finishDaily('lost');
@@ -566,6 +629,7 @@ export class GameComponent implements OnInit {
     this.hintsUsed.update(n => n + 1);
     this.selectedTile.set(null);
     this.activeCat.set(r.category);
+    this.saveProgress();
   }
 
   // ── Energy ──────────────────────────────────────────────────
@@ -608,8 +672,13 @@ export class GameComponent implements OnInit {
     if (this.daily()) {
       // Leaving after a charged guess forfeits the daily (no free retries);
       // before any guess there's nothing to lose.
-      if (this.board() && !this.won() && !this.dailyResult() && this.attempts().length) this.confirmLeave.set(true);
-      else this.goHome();
+      if (this.board() && !this.won() && !this.dailyResult() && this.attempts().length) {
+        this.confirmLeave.set(true);
+      } else {
+        // Nothing charged yet, so leaving is a clean exit: no resume.
+        if (!this.dailyResult()) this.clearProgress();
+        this.goHome();
+      }
       return;
     }
     if (this.board() && !this.won() && !this.practice()) {
@@ -621,6 +690,7 @@ export class GameComponent implements OnInit {
 
   // Confirmed "Leave" from the mid-puzzle prompt.
   leave() {
+    this.clearProgress();
     if (this.daily()) {
       this.confirmLeave.set(false);
       this.finishDaily('lost');

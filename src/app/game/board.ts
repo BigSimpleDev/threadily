@@ -221,6 +221,23 @@ export function solvedBoard(p: puzzle, hearts: number): board_state {
     };
 }
 
+// A saved board still fits this puzzle: same answer key, and every tile sits
+// exactly once in the pool or a row. Guards a resume against a content update
+// or a corrupted save.
+export function boardFits(s: board_state, p: puzzle): boolean {
+    if (!s || s.puzzleId !== p.id || !Array.isArray(s.categories) || !Array.isArray(s.pool)) return false;
+    if (s.categories.length !== p.categories.length || typeof s.hearts !== 'number') return false;
+    const keyOk = p.categories.every((c, i) => {
+        const sc = s.categories[i];
+        return !!sc && sc.name === c.name && Array.isArray(sc.slots) && Array.isArray(sc.pinned)
+            && sc.answer?.length === c.tiles.length && sc.answer.every((t, k) => t === c.tiles[k]);
+    });
+    if (!keyOk) return false;
+    const placed = [...s.pool, ...s.categories.flatMap(c => c.slots)].sort();
+    const all = p.categories.flatMap(c => c.tiles).sort();
+    return placed.length === all.length && placed.every((t, i) => t === all[i]);
+}
+
 // Defs open only for tiles whose category is already known to the player —
 // a locked row, or a tile a hint pinned — so they never give an answer away.
 export function canShowDef(s: board_state, tile: string, defs: puzzle['defs']): boolean {

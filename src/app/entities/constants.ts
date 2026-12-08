@@ -22,7 +22,9 @@ export enum LOCAL_STORAGE_KEYS {
     DailyResults = 'bsd.thr.daily_results',
     DailyStreak = 'bsd.thr.daily_streak',
     DailyStreakBest = 'bsd.thr.daily_streak_best',
-    DailyLastWon = 'bsd.thr.daily_last_won'
+    DailyLastWon = 'bsd.thr.daily_last_won',
+    // The one in-progress board, so a relaunch can pick it back up.
+    ResumeState = 'bsd.thr.resume_state'
 }
 
 // Highest main pack file that exists under src/assets/puzzles. Packs hold

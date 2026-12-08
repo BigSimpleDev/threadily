@@ -477,6 +477,171 @@ describe('GameComponent', () => {
     }));
   });
 
+  describe('resume after relaunch', () => {
+    // A relaunch: the old component is gone and a new one opens the same route.
+    function relaunch(pack = 1, index = 0) {
+      fixture.destroy();
+      params.next(convertToParamMap({ pack: `${pack}`, index: `${index}` }));
+      fixture = TestBed.createComponent(GameComponent);
+      c = fixture.componentInstance;
+      fixture.detectChanges();
+      tick();
+    }
+
+    function saved() {
+      return JSON.parse(lstore.get(LOCAL_STORAGE_KEYS.ResumeState));
+    }
+
+    it('saves the board after every move', fakeAsync(() => {
+      boot();
+      expect(saved().board.pool.length).withContext('fresh board saved at start').toBe(8);
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      expect(saved().board.categories[0].slots).toEqual(['a1']);
+      fillAndLock(1, ['a2', 'b1', 'b2', 'b3']);
+      expect(saved().board.hearts).toBe(STARTING_HEARTS - 1);
+      expect(saved().attempts).toEqual(['oneAway']);
+      expect(saved().mistakes).toBe(1);
+      flush();
+    }));
+
+    it('reopening the same puzzle restores the board, free', fakeAsync(() => {
+      lstore.addCoins(HINT_COST);
+      boot();
+      fillAndLock(0, ['a1', 'a2', 'a3', 'b1']);
+      tick(800);
+      fillAndLock(0, PACK.puzzles[0].categories[0].tiles);
+      c.buyHint();
+      c.useHint();
+      c.tapPoolTile('b2');
+      c.tapCategory(1);
+      const board = c.board();
+      relaunch();
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(1);
+      expect(adStub.maybeShowInterstitial).toHaveBeenCalledTimes(1);
+      expect(c.board()).toEqual(board);
+      expect(c.board()!.categories[0].locked).toBeTrue();
+      expect(c.board()!.hearts).toBe(STARTING_HEARTS - 1);
+      expect(c.attempts()).toEqual(['oneAway', 'hit']);
+      expect(c.hintsUsed()).toBe(1);
+      expect(c.mistakes()).toBe(1);
+      expect(lstore.currentPack()).toBe(1);
+      expect(c.playable).toBeTrue();
+    }));
+
+    it('a restored board can still be won, which clears the save', fakeAsync(() => {
+      boot();
+      fillAndLock(0, PACK.puzzles[0].categories[0].tiles);
+      relaunch();
+      fillAndLock(1, PACK.puzzles[0].categories[1].tiles);
+      tick(700);
+      expect(c.won()).toBeTrue();
+      expect(lstore.coins()).toBe(COINS_FIRST_CLEAR);
+      expect(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).toBeNull();
+      relaunch();
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(2);
+      expect(c.board()!.categories.every(x => !x.locked)).toBeTrue();
+    }));
+
+    it('resumes even with no energy left', fakeAsync(() => {
+      boot();
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      energyStub.spendForGame.and.returnValue(false);
+      relaunch();
+      expect(c.outOfEnergy()).toBeFalse();
+      expect(c.board()!.categories[0].slots).toEqual(['a1']);
+    }));
+
+    it('a board saved with no hearts reopens on the out-of-hearts prompt', fakeAsync(() => {
+      boot();
+      for (let i = 0; i < 3; i++) fillAndLock(0, ['a1', 'a2', 'b' + (i + 1), 'b4']);
+      tick(800);
+      relaunch();
+      expect(c.board()!.hearts).toBe(0);
+      expect(c.outOfHearts()).toBeTrue();
+      c.watchAdForHearts();
+      tick();
+      expect(saved().board.hearts).toBe(AD_HEARTS_GRANT);
+      expect(saved().adContinues).toBe(1);
+    }));
+
+    it('a board closed between the last lock and the win card pays out on reopen', fakeAsync(() => {
+      boot();
+      fillAndLock(0, PACK.puzzles[0].categories[0].tiles);
+      fillAndLock(1, PACK.puzzles[0].categories[1].tiles);
+      relaunch();
+      expect(c.won()).toBeTrue();
+      expect(lstore.isSolved(1)).toBeTrue();
+      expect(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).toBeNull();
+      flush();
+    }));
+
+    it('starting a different puzzle overwrites the save', fakeAsync(() => {
+      boot();
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      relaunch(1, 1);
+      expect(saved().index).toBe(1);
+      expect(saved().board.puzzleId).toBe(2);
+      relaunch(1, 0);
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(3);
+      expect(c.board()!.categories[0].slots).toEqual([]);
+    }));
+
+    it('a different puzzle that cannot start (no energy) keeps the old save', fakeAsync(() => {
+      boot();
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      energyStub.spendForGame.and.returnValue(false);
+      relaunch(1, 1);
+      expect(c.outOfEnergy()).toBeTrue();
+      expect(saved().index).toBe(0);
+    }));
+
+    it('a confirmed Leave clears the save; Keep playing keeps it', fakeAsync(() => {
+      boot();
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      c.tapBack();
+      c.confirmLeave.set(false);
+      expect(saved().board.categories[0].slots).toEqual(['a1']);
+      c.tapBack();
+      c.leave();
+      expect(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).toBeNull();
+      relaunch();
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(2);
+      expect(c.board()!.categories[0].slots).toEqual([]);
+    }));
+
+    it('giving up clears the save', fakeAsync(() => {
+      boot();
+      for (let i = 0; i < 3; i++) fillAndLock(0, ['a1', 'a2', 'b' + (i + 1), 'b4']);
+      tick(800);
+      c.giveUp();
+      expect(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).toBeNull();
+    }));
+
+    it('a save that no longer fits the puzzle is ignored', fakeAsync(() => {
+      boot();
+      const s = saved();
+      s.board.pool = s.board.pool.slice(1);
+      lstore.set(LOCAL_STORAGE_KEYS.ResumeState, JSON.stringify(s));
+      relaunch();
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(2);
+      expect(c.board()!.pool.length).toBe(8);
+    }));
+
+    it('practice boards are never saved and leave a real save alone', fakeAsync(() => {
+      boot();
+      c.tapPoolTile('a1');
+      c.tapCategory(0);
+      relaunch(0, 0);
+      expect(c.practice()).toBeTrue();
+      expect(saved().pack).toBe(1);
+    }));
+  });
+
   describe('daily mode', () => {
     let daily: DailyService;
 
@@ -591,6 +756,52 @@ describe('GameComponent', () => {
       expect(c.defCard()!.tile).toBe('c1');
       c.tapBack();
       expect(routerSpy.navigate).toHaveBeenCalledWith(['/'], jasmine.anything());
+    }));
+
+    it('an unfinished daily resumes on reopen; finishing it clears the save', fakeAsync(() => {
+      bootDaily();
+      fillAndLock(0, ['c1', 'c2', 'c3', 'd1']);
+      tick(800);
+      fillAndLock(0, PACK.puzzles[1].categories[0].tiles);
+      fixture.destroy();
+      bootDaily(true);
+      expect(adStub.maybeShowInterstitial).toHaveBeenCalledTimes(1);
+      expect(c.board()!.categories[0].locked).toBeTrue();
+      expect(c.attempts()).toEqual(['oneAway', 'hit']);
+      fillAndLock(1, PACK.puzzles[1].categories[1].tiles);
+      tick(700);
+      expect(daily.resultFor(daily.today())!.attempts).toEqual(['oneAway', 'hit', 'hit']);
+      expect(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).toBeNull();
+    }));
+
+    it("yesterday's unfinished daily never resumes as today's", fakeAsync(() => {
+      bootDaily();
+      fillAndLock(0, PACK.puzzles[1].categories[0].tiles);
+      const s = JSON.parse(lstore.get(LOCAL_STORAGE_KEYS.ResumeState));
+      s.day -= 1;
+      lstore.set(LOCAL_STORAGE_KEYS.ResumeState, JSON.stringify(s));
+      fixture.destroy();
+      bootDaily(true);
+      expect(c.board()!.categories[0].locked).toBeFalse();
+      expect(c.attempts()).toEqual([]);
+      flush();
+    }));
+
+    it('a daily save and a pack save replace each other', fakeAsync(() => {
+      bootDaily();
+      fillAndLock(0, PACK.puzzles[1].categories[0].tiles);
+      fixture.destroy();
+      routeData = {};
+      params.next(convertToParamMap({ pack: '1', index: '1' }));
+      fixture = TestBed.createComponent(GameComponent);
+      c = fixture.componentInstance;
+      fixture.detectChanges();
+      tick();
+      // Same puzzle, but the pack board is its own attempt: dealt fresh, paid for.
+      expect(energyStub.spendForGame).toHaveBeenCalledTimes(1);
+      expect(c.board()!.categories[0].locked).toBeFalse();
+      expect(JSON.parse(lstore.get(LOCAL_STORAGE_KEYS.ResumeState)).daily).toBeFalse();
+      flush();
     }));
 
     it('a lost daily offers no review', fakeAsync(() => {
